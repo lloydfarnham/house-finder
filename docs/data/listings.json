@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T16:14:35Z",
+ "generatedAt": "2026-11-29T16:18:09Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -57,23 +57,23 @@
  "sources": {
   "Rightmove": {
    "ok": true,
-   "found": 93,
-   "at": "2026-11-28T16:11:58Z"
+   "found": 91,
+   "at": "2026-11-29T16:16:23Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 321,
-   "at": "2026-11-28T16:13:37Z"
+   "found": 324,
+   "at": "2026-11-29T16:17:56Z"
   }
  },
  "excluded": {
-  "too far from a station": 151,
+  "too far from a station": 152,
   "keyword": 6,
-  "price": 118,
-  "excluded area": 15,
+  "price": 120,
+  "excluded area": 14,
   "no living space": 2
  },
- "count": 92,
+ "count": 90,
  "listings": [
   {
    "source": "rightmove",
@@ -86,20 +86,20 @@
    "propertyType": "Flat",
    "lat": 51.586456,
    "lon": -0.055153,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d5fef594/95942817/1d5fef594c8bbcee36467eeb99189acd_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0b39f8e6b/95942817/0b39f8e6bbb5fdfb4c0633d4712dc0ff_max_476x317.jpeg",
    "images": [
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0b39f8e6b/95942817/0b39f8e6bbb5fdfb4c0633d4712dc0ff_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d5fef594/95942817/1d5fef594c8bbcee36467eeb99189acd_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cbd94d47c/95942817/cbd94d47ce6c89a87cdefbefcdb9c203_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d29af14d9/95942817/d29af14d920d94a09a58ea0d4121625e_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/73ade16e9/95942817/73ade16e91f1a0aacfe3e9bba5de633b_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3dc39fb23/95942817/3dc39fb23e5040e9a98344256bc24239_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e05033e3c/95942817/e05033e3c4d730a6c908b99afda22806_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/73ade16e9/95942817/73ade16e91f1a0aacfe3e9bba5de633b_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5b44f41b6/95942817/5b44f41b6c0332d387bef28707fa3780_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0b39f8e6b/95942817/0b39f8e6bbb5fdfb4c0633d4712dc0ff_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d8b46e4d8/95942817/d8b46e4d8e29e440aa8bd39c27515951_max_476x317.jpeg"
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d8b46e4d8/95942817/d8b46e4d8e29e440aa8bd39c27515951_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e05033e3c/95942817/e05033e3c4d730a6c908b99afda22806_max_476x317.jpeg"
    ],
    "agent": "Homelink Lettings & Estates",
-   "addedText": "Added today",
+   "addedText": "Added yesterday",
    "firstVisible": "2026-11-28T10:19:34Z",
    "summary": "**NEWLY REFURBISHED** Homelink Lettings & Estates are pleased to offer for rent this charming two-bedroom flat that presents a perfect blend of modern living and convenience. The property has recently undergone refurbishment, ensuring a fresh and contemporary feel throughout. This flat b...",
    "availableText": "2026-12-01T00:00:00Z",
@@ -257,7 +257,7 @@
     "https://media.onthemarket.com/properties/20834132/1661230456/image-4-480x320.jpeg"
    ],
    "agent": "Greenwood Lettings - Manchester",
-   "addedText": "Added yesterday",
+   "addedText": "Added < 7 days",
    "summary": "",
    "availableText": null,
    "features": [
@@ -936,101 +936,6 @@
     [
      "2026-11-26T17:47:05Z",
      1900
-    ]
-   ]
-  },
-  {
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95873823",
-   "title": "2 bedroom flat",
-   "address": "James Lane, Leyton E10",
-   "priceText": "£1,850 pcm",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Flat",
-   "lat": 51.572089,
-   "lon": -0.002221,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/daf72cc4d/95873823/daf72cc4dfbce4dcf9cbcebc16ab5548_max_476x317.jpeg",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/daf72cc4d/95873823/daf72cc4dfbce4dcf9cbcebc16ab5548_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ec39e04eb/95873823/ec39e04eb44db7a000c01a5ee9f6e183_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/56f9a355c/95873823/56f9a355c1309eb2a70ba8981ada8130_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6eb2bf3d/95873823/a6eb2bf3d9a74187619796c36b44db2a_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dc18c97d4/95873823/dc18c97d412472486d3e9497d61036d9_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/01aa81fa8/95873823/01aa81fa8d2aab7204786333d3eb959d_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/008c62a38/95873823/008c62a382dc0a2fa9064e91d466f712_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0a2e7af59/95873823/0a2e7af59c6430f96388943a0041a50d_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d4308c3e5/95873823/d4308c3e5fa15838c6f261354c58f0a9_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ed1333e0a/95873823/ed1333e0adb5c64f7a099826a6ccd040_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/23e97027b/95873823/23e97027b9c1285d83845a764172a20b_max_476x317.jpeg"
-   ],
-   "agent": "In Estates",
-   "addedText": "Added on 26/11/2026",
-   "firstVisible": "2026-11-26T11:10:48Z",
-   "summary": "Newly Refurbished Two-Bedroom Flat Close To Whipps Cross Hospital",
-   "availableText": "2026-11-27T00:00:00Z",
-   "features": [
-    "Offered Unfurnished With White Goods",
-    "Newly Refurbished To A High End Specification",
-    "Spacious 2 Bedroom First Floor Flat",
-    "Modern Fitted Kitchen + Three Piece Bathroom Suite",
-    "Double Glazed + Gas Central Heating",
-    "Barclay Estate - Sought Location",
-    "Close To Whipps Cross Hospital",
-    "Fantastic Transport Links, Local Amenities & Schools",
-    "Close To Leytonstone Central Line & Leyton Midland Overground",
-    "Licensed For A Single Household Only Or Maximum Of Two Sharers"
-   ],
-   "station": {
-    "name": "Leyton Midland Road",
-    "lines": [
-     "Overground"
-    ],
-    "mode": "overground",
-    "walkMins": 8,
-    "distanceM": 480
-   },
-   "tube": {
-    "name": "Leytonstone",
-    "lines": [
-     "Central"
-    ],
-    "walkMins": 14
-   },
-   "area": "Leyton",
-   "tier": 2,
-   "cycleMins": 43,
-   "availability": {
-    "kind": "date",
-    "date": "2026-11-27",
-    "flag": "early",
-    "text": "Available 27 Nov 2026"
-   },
-   "tags": [
-    "Separate lounge",
-    "Unfurnished"
-   ],
-   "furnished": "Unfurnished",
-   "id": "rm:95873823",
-   "price": 1850,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/95873823"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20823165/"
-    }
-   ],
-   "description": "Tucked away on a tree-lined residential street within the highly regarded Barclay Estate, this newly refurbished two-bedroom first-floor apartment offers an exceptional blend of contemporary style, abundant natural light, and generous living space. Available unfurnished for a long-term tenancy, the property provides a turnkey home designed for effortless modern living.  The main living area features a spacious reception room, bathed in natural light and finished with rich wooden flooring alongside a crisp, neutral colour palette that amplifies the sense of space. Positioned separately is a brand-new, modern fitted kitchen, complete with sleek cabinetry, integrated appliances, and ample worktop space. The accommodation is completed by two well-proportioned bedrooms-each finished to the same high standard-and a luxurious, high-specification shower room featuring a contemporary walk-in enclosure. Further practical benefits include full double glazing and gas central heating throughout.  Perfectly positioned in the heart of Leyton, the apartment sits at the crossroads of vibrant East London living, with the bustling hubs of Leytonstone and Walthamstow right on the doorstep. Residents can spend weekends exploring the independent boutiques, artisanal bakeries, and acclaimed eateries of Francis Road and Walthamstow Village, or unwinding in the vast green expanses of Abbots Park, Hollow Ponds, and Epping Forest. Everyday convenience is unmatched, with Whipps Cross Hospital just a sho",
-   "firstSeen": "2026-11-26T17:47:05Z",
-   "priceHistory": [
-    [
-     "2026-11-26T17:47:05Z",
-     1850
     ]
    ]
   },
@@ -2107,7 +2012,7 @@
     "https://media.onthemarket.com/properties/20799310/1660044218/image-2-480x320.jpg"
    ],
    "agent": "OpenRent - UK",
-   "addedText": "Added < 7 days",
+   "addedText": "Added < 14 days",
    "summary": "",
    "availableText": "now",
    "features": [
@@ -2179,7 +2084,7 @@
     "https://media.onthemarket.com/properties/20799413/1660061783/image-0-480x320.jpg"
    ],
    "agent": "OpenRent - UK",
-   "addedText": "Added < 7 days",
+   "addedText": "Added < 14 days",
    "summary": "",
    "availableText": "now",
    "features": [
@@ -2740,7 +2645,7 @@
    "addedText": "Reduced on 18/11/2026",
    "firstVisible": "2026-11-12T18:15:19Z",
    "summary": "This is a two bedroom, Raised Ground Floor apartment in Bow, London in a white stucco-fronted period property and it is fully furnished for you to drop your bags and move in. It is ideally suited... ** Property Reference: 3109596 **",
-   "availableText": "2026-11-27T00:00:00Z",
+   "availableText": "2026-11-28T00:00:00Z",
    "features": [
     "No Agent Fees",
     "Property Reference Number: 3109596"
@@ -2768,9 +2673,9 @@
    "cycleMins": 32,
    "availability": {
     "kind": "date",
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "flag": "early",
-    "text": "Available 27 Nov 2026"
+    "text": "Available 28 Nov 2026"
    },
    "tags": [
     "Furnished",
@@ -2816,11 +2721,11 @@
    "propertyType": "Maisonette",
    "lat": 51.52839,
    "lon": -0.02615,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7b7daa7d8/95337858/7b7daa7d8949a25cf19db8897e05a265_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3c4ecd458/95337858/3c4ecd45810141923661f030f3575b28_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7b7daa7d8/95337858/7b7daa7d8949a25cf19db8897e05a265_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3c4ecd458/95337858/3c4ecd45810141923661f030f3575b28_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/70678a7f6/95337858/70678a7f622c9f7d153794c78e0e9df2_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7b7daa7d8/95337858/7b7daa7d8949a25cf19db8897e05a265_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7bf32d369/95337858/7bf32d36999a434a2aca67c1e56f74db_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6f9d18628/95337858/6f9d186280043c7a77dfc3c9a2f61d6e_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3b1df5c49/95337858/3b1df5c497f6c1f072d65ac07551d2e3_max_476x317.jpeg",
@@ -3505,11 +3410,11 @@
    "propertyType": "Flat",
    "lat": 51.53199,
    "lon": -0.10774,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79f32f451/94049262/79f32f45185941806e40debd1af95426_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79f32f451/94049262/79f32f45185941806e40debd1af95426_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/afef96622/94049262/afef9662202f043177295bcac90e373d_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f1026115c/94049262/f1026115c714ccd583e56d931970edd5_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79f32f451/94049262/79f32f45185941806e40debd1af95426_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5278b1334/94049262/5278b133493c6e0ad2af4f62624e3a98_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d37fb83be/94049262/d37fb83bee84c58181424809a140eb3e_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/75cd5414f/94049262/75cd5414fad74430965595d36947a0fc_max_476x317.jpeg",
@@ -3678,7 +3583,7 @@
    "url": "https://www.rightmove.co.uk/properties/95587806",
    "title": "2 bedroom flat",
    "address": "Claude Road, London, E10",
-   "priceText": "£1,950 pcm",
+   "priceText": "£1,850 pcm",
    "beds": 2,
    "baths": 1,
    "propertyType": "Flat",
@@ -3693,10 +3598,10 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6fff2148a/95587806/6fff2148aa46912539e9bbbee9bf87b5_max_476x317.jpeg"
    ],
    "agent": "OpenRent",
-   "addedText": "Reduced on 09/11/2026",
+   "addedText": "Reduced today",
    "firstVisible": "2026-11-17T23:09:01Z",
-   "summary": "We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location just off Francis Road, E10. Available to move in from 09 November 2026, this property benefits from sole garde... ** Property Reference: 1225102 **",
-   "availableText": "2026-11-29T00:00:00Z",
+   "summary": "We are proud to offer this delightful 2 bedroom garden flat in a great location just off Francis Road, E10. Available to move in from 05 December 2026, this property benefits from sole garden acc... ** Property Reference: 1225102 **",
+   "availableText": "2026-12-05T00:00:00Z",
    "features": [
     "No Agent Fees",
     "Property Reference Number: 1225102"
@@ -3722,28 +3627,43 @@
    "cycleMins": 41,
    "availability": {
     "kind": "date",
-    "date": "2026-11-29",
+    "date": "2026-12-05",
     "flag": "early",
-    "text": "Available 29 Nov 2026"
+    "text": "Available 5 Dec 2026"
    },
-   "tags": [],
+   "tags": [
+    "Furnished",
+    "Garden",
+    "Pets OK"
+   ],
+   "furnished": "Furnished",
    "id": "rm:95587806",
-   "price": 1950,
+   "price": 1850,
    "links": [
     {
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/95587806"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20576369/"
     }
    ],
-   "description": "",
+   "description": "Property Reference: 1225102.  We are proud to offer this delightful 2 bedroom garden flat in a great location just off Francis Road, E10.  Available to move in from 05 December 2026, this property benefits from sole garden access.   Property is offered unfurnished or furnished (dependant on tenants preference)  Viewing highly recommended. Contact OpenRent today for more details or to arrange a viewing!   Summary & Exclusions:  - Rent Amount: £1,850.00 per month (£426.92 per week) - Deposit / Bond: £1,850.00 - 2 Bedrooms - 1 Bathrooms - Property comes furnished or unfurnished (tenant can decide) - Available to move in from 05 December 2026 - Maximum number of tenants is 3 - No Students - Pets considered / by arrangement - No Smokers - Not Suitable for Families / Children - Bills not included - No Parking Available - Property has garden access - EPC Rating: D     If calling, please quote reference: 1225102      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and releas",
    "firstSeen": "2026-11-18T16:30:38Z",
    "priceHistory": [
     [
      "2026-11-18T16:30:38Z",
      1950
+    ],
+    [
+     "2026-11-29T16:18:09Z",
+     1850
     ]
-   ]
+   ],
+   "reducedFrom": 1950
   },
   {
    "source": "rightmove",
@@ -3942,7 +3862,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/337c95dcd/95500080/337c95dcdae7162c11045cfd6c11f4c1_max_476x317.jpeg"
    ],
    "agent": "Infinity Property Solutions",
-   "addedText": "Reduced today",
+   "addedText": "Reduced yesterday",
    "firstVisible": "2026-11-16T10:43:55Z",
    "summary": "Available NOW - Three Bedroom Family Home - Two Reception Rooms - New Modern Kitchen - Fitted Kitchen Appliances - New Flooring Throughout - Mid Terrace House - Driveway For Two Vehicles - Private Rear Garden - One Family Bathroom - Quiet Residential Road - Newly Decorated - Double Glaze Windo...",
    "availableText": "2026-11-16T00:00:00Z",
@@ -4407,80 +4327,6 @@
     [
      "2026-11-11T15:13:03Z",
      1900
-    ]
-   ]
-  },
-  {
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95316525",
-   "title": "2 bedroom flat",
-   "address": "Bow Road, Tower Hamlets, London",
-   "priceText": "£1,825 pcm",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Flat",
-   "lat": 51.528904,
-   "lon": -0.017403,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cdd1d5382/95316525/cdd1d5382a084253e40403f42f4bd2d4_max_476x317.jpeg",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cdd1d5382/95316525/cdd1d5382a084253e40403f42f4bd2d4_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/548db51fb/95316525/548db51fbc6186acc5ea423ebbf0c557_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c8d00b72d/95316525/c8d00b72db227601ed7cbbe1e09e7932_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/aa8c34a6b/95316525/aa8c34a6bf2ccbb2e6e6615bcb5298d2_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/caaf08ca5/95316525/caaf08ca5624097a369fac53ed4702c6_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3251bfaef/95316525/3251bfaef8a3191f39c44c6319f38d63_max_476x317.jpeg"
-   ],
-   "agent": "Live London Estates",
-   "addedText": "Added on 21/10/2026",
-   "firstVisible": "2026-11-10T13:12:37Z",
-   "summary": "Spacious 2 bedroom second floor flat in Bow (E3) with 2 large double bedrooms, a separate living room. Excellent transport links to Canary Wharf, the City, and Stratford. Available immediately",
-   "availableText": "2026-11-10T00:00:00Z",
-   "features": [],
-   "station": {
-    "name": "Bow Road",
-    "lines": [
-     "District",
-     "H&C"
-    ],
-    "mode": "tube",
-    "walkMins": 9,
-    "distanceM": 552
-   },
-   "tube": {
-    "name": "Bow Road",
-    "lines": [
-     "District",
-     "H&C"
-    ],
-    "walkMins": 9
-   },
-   "area": "Bow",
-   "tier": 1,
-   "cycleMins": 34,
-   "availability": {
-    "kind": "date",
-    "date": "2026-11-10",
-    "flag": "early",
-    "text": "Available 10 Nov 2026"
-   },
-   "tags": [
-    "Separate lounge"
-   ],
-   "id": "rm:95316525",
-   "price": 1825,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/95316525"
-    }
-   ],
-   "description": "",
-   "firstSeen": "2026-11-10T15:39:00Z",
-   "priceHistory": [
-    [
-     "2026-11-10T15:39:00Z",
-     1825
     ]
    ]
   },
@@ -6236,14 +6082,6 @@
    "firstSeen": "2026-11-01T22:28:38Z",
    "priceHistory": [
     [
-     "2026-11-25T18:02:20Z",
-     1800
-    ],
-    [
-     "2026-11-26T17:47:05Z",
-     1895
-    ],
-    [
      "2026-11-26T17:47:05Z",
      1800
     ],
@@ -6257,6 +6095,14 @@
     ],
     [
      "2026-11-28T16:14:35Z",
+     1895
+    ],
+    [
+     "2026-11-28T16:14:35Z",
+     1800
+    ],
+    [
+     "2026-11-29T16:18:09Z",
      1895
     ]
    ],
@@ -6432,14 +6278,6 @@
    "firstSeen": "2026-11-01T22:28:38Z",
    "priceHistory": [
     [
-     "2026-11-26T17:47:05Z",
-     1895
-    ],
-    [
-     "2026-11-26T17:47:05Z",
-     1800
-    ],
-    [
      "2026-11-27T17:31:46Z",
      1895
     ],
@@ -6453,6 +6291,14 @@
     ],
     [
      "2026-11-28T16:14:35Z",
+     1800
+    ],
+    [
+     "2026-11-29T16:18:09Z",
+     1895
+    ],
+    [
+     "2026-11-29T16:18:09Z",
      1800
     ]
    ],
@@ -7472,10 +7318,10 @@
    "propertyType": "Flat",
    "lat": 51.564824,
    "lon": 0.003421,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b7bee7fa1/93123918/b7bee7fa13e86316e246c23c1f199171_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/29729e2df/93123918/29729e2dfe8a91a63e1f060dce5c73f2_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b7bee7fa1/93123918/b7bee7fa13e86316e246c23c1f199171_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/29729e2df/93123918/29729e2dfe8a91a63e1f060dce5c73f2_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b7bee7fa1/93123918/b7bee7fa13e86316e246c23c1f199171_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0749397ee/93123918/0749397eee56cecea2b6787628482521_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5956852c2/93123918/5956852c2de1004977ee10e2a4c88991_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/db9f9f6ca/93123918/db9f9f6cae714ddf8e9135bb586efda8_max_476x317.jpeg",
@@ -7615,9 +7461,14 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/94477815"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20582324/"
     }
    ],
-   "description": "",
+   "description": "LONG LET. Arranged on the 3rd floor of a secure contemporary block, a well proportioned 2 bedroom flat offers open plan living space with smart fixtures and fittings.\r This fantastic property is located in great residential area with access to many local amenities on Leytonstone High Road and it is within walking distance to Wanstead Flats.\r Please use the reference CHPK3690657 when contacting Foxtons.",
    "firstSeen": "2026-11-01T21:19:13Z",
    "priceHistory": [
     [
@@ -7649,7 +7500,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/769fe720c/94779093/769fe720c1e9d4213529ddfe53c54bc2_max_476x317.png"
    ],
    "agent": "Next Home Ltd",
-   "addedText": "Reduced yesterday",
+   "addedText": "Reduced on 27/11/2026",
    "firstVisible": "2026-10-27T12:59:20Z",
    "summary": "Next Home Ltd are delighted to offer this two bedroom ground floor flat, located in this Victorian conversion. The property is positioned within close proximity of Leytonstone overground station. ",
    "availableText": "2026-10-27T00:00:00Z",
@@ -7907,8 +7758,8 @@
    "agent": "OpenRent",
    "addedText": "Reduced on 06/11/2026",
    "firstVisible": "2026-10-16T20:07:00Z",
-   "summary": "Recently refurbished, decorated and carpeted throughout, this larger than average two bedroom flat is available to rent now. Conveniently situated on the vibrant High Street within walking distan... ** Property Reference: 3068763 **",
-   "availableText": "2026-11-06T00:00:00Z",
+   "summary": "Recently redecorated and newly carpeted throughout, this larger than average second floor flat is available to rent now. Conveniently located on the quieter end of the vibrant High Street within... ** Property Reference: 3068763 **",
+   "availableText": "2026-11-29T00:00:00Z",
    "features": [
     "No Agent Fees",
     "Property Reference Number: 3068763"
@@ -7934,9 +7785,9 @@
    "cycleMins": 51,
    "availability": {
     "kind": "date",
-    "date": "2026-11-06",
+    "date": "2026-11-29",
     "flag": "early",
-    "text": "Available 6 Nov 2026"
+    "text": "Available 29 Nov 2026"
    },
    "tags": [],
    "id": "rm:94418868",
