@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T14:22:08Z",
+ "generatedAt": "2026-12-17T19:47:44Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -57,26 +57,367 @@
  "sources": {
   "Rightmove": {
    "ok": true,
-   "found": 80,
-   "at": "2026-12-17T14:20:30Z"
+   "found": 82,
+   "at": "2026-12-17T19:46:02Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 327,
-   "at": "2026-12-17T14:22:06Z"
+   "found": 330,
+   "at": "2026-12-17T19:47:40Z"
   }
  },
  "excluded": {
   "too far from a station": 164,
   "excluded area": 13,
   "keyword": 1,
-  "price": 121,
+  "price": 123,
   "available after January": 5,
   "no living space": 1,
   "location": 1
  },
- "count": 71,
+ "count": 72,
  "listings": [
+  {
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96562440",
+   "title": "2 bedroom flat",
+   "address": "St Ann's Road, London, N15",
+   "priceText": "£1,950 pcm",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Flat",
+   "lat": 51.577797,
+   "lon": -0.077054,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/16b7d75af/96562440/16b7d75af463aebe645dbdb3cf90b5b8_max_476x317.jpeg",
+   "images": [
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/16b7d75af/96562440/16b7d75af463aebe645dbdb3cf90b5b8_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/81f84aedc/96562440/81f84aedc72a0529d6bc4d32bf2c131b_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f44a5bd0f/96562440/f44a5bd0f7925ebf501dd0da43a3c430_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9a7a0a9d0/96562440/9a7a0a9d0d0dcebe24370de66e05d4d2_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0ce4f3c4c/96562440/0ce4f3c4cfbc5c58a976cb8108d4afd2_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2f854f2be/96562440/2f854f2beb6631aba9eddae51331a0bb_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/15fd514d9/96562440/15fd514d9899ac8ce3123616020867a1_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d05e55a2e/96562440/d05e55a2e3de4a0cb8973890cb5c5cb1_max_476x317.jpeg"
+   ],
+   "agent": "OpenRent",
+   "addedText": "Added today",
+   "firstVisible": "2026-12-17T15:07:10Z",
+   "summary": "Beautifully presented, newly built two-bedroom ground-floor flat, offered fully furnished and finished to an exceptionally high standard.The property features a generous open-plan kitchen and livi... ** Property Reference: 3148969 **",
+   "availableText": "2026-12-17T00:00:00Z",
+   "features": [
+    "No Agent Fees",
+    "Students Can Enquire",
+    "Property Reference Number: 3148969"
+   ],
+   "station": {
+    "name": "Seven Sisters",
+    "lines": [
+     "Victoria"
+    ],
+    "mode": "tube",
+    "walkMins": 8,
+    "distanceM": 512
+   },
+   "tube": {
+    "name": "Seven Sisters",
+    "lines": [
+     "Victoria"
+    ],
+    "walkMins": 8
+   },
+   "area": "Seven Sisters / Tottenham",
+   "tier": 2,
+   "cycleMins": 28,
+   "availability": {
+    "kind": "date",
+    "date": "2026-12-17",
+    "flag": "ok",
+    "text": "Available 17 Dec 2026"
+   },
+   "tags": [
+    "Furnished",
+    "Garden",
+    "Pets OK"
+   ],
+   "furnished": "Furnished",
+   "id": "rm:96562440",
+   "price": 1950,
+   "links": [
+    {
+     "source": "rightmove",
+     "label": "Rightmove",
+     "url": "https://www.rightmove.co.uk/properties/96562440"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20981464/"
+    }
+   ],
+   "description": "Property Reference: 3148969.   Beautifully presented, newly built two-bedroom ground-floor flat, offered fully furnished and finished to an exceptionally high standard.  The property features a generous open-plan kitchen and living area with a stylish fitted kitchen, integrated appliances, two sinks and ample space for dining and relaxing.  There are two well-proportioned bedrooms and a modern, fully tiled bathroom with a full-size bath and rainfall shower.  The flat further benefits from gas heating, attractive herringbone flooring throughout, contemporary wood-panelled features and a small outdoor area.  A lovely, thoughtfully designed home offering modern and comfortable living.   Viewing highly recommended.       Summary & Exclusions:  - Rent Amount: £1,950.00 per month (£450.00 per week) - Deposit / Bond: £1,950.00 - 2 Bedrooms - 1 Bathrooms - Property comes furnished - Available to move in from 17 December 2026 - Maximum number of tenants is 5 - Students welcome to enquire - Pets considered / by arrangement - Smokers considered - Family Friendly - Bills not included - No Parking Available - No Garden Access - EPC Rating: C     If calling, please quote reference: 3148969      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and relia",
+   "firstSeen": "2026-12-17T19:47:44Z",
+   "priceHistory": [
+    [
+     "2026-12-17T19:47:44Z",
+     1950
+    ]
+   ]
+  },
+  {
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96564072",
+   "title": "2 bedroom flat",
+   "address": "Grove Green Road, London, E11",
+   "priceText": "£1,890 pcm",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Flat",
+   "lat": 51.559399,
+   "lon": -0.0034,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5bef19f6e/96564072/5bef19f6e2c77b735a990af97a9d153b_max_476x317.jpeg",
+   "images": [
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5bef19f6e/96564072/5bef19f6e2c77b735a990af97a9d153b_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/87a2e91be/96564072/87a2e91be5b150b28d33c99a1b3ee6e8_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e753917e9/96564072/e753917e92efd9290f824e538b280b25_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d709b4d9d/96564072/d709b4d9de8b436a15c15c2974dc9446_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/96d450633/96564072/96d4506336c27ec59d58aecc2bb7015d_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/33554ff4e/96564072/33554ff4e93aa540561de859d18709a4_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a2dccb27f/96564072/a2dccb27faf811d0ec98807b7a7559ed_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b1802ad73/96564072/b1802ad73b4e29d9f154f0ce5d22c084_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e9a7fc223/96564072/e9a7fc223c436782a94b464d329644e7_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/86908141c/96564072/86908141c6d7ca8bb8feb437e0a2fb32_max_476x317.jpeg"
+   ],
+   "agent": "Portico",
+   "addedText": "Added today",
+   "firstVisible": "2026-12-17T15:41:21Z",
+   "summary": "TWO BEDROOM FIRST FLOOR APARTMENT IN PERFECT LOCATION - NO DEPOSIT OPTION AVAILABLE",
+   "availableText": "2026-12-31T00:00:00Z",
+   "features": [
+    "First Floor Apartment",
+    "Decorated Throughout",
+    "Two Double Bedrooms",
+    "Separate Kitchen",
+    "Great Location",
+    "Available Now",
+    "0"
+   ],
+   "station": {
+    "name": "Leyton",
+    "lines": [
+     "Central"
+    ],
+    "mode": "tube",
+    "walkMins": 5,
+    "distanceM": 338
+   },
+   "tube": {
+    "name": "Leyton",
+    "lines": [
+     "Central"
+    ],
+    "walkMins": 5
+   },
+   "area": "Leyton",
+   "tier": 2,
+   "cycleMins": 40,
+   "availability": {
+    "kind": "date",
+    "date": "2026-12-31",
+    "flag": "ok",
+    "text": "Available 31 Dec 2026"
+   },
+   "tags": [
+    "Separate lounge",
+    "Unfurnished"
+   ],
+   "furnished": "Unfurnished",
+   "id": "rm:96564072",
+   "price": 1890,
+   "links": [
+    {
+     "source": "rightmove",
+     "label": "Rightmove",
+     "url": "https://www.rightmove.co.uk/properties/96564072"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20979915/"
+    }
+   ],
+   "description": "This two bed first floor apartment benefits from two double bedrooms, one located in the loft room, a separate lounge, kitchen with appliances with space for table and chairs.   The apartment not only benefits from being in a perfect position for city professionals, situated on Grove Green Road the property is just minutes to Leyton Central Line station.  Leyton station is no more than a five minute walk along Grove Green Road from this house, this means that in just one stop you have Stratford International station, Westfield Shopping Centre and the Queen Elizabeth Olympic Park. It also means that you are only four stops to Liverpool Street in Central London.  EPC Rating: D Council Tax Band: C Rent excludes the tenancy deposit and any other permitted payments. Please contact us for further information or visit our website.",
+   "firstSeen": "2026-12-17T19:47:44Z",
+   "priceHistory": [
+    [
+     "2026-12-17T19:47:44Z",
+     1890
+    ]
+   ]
+  },
+  {
+   "source": "onthemarket",
+   "url": "https://www.onthemarket.com/details/20981487/",
+   "title": "2 bedroom flat to rent",
+   "address": "Tenby Road, London E17",
+   "priceText": "£1,850",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Flat",
+   "lat": 51.582762,
+   "lon": -0.036698,
+   "image": "https://media.onthemarket.com/properties/20981487/1666862218/image-0-480x320.jpeg",
+   "images": [
+    "https://media.onthemarket.com/properties/20981487/1666862218/image-0-480x320.jpeg",
+    "https://media.onthemarket.com/properties/20981487/1666862218/image-1-480x320.jpeg",
+    "https://media.onthemarket.com/properties/20981487/1666862218/image-2-480x320.jpeg",
+    "https://media.onthemarket.com/properties/20981487/1666862218/image-3-480x320.jpeg",
+    "https://media.onthemarket.com/properties/20981487/1666862218/image-4-480x320.jpeg"
+   ],
+   "agent": "Axsa Property Services - London",
+   "addedText": "Added today",
+   "summary": "",
+   "availableText": null,
+   "features": [
+    "688 sq ft floor area",
+    "Nearest station 0.2mi."
+   ],
+   "furnished": "Unfurnished",
+   "station": {
+    "name": "St James Street",
+    "lines": [
+     "Overground"
+    ],
+    "mode": "overground",
+    "walkMins": 5,
+    "distanceM": 327
+   },
+   "tube": {
+    "name": "Blackhorse Road",
+    "lines": [
+     "Victoria",
+     "Overground"
+    ],
+    "walkMins": 9
+   },
+   "area": "Walthamstow",
+   "tier": 2,
+   "cycleMins": 38,
+   "availability": {
+    "kind": "unknown",
+    "date": null,
+    "flag": "unknown",
+    "text": null
+   },
+   "tags": [
+    "Balcony",
+    "Separate lounge",
+    "Unfurnished"
+   ],
+   "id": "otm:20981487",
+   "price": 1850,
+   "links": [
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20981487/"
+    }
+   ],
+   "description": " Axsa Property Services is pleased to present this spacious two-bedroom flat situated on the second floor, offering comfortable and modern living in a convenient location.     Property Features:      Two spacious double bedrooms   Large reception room   Private balcony   Modern fitted kitchen   Modern bathroom   Second-floor flat   Close to local shops and amenities   Convenient access to public transport     Ideal for families or working professionals.      Contact us today to arrange a viewing!    ",
+   "firstSeen": "2026-12-17T19:47:44Z",
+   "priceHistory": [
+    [
+     "2026-12-17T19:47:44Z",
+     1850
+    ]
+   ]
+  },
+  {
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96226404",
+   "title": "2 bedroom flat",
+   "address": "Charrington House, Cephas Avenue, London",
+   "priceText": "£2,000 pcm",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Flat",
+   "lat": 51.521477,
+   "lon": -0.049307,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/da9cf98b1/96226404/da9cf98b15e5ff9062429001a44642aa_max_476x317.jpeg",
+   "images": [
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/da9cf98b1/96226404/da9cf98b15e5ff9062429001a44642aa_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/03ee5657f/96226404/03ee5657f4d0bb60538ae23559564529_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/74410abfa/96226404/74410abfa8096caabd515eee56fb0a3a_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7bf7cfc38/96226404/7bf7cfc385c449c35a03f07bed4e3fda_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/66e379415/96226404/66e379415fde547dbfd61c735cf7c7bb_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3ee7be8b2/96226404/3ee7be8b20812e4923d35f1271b31423_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1df75236a/96226404/1df75236a6eef3c71dd6ba41dd03df5e_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0d4b57d5f/96226404/0d4b57d5f774a297d2b2970653364f77_max_476x317.jpeg"
+   ],
+   "agent": "Capital Heights Estate Agents",
+   "addedText": "Reduced today",
+   "firstVisible": "2026-12-07T17:45:04Z",
+   "summary": "Capital Heights are pleased bring to the market this stunning two bedroom recently refurbished apartment, located in this stunning period conversion in Stepney E1. The property offers a good size living room with a lovely open plan kitchen. The Bedrooms are both good size doubles and you also hav...",
+   "availableText": "2027-01-04T00:00:00Z",
+   "features": [
+    "Two bedrooms",
+    "One bathroom",
+    "Close to the station",
+    "furnished"
+   ],
+   "station": {
+    "name": "Stepney Green",
+    "lines": [
+     "District",
+     "H&C"
+    ],
+    "mode": "tube",
+    "walkMins": 3,
+    "distanceM": 203
+   },
+   "tube": {
+    "name": "Stepney Green",
+    "lines": [
+     "District",
+     "H&C"
+    ],
+    "walkMins": 3
+   },
+   "area": "Stepney Green",
+   "tier": 1,
+   "cycleMins": 25,
+   "availability": {
+    "kind": "date",
+    "date": "2027-01-04",
+    "flag": "ok",
+    "text": "Available 4 Jan 2027"
+   },
+   "tags": [
+    "Furnished"
+   ],
+   "furnished": "Furnished",
+   "id": "otm:20882270",
+   "price": 2000,
+   "links": [
+    {
+     "source": "rightmove",
+     "label": "Rightmove",
+     "url": "https://www.rightmove.co.uk/properties/96226404"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20882270/"
+    }
+   ],
+   "description": "Capital Heights are pleased bring to the market this stunning two bedroom recently refurbished apartment, located in this stunning period conversion in Stepney E1. The property offers a good size living room with a lovely open plan kitchen. The Bedrooms are both good size doubles and you also have a brand new bathroom. Location – Stepney Green Underground station (District Line) 1 minute away.\r \r \r \r \r \r ",
+   "firstSeen": "2026-12-17T14:22:08Z",
+   "priceHistory": [
+    [
+     "2026-12-17T14:22:08Z",
+     2000
+    ]
+   ]
+  },
   {
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96538911",
@@ -153,84 +494,6 @@
     [
      "2026-12-17T14:22:08Z",
      1600
-    ]
-   ]
-  },
-  {
-   "source": "onthemarket",
-   "url": "https://www.onthemarket.com/details/20882270/",
-   "title": "2 bedroom flat to rent",
-   "address": "Charrington House, Cephas Avenue, London",
-   "priceText": "£2,000",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Flat",
-   "lat": 51.5214767456055,
-   "lon": -0.0493073686957359,
-   "image": "https://media.onthemarket.com/properties/20882270/1663034818/image-0-480x320.jpg",
-   "images": [
-    "https://media.onthemarket.com/properties/20882270/1663034818/image-0-480x320.jpg",
-    "https://media.onthemarket.com/properties/20882270/1663034818/image-1-480x320.jpg",
-    "https://media.onthemarket.com/properties/20882270/1663034818/image-2-480x320.jpg",
-    "https://media.onthemarket.com/properties/20882270/1663034818/image-3-480x320.jpg",
-    "https://media.onthemarket.com/properties/20882270/1663034818/image-4-480x320.jpg"
-   ],
-   "agent": "Capital Heights - London",
-   "addedText": "Reduced today",
-   "summary": "",
-   "availableText": null,
-   "features": [
-    "Two bedrooms ",
-    "One bathroom ",
-    "Close to the station ",
-    "Furnished "
-   ],
-   "furnished": "Furnished",
-   "station": {
-    "name": "Stepney Green",
-    "lines": [
-     "District",
-     "H&C"
-    ],
-    "mode": "tube",
-    "walkMins": 3,
-    "distanceM": 203
-   },
-   "tube": {
-    "name": "Stepney Green",
-    "lines": [
-     "District",
-     "H&C"
-    ],
-    "walkMins": 3
-   },
-   "area": "Stepney Green",
-   "tier": 1,
-   "cycleMins": 25,
-   "availability": {
-    "kind": "unknown",
-    "date": null,
-    "flag": "unknown",
-    "text": null
-   },
-   "tags": [
-    "Furnished"
-   ],
-   "id": "otm:20882270",
-   "price": 2000,
-   "links": [
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20882270/"
-    }
-   ],
-   "description": "Capital Heights are pleased bring to the market this stunning two bedroom recently refurbished apartment, located in this stunning period conversion in Stepney E1. The property offers a good size living room with a lovely open plan kitchen. The Bedrooms are both good size doubles and you also have a brand new bathroom. Location – Stepney Green Underground station (District Line) 1 minute away.\r \r \r \r \r \r ",
-   "firstSeen": "2026-12-17T14:22:08Z",
-   "priceHistory": [
-    [
-     "2026-12-17T14:22:08Z",
-     2000
     ]
    ]
   },
@@ -854,12 +1117,15 @@
    "propertyType": "Flat",
    "lat": 51.583559,
    "lon": -0.025378,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0c52aa2f4/96514869/0c52aa2f4df78e8a6c77112b8058a8e7_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/878ea9035/96514869/878ea9035f00bc89ff6fa92a844d73f4_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0c52aa2f4/96514869/0c52aa2f4df78e8a6c77112b8058a8e7_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e8209b811/96514869/e8209b811edd6da330cf6e81ece38beb_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f2104ef7a/96514869/f2104ef7a5b6d362362bd9c15bc44d87_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/65cf54f40/96514869/65cf54f40acdb0af8a5a97319090fef6_max_476x317.jpeg"
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/878ea9035/96514869/878ea9035f00bc89ff6fa92a844d73f4_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5cd8910a2/96514869/5cd8910a2e84bfd2e2a6748e9bd3febf_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3c8e6f775/96514869/3c8e6f7751344d49ea7fd255d34d73de_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a86ea0638/96514869/a86ea06386875f987d31551601d3df9d_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4be867f3a/96514869/4be867f3aff51c965e25922698d92cbc_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2c61e6c40/96514869/2c61e6c40cf3f6ba85ff2325ca859a65_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2b5ffb306/96514869/2b5ffb30690e9681b1803174d61dc67d_max_476x317.jpeg"
    ],
    "agent": "Homeview Property Group",
    "addedText": "Added yesterday",
@@ -1104,23 +1370,26 @@
    "propertyType": "Flat",
    "lat": 51.564278,
    "lon": -0.127783,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/51f604e55/96506157/51f604e55b7867ea0bbb167603710677_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5d002e646/96506157/5d002e6464853b658285aa67b7ec3203_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/51f604e55/96506157/51f604e55b7867ea0bbb167603710677_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4c3548670/96506157/4c354867004aae6c3a6c6d0c8438e37c_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c213fd480/96506157/c213fd480f36103fcc6cf17024662e8e_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d5705634/96506157/1d5705634ee8716446710ea34ba12b3b_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/327330823/96506157/327330823b58b8eec76a700301afef22_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4f7dd2c5b/96506157/4f7dd2c5b3c9e103e6bd6b4ec0e083d3_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/58a810737/96506157/58a810737bf7568a1b138b4c34c54fcd_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fcf7eb6f0/96506157/fcf7eb6f0bae11decd925cd7a41e0075_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/106ed6876/96506157/106ed687684e81c84137d302556ba208_max_476x317.jpeg"
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5d002e646/96506157/5d002e6464853b658285aa67b7ec3203_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61c084760/96506157/61c0847603c5b62a4c97c40bda8c4eba_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a2e085844/96506157/a2e085844e9c9ba3233a772932b6d616_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d4c6a640e/96506157/d4c6a640e1110803cbb21a24eed01d7f_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a18e4fb21/96506157/a18e4fb21708f8c1ad7467620fdbd495_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/82aa81370/96506157/82aa8137080e5c5a39399febdc84a10a_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/392eccb11/96506157/392eccb1115de009798dec0fc23396af_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bacbae7ff/96506157/bacbae7ff39e20dc674510ad550ddade_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c5c648250/96506157/c5c64825006d8c00c34f08d9a63c08a4_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/74b18e6f8/96506157/74b18e6f8b2e44b4f05a7e4712dd867c_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/116d42c23/96506157/116d42c23caa0a3ca6adbbfc94a8fb87_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/49109a3eb/96506157/49109a3ebf416712d3cd5a4887b77b53_max_476x317.jpeg"
    ],
    "agent": "OpenRent",
    "addedText": "Added on 15/12/2026",
    "firstVisible": "2026-12-15T20:15:12Z",
    "summary": "Newly refurbished 2 bedroom flat with balcony, Archway, N19 *NEWLY REFURBISHED THROUGHOUT* Split-level flat in a period conversion Brand new fitted open plan kitchen / living area with gas hob an... ** Property Reference: 3100111 **",
-   "availableText": "2026-12-15T00:00:00Z",
+   "availableText": "2026-12-17T00:00:00Z",
    "features": [
     "No Agent Fees",
     "Students Can Enquire",
@@ -1147,9 +1416,9 @@
    "cycleMins": 17,
    "availability": {
     "kind": "date",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "flag": "ok",
-    "text": "Available 15 Dec 2026"
+    "text": "Available 17 Dec 2026"
    },
    "tags": [
     "Balcony",
@@ -3801,13 +4070,13 @@
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/95804736",
    "title": "2 bedroom flat",
-   "address": "Claude Road, Leyton, Waltham Forest",
+   "address": "Claude Road, Leyton, E10",
    "priceText": "£1,650 pcm",
    "beds": 2,
    "baths": 1,
    "propertyType": "Flat",
-   "lat": 51.565304,
-   "lon": -0.006066,
+   "lat": 51.565158,
+   "lon": -0.005893,
    "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cae74c0d2/95804736/cae74c0d2a3d0daeb2dba1007d4feb40_max_476x317.jpeg",
    "images": [
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cae74c0d2/95804736/cae74c0d2a3d0daeb2dba1007d4feb40_max_476x317.jpeg",
@@ -3827,7 +4096,7 @@
    "addedText": "Reduced on 14/12/2026",
    "firstVisible": "2026-11-24T14:23:50Z",
    "summary": "Situated in a popular residential turning in Leyton, this well-presented ground floor flat offers flexible accommodation and would suit either a one or two-bedroom arrangement, depending on a tenant's individual requirements. The property comprises two bedrooms, a separate lounge/dining room, fit...",
-   "availableText": "2026-12-14T00:00:00Z",
+   "availableText": "2026-11-30T00:00:00Z",
    "features": [
     "ONE / TWO BEDROOM FLAT",
     "GROUND FLOOR",
@@ -3846,24 +4115,24 @@
      "Overground"
     ],
     "mode": "overground",
-    "walkMins": 8,
-    "distanceM": 507
+    "walkMins": 9,
+    "distanceM": 526
    },
    "tube": {
     "name": "Leyton",
     "lines": [
      "Central"
     ],
-    "walkMins": 16
+    "walkMins": 15
    },
    "area": "Leyton",
    "tier": 2,
    "cycleMins": 41,
    "availability": {
     "kind": "date",
-    "date": "2026-12-14",
-    "flag": "ok",
-    "text": "Available 14 Dec 2026"
+    "date": "2026-11-30",
+    "flag": "early",
+    "text": "Available 30 Nov 2026"
    },
    "tags": [
     "Garden",
@@ -4922,88 +5191,6 @@
   },
   {
    "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/94532403",
-   "title": "2 bedroom flat",
-   "address": "West Green Road, London, N15",
-   "priceText": "£1,950 pcm",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Flat",
-   "lat": 51.58755,
-   "lon": -0.09855,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f108c39e0/94532403/f108c39e0e27ac577f1588faf5396fcd_max_476x317.jpeg",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f108c39e0/94532403/f108c39e0e27ac577f1588faf5396fcd_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/31acd15a8/94532403/31acd15a827eb62836ca8a80a3c8f6fa_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/32f1b2aab/94532403/32f1b2aabd29da3c635efaf35c78483a_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/54a0aa9cd/94532403/54a0aa9cd12c46db3e229146f8d32b9c_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1fc42a09d/94532403/1fc42a09d4f3fa8cb8dff894ed147442_max_476x317.jpeg"
-   ],
-   "agent": "OpenRent",
-   "addedText": "Added on 20/10/2026",
-   "firstVisible": "2026-10-20T18:20:41Z",
-   "summary": "We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location. Available to move in from 10 December 2026. Property is offered furnished. Viewing highly recommended. Conta... ** Property Reference: 3081322 **",
-   "availableText": "2026-12-10T00:00:00Z",
-   "features": [
-    "No Agent Fees",
-    "Students Can Enquire",
-    "Property Reference Number: 3081322"
-   ],
-   "station": {
-    "name": "Turnpike Lane",
-    "lines": [
-     "Piccadilly"
-    ],
-    "mode": "tube",
-    "walkMins": 7,
-    "distanceM": 432
-   },
-   "tube": {
-    "name": "Turnpike Lane",
-    "lines": [
-     "Piccadilly"
-    ],
-    "walkMins": 7
-   },
-   "area": "Turnpike Lane",
-   "tier": 2,
-   "cycleMins": 29,
-   "availability": {
-    "kind": "date",
-    "date": "2026-12-10",
-    "flag": "early",
-    "text": "Available 10 Dec 2026"
-   },
-   "tags": [
-    "Furnished",
-    "Garden"
-   ],
-   "furnished": "Furnished",
-   "id": "rm:94532403",
-   "price": 1950,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/94532403"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20590618/"
-    }
-   ],
-   "description": "Property Reference: 3081322.  We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location.  Available to move in from 10 December 2026. Property is offered furnished.  Viewing highly recommended. Contact OpenRent today for more details or to arrange a viewing!    Summary   Rent £1,950.00 per month (£450.00 per week) Deposit / Bond is £2,250.00  Maximum number of tenants is 3   Summary & Exclusions:  - Rent Amount: £1,950.00 per month (£450.00 per week) - Deposit / Bond: £2,250.00 - 2 Bedrooms - 1 Bathrooms - Property comes furnished - Available to move in from 16 December 2026 - Maximum number of tenants is 3 - Students welcome to enquire - No Pets, sorry - No Smokers - Family Friendly - Bills not included - No Parking Available - No Garden Access - EPC Rating: C     If calling, please quote reference: 3081322      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no a",
-   "firstSeen": "2026-11-01T22:28:38Z",
-   "priceHistory": [
-    [
-     "2026-11-01T22:28:38Z",
-     1950
-    ]
-   ]
-  },
-  {
-   "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/94572270",
    "title": "2 bedroom flat",
    "address": "Stonebridge Road, London, N15",
@@ -5842,97 +6029,6 @@
      1900
     ]
    ]
-  },
-  {
-   "source": "onthemarket",
-   "url": "https://www.onthemarket.com/details/6960143/",
-   "title": "2 bedroom ground floor flat to rent",
-   "address": "Herbert Road, London N15",
-   "priceText": "£1,600",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Ground floor flat",
-   "lat": 51.583263,
-   "lon": -0.067957,
-   "image": "https://media.onthemarket.com/properties/6960143/1660708149/image-0-480x320.jpg",
-   "images": [
-    "https://media.onthemarket.com/properties/6960143/1660708149/image-0-480x320.jpg",
-    "https://media.onthemarket.com/properties/6960143/1660708149/image-1-480x320.jpg",
-    "https://media.onthemarket.com/properties/6960143/1660708149/image-2-480x320.jpg",
-    "https://media.onthemarket.com/properties/6960143/1660260835/image-3-480x320.jpg",
-    "https://media.onthemarket.com/properties/6960143/1660708149/image-4-480x320.jpg"
-   ],
-   "agent": "Platinum Estates - London",
-   "addedText": "Added > 14 days",
-   "summary": "",
-   "availableText": null,
-   "features": [
-    "Nearest station 0.2mi.",
-    "Unfurnished"
-   ],
-   "furnished": "Unfurnished",
-   "station": {
-    "name": "Seven Sisters",
-    "lines": [
-     "Victoria"
-    ],
-    "mode": "tube",
-    "walkMins": 8,
-    "distanceM": 494
-   },
-   "tube": {
-    "name": "Seven Sisters",
-    "lines": [
-     "Victoria"
-    ],
-    "walkMins": 8
-   },
-   "area": "Seven Sisters / Tottenham",
-   "tier": 2,
-   "cycleMins": 32,
-   "availability": {
-    "kind": "unknown",
-    "date": null,
-    "flag": "unknown",
-    "text": null
-   },
-   "tags": [
-    "Unfurnished"
-   ],
-   "id": "otm:6960143",
-   "price": 1600,
-   "links": [
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/6960143/"
-    }
-   ],
-   "description": "Ground floor flat is available in Tottenham, N15. The property comprises of a fitted kitchen/diner, 2 bedrooms and family bathroom. Close to Seven Sisters tube station and local amenities.",
-   "firstSeen": "2026-11-01T22:28:38Z",
-   "priceHistory": [
-    [
-     "2026-11-01T22:28:38Z",
-     1650
-    ],
-    [
-     "2026-11-17T16:57:01Z",
-     1750
-    ],
-    [
-     "2026-11-20T16:10:40Z",
-     1700
-    ],
-    [
-     "2026-11-26T17:47:05Z",
-     1650
-    ],
-    [
-     "2026-12-03T09:04:48Z",
-     1600
-    ]
-   ],
-   "reducedFrom": 1750
   },
   {
    "source": "rightmove",
