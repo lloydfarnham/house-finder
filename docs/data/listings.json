@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T18:03:11Z",
+ "generatedAt": "2026-12-17T14:22:08Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -57,26 +57,257 @@
  "sources": {
   "Rightmove": {
    "ok": true,
-   "found": 89,
-   "at": "2026-12-16T17:59:18Z"
+   "found": 80,
+   "at": "2026-12-17T14:20:30Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 360,
-   "at": "2026-12-16T18:00:52Z"
+   "found": 327,
+   "at": "2026-12-17T14:22:06Z"
   }
  },
  "excluded": {
-  "too far from a station": 178,
-  "price": 139,
-  "excluded area": 15,
-  "keyword": 2,
+  "too far from a station": 164,
+  "excluded area": 13,
+  "keyword": 1,
+  "price": 121,
   "available after January": 5,
   "no living space": 1,
   "location": 1
  },
- "count": 73,
+ "count": 71,
  "listings": [
+  {
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96538911",
+   "title": "2 bedroom flat",
+   "address": "Healey Street, Barking, IG11",
+   "priceText": "£1,600 pcm",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Flat",
+   "lat": 51.545633,
+   "lon": -0.145371,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4ffd97d15/96538911/4ffd97d15bf451bf34e21cb81964bd6b_max_476x317.jpeg",
+   "images": [
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4ffd97d15/96538911/4ffd97d15bf451bf34e21cb81964bd6b_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3955093e1/96538911/3955093e10e0aca2d8c2457328e6bf49_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/956e55e73/96538911/956e55e7314550e5e1b4b55643a5695d_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8cc29267d/96538911/8cc29267d573532fa6d81f54145618a5_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/defd5212e/96538911/defd5212eb86a517ce04f3f89a53dbd9_max_476x317.jpeg"
+   ],
+   "agent": "Kinleigh Folkard & Hayward - Lettings",
+   "addedText": "Added on 14/12/2026",
+   "firstVisible": "2026-12-16T18:16:50Z",
+   "summary": "Well presented two double bedroom apartment avilablle for rent in Barking. Modern and spacious throughout with balcony and lift. Well located for transport links.",
+   "availableText": "2027-01-27T00:00:00Z",
+   "features": [
+    "Two double bedrooms",
+    "Reception room",
+    "Fully fitted kitchen",
+    "Bathroom",
+    "Balcony & Lift",
+    "Well presented throughout"
+   ],
+   "station": {
+    "name": "Chalk Farm",
+    "lines": [
+     "Northern"
+    ],
+    "mode": "tube",
+    "walkMins": 10,
+    "distanceM": 607
+   },
+   "tube": {
+    "name": "Chalk Farm",
+    "lines": [
+     "Northern"
+    ],
+    "walkMins": 10
+   },
+   "area": "Chalk Farm",
+   "tier": 2,
+   "cycleMins": 9,
+   "availability": {
+    "kind": "date",
+    "date": "2027-01-27",
+    "flag": "ok",
+    "text": "Available 27 Jan 2027"
+   },
+   "tags": [
+    "Balcony",
+    "Separate lounge"
+   ],
+   "id": "rm:96538911",
+   "price": 1600,
+   "links": [
+    {
+     "source": "rightmove",
+     "label": "Rightmove",
+     "url": "https://www.rightmove.co.uk/properties/96538911"
+    }
+   ],
+   "description": "",
+   "firstSeen": "2026-12-17T14:22:08Z",
+   "priceHistory": [
+    [
+     "2026-12-17T14:22:08Z",
+     1600
+    ]
+   ]
+  },
+  {
+   "source": "onthemarket",
+   "url": "https://www.onthemarket.com/details/20882270/",
+   "title": "2 bedroom flat to rent",
+   "address": "Charrington House, Cephas Avenue, London",
+   "priceText": "£2,000",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Flat",
+   "lat": 51.5214767456055,
+   "lon": -0.0493073686957359,
+   "image": "https://media.onthemarket.com/properties/20882270/1663034818/image-0-480x320.jpg",
+   "images": [
+    "https://media.onthemarket.com/properties/20882270/1663034818/image-0-480x320.jpg",
+    "https://media.onthemarket.com/properties/20882270/1663034818/image-1-480x320.jpg",
+    "https://media.onthemarket.com/properties/20882270/1663034818/image-2-480x320.jpg",
+    "https://media.onthemarket.com/properties/20882270/1663034818/image-3-480x320.jpg",
+    "https://media.onthemarket.com/properties/20882270/1663034818/image-4-480x320.jpg"
+   ],
+   "agent": "Capital Heights - London",
+   "addedText": "Reduced today",
+   "summary": "",
+   "availableText": null,
+   "features": [
+    "Two bedrooms ",
+    "One bathroom ",
+    "Close to the station ",
+    "Furnished "
+   ],
+   "furnished": "Furnished",
+   "station": {
+    "name": "Stepney Green",
+    "lines": [
+     "District",
+     "H&C"
+    ],
+    "mode": "tube",
+    "walkMins": 3,
+    "distanceM": 203
+   },
+   "tube": {
+    "name": "Stepney Green",
+    "lines": [
+     "District",
+     "H&C"
+    ],
+    "walkMins": 3
+   },
+   "area": "Stepney Green",
+   "tier": 1,
+   "cycleMins": 25,
+   "availability": {
+    "kind": "unknown",
+    "date": null,
+    "flag": "unknown",
+    "text": null
+   },
+   "tags": [
+    "Furnished"
+   ],
+   "id": "otm:20882270",
+   "price": 2000,
+   "links": [
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20882270/"
+    }
+   ],
+   "description": "Capital Heights are pleased bring to the market this stunning two bedroom recently refurbished apartment, located in this stunning period conversion in Stepney E1. The property offers a good size living room with a lovely open plan kitchen. The Bedrooms are both good size doubles and you also have a brand new bathroom. Location – Stepney Green Underground station (District Line) 1 minute away.\r \r \r \r \r \r ",
+   "firstSeen": "2026-12-17T14:22:08Z",
+   "priceHistory": [
+    [
+     "2026-12-17T14:22:08Z",
+     2000
+    ]
+   ]
+  },
+  {
+   "source": "onthemarket",
+   "url": "https://www.onthemarket.com/details/19834612/",
+   "title": "2 bedroom flat to rent",
+   "address": "High Road Leyton, London E10",
+   "priceText": "£1,675",
+   "beds": 2,
+   "baths": 2,
+   "propertyType": "Flat",
+   "lat": 51.571247,
+   "lon": -0.008144,
+   "image": "https://media.onthemarket.com/properties/19834612/1666634785/image-0-480x320.jpg",
+   "images": [
+    "https://media.onthemarket.com/properties/19834612/1666634785/image-0-480x320.jpg",
+    "https://media.onthemarket.com/properties/19834612/1666634785/image-1-480x320.jpg",
+    "https://media.onthemarket.com/properties/19834612/1666634785/image-2-480x320.jpg",
+    "https://media.onthemarket.com/properties/19834612/1666634785/image-3-480x320.jpg",
+    "https://media.onthemarket.com/properties/19834612/1666634785/image-4-480x320.jpg"
+   ],
+   "agent": "Kaseer Properties - Edmonton",
+   "addedText": "Added today",
+   "summary": "",
+   "availableText": null,
+   "features": [
+    "484 sq ft floor area",
+    "Nearest station 0.1mi."
+   ],
+   "furnished": "Part furnished",
+   "station": {
+    "name": "Leyton Midland Road",
+    "lines": [
+     "Overground"
+    ],
+    "mode": "overground",
+    "walkMins": 3,
+    "distanceM": 172
+   },
+   "tube": {
+    "name": "Leytonstone",
+    "lines": [
+     "Central"
+    ],
+    "walkMins": 19
+   },
+   "area": "Leyton",
+   "tier": 2,
+   "cycleMins": 41,
+   "availability": {
+    "kind": "unknown",
+    "date": null,
+    "flag": "unknown",
+    "text": null
+   },
+   "tags": [
+    "Part furnished"
+   ],
+   "id": "otm:19834612",
+   "price": 1675,
+   "links": [
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/19834612/"
+    }
+   ],
+   "description": " Spacious 2 Bedroom, 2 Bathroom Flat to Rent - High Road Leyton, London E10 6JP     Located on Leyton High Road in the heart of E10, this bright and well-presented two-bedroom, two-bathroom flat offers generous living space in a highly convenient East London location. Ideal for professionals, couples, small families, or sharers, the property combines modern interiors with excellent access to transport links, green spaces, and a wide range of everyday amenities.     The flat features two well-proportioned double bedrooms, providing comfortable accommodation with plenty of natural light. The principal bedroom benefits from its own en-suite bathroom, while a second modern family bathroom serves the rest of the home, making the layout especially practical for shared living.     At the heart of the property is a spacious open-plan kitchen and living area, designed to create a sociable and functional space for relaxing, dining, and entertaining. The kitchen offers a modern fitted finish with ample storage and workspace, while the reception area enjoys a bright and airy feel.     Positioned on High Road Leyton, the flat is surrounded by a great selection of local shops, supermarkets, cafes, takeaways, and everyday essentials, all within easy reach. Residents can enjoy the popular independent spots around Francis Road, as well as convenient access to larger retail options nearby.     The property is also well placed for transport. Leyton Underground Station is close by, offering Cent",
+   "firstSeen": "2026-12-17T14:22:08Z",
+   "priceHistory": [
+    [
+     "2026-12-17T14:22:08Z",
+     1675
+    ]
+   ]
+  },
   {
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96518565",
@@ -104,7 +335,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1e22e131c/96518565/1e22e131c1f67e041088cf84cbb96e2c_max_476x317.jpeg"
    ],
    "agent": "Ying Wah Property",
-   "addedText": "Added today",
+   "addedText": "Added yesterday",
    "firstVisible": "2026-12-16T11:17:03Z",
    "summary": "Two-Bedroom, Two-Bathroom Apartment | Connected East London Living | Bow, E3",
    "availableText": "2027-01-15T00:00:00Z",
@@ -278,7 +509,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b929aa38a/96525432/b929aa38a9d0a4c88e50580c8a53a328_max_476x317.jpeg"
    ],
    "agent": "Simon Clarke",
-   "addedText": "Added today",
+   "addedText": "Added yesterday",
    "firstVisible": "2026-12-16T13:15:09Z",
    "summary": "A beautifully refurbished two-bedroom converted flat, finished to a high standard throughout. The property boasts a stunning fitted kitchen with integrated appliances, including a dishwasher, which is open-plan with the lounge, and has direct access to a private, low-maintenance rear gar...",
    "availableText": "2026-12-16T00:00:00Z",
@@ -524,187 +755,6 @@
   },
   {
    "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96477924",
-   "title": "2 bedroom terraced house",
-   "address": "Seven Sisters Road, Tottenham, London, N15",
-   "priceText": "£1,800 pcm",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Terraced",
-   "lat": 51.581458,
-   "lon": -0.07643,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/22ce31727/96477924/22ce317279cbb753622b2b09c1983712_max_476x317.jpeg",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/22ce31727/96477924/22ce317279cbb753622b2b09c1983712_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/72eae6f7d/96477924/72eae6f7ddadca106b232eccbc573768_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/13092d085/96477924/13092d085ba3d3c401e20dfda76ac2d4_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c8a138d79/96477924/c8a138d79ec59911709d0a25808295c9_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/695ccad78/96477924/695ccad78811f7b1e20ed27fb7ce1d2e_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/10a66bb20/96477924/10a66bb20296ab077286921f729070be_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c3cd4d9cc/96477924/c3cd4d9cc78b4801c4d1b3b856d18d1e_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ea9f91601/96477924/ea9f91601cca4f3bd3209ce2d91dae33_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/52f84dbb6/96477924/52f84dbb698bc281ce3190eb66552906_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/97bb64f0e/96477924/97bb64f0e511e9c6e7b0e82b1699564d_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e757fdd12/96477924/e757fdd1290063d52a665d0d0e9ba256_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cdb251968/96477924/cdb2519689c2c0414041949d21b68678_max_476x317.jpeg"
-   ],
-   "agent": "Ellis & Co",
-   "addedText": "Added yesterday",
-   "firstVisible": "2026-12-15T09:20:36Z",
-   "summary": "Ellis and Co are pleased to offer for rental this two bedroom first floor converted flat. The property benefits from Reception, Kitchen, Bathroom, double glazing and gas central heating. The property is conveniently located for the many shopping and transport facilities of High Road, N15 and Seve...",
-   "availableText": "2026-12-15T00:00:00Z",
-   "features": [
-    "DOUBLE GLAZING THROUGHOUT",
-    "AVAILABLE NOW",
-    "EXCELLENT TRANSPORT LINKS",
-    "TWO DOUBLE BEDROOMS",
-    "COUNCIL TAX BAND C"
-   ],
-   "station": {
-    "name": "Seven Sisters",
-    "lines": [
-     "Victoria"
-    ],
-    "mode": "tube",
-    "walkMins": 2,
-    "distanceM": 134
-   },
-   "tube": {
-    "name": "Seven Sisters",
-    "lines": [
-     "Victoria"
-    ],
-    "walkMins": 2
-   },
-   "area": "Seven Sisters / Tottenham",
-   "tier": 2,
-   "cycleMins": 30,
-   "availability": {
-    "kind": "date",
-    "date": "2026-12-15",
-    "flag": "ok",
-    "text": "Available 15 Dec 2026"
-   },
-   "tags": [
-    "Unfurnished"
-   ],
-   "furnished": "Unfurnished",
-   "id": "rm:96477924",
-   "price": 1800,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/96477924"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/8904886/"
-    }
-   ],
-   "description": "Ellis and Co are pleased to offer for rental this two bedroom first floor converted flat. The property benefits from Reception, Kitchen, Bathroom, double glazing and gas central heating. The property is conveniently located for the many shopping and transport facilities of High Road, N15 and Seven Sisters Tube and B.R Station being nearby.  Call us now to book in your viewing!  ",
-   "firstSeen": "2026-12-16T18:03:11Z",
-   "priceHistory": [
-    [
-     "2026-12-16T18:03:11Z",
-     1800
-    ]
-   ]
-  },
-  {
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96523194",
-   "title": "2 bedroom flat",
-   "address": "Coppermill Lane, London, E17",
-   "priceText": "£1,800 pcm",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Flat",
-   "lat": 51.57991,
-   "lon": -0.040891,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/29055967e/96523194/29055967eeda2d3aa430437ae536c286_max_476x317.jpeg",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/29055967e/96523194/29055967eeda2d3aa430437ae536c286_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/68158bfef/96523194/68158bfef7574c75fab7788ccee65f5a_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dc5913ffc/96523194/dc5913ffc1c77de95765c212cd88b8d1_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3a5995d25/96523194/3a5995d25f2ee8ff92fc6882baa337c3_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79eeaff88/96523194/79eeaff88b164e0e6575ebbbd5e1a4fa_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fb8393764/96523194/fb8393764ca6f01c2a3c38dce1db4649_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7ed31ad92/96523194/7ed31ad929c463d09cecc6027eec75d7_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/35b48897d/96523194/35b48897d5909b17577c1da99f8ec9f5_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b35de062/96523194/8b35de062c10c493e2cd32a7ba21dff5_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d95ee75fe/96523194/d95ee75fec139165363547a534a81bd4_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e151ec29d/96523194/e151ec29d01e099115b58b65bec34cdb_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9270c3bbb/96523194/9270c3bbbd14fb19f9e75ccd217c6b75_max_476x317.jpeg"
-   ],
-   "agent": "Central Estate Agents",
-   "addedText": "Added on 16/12/2026",
-   "firstVisible": "2026-12-16T12:43:43Z",
-   "summary": "Available from December, this ground floor two bedroom flat on Coppermill Lane offers a living room, separate kitchen, three piece bathroom and private rear garden.",
-   "availableText": "2026-12-23T00:00:00Z",
-   "features": [
-    "Ground floor flat",
-    "Two bedrooms",
-    "Living room",
-    "Kitchen",
-    "Three piece bathroom",
-    "Private garden",
-    "Unfurnished",
-    "Few minutes walk to St James Street Station / Walthamstow High Street",
-    "Tax Band B",
-    "Available December"
-   ],
-   "station": {
-    "name": "St James Street",
-    "lines": [
-     "Overground"
-    ],
-    "mode": "overground",
-    "walkMins": 9,
-    "distanceM": 565
-   },
-   "tube": {
-    "name": "Blackhorse Road",
-    "lines": [
-     "Victoria",
-     "Overground"
-    ],
-    "walkMins": 12
-   },
-   "area": "Walthamstow",
-   "tier": 2,
-   "cycleMins": 36,
-   "availability": {
-    "kind": "date",
-    "date": "2026-12-23",
-    "flag": "ok",
-    "text": "Available 23 Dec 2026"
-   },
-   "tags": [
-    "Garden",
-    "Unfurnished"
-   ],
-   "id": "rm:96523194",
-   "price": 1800,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/96523194"
-    }
-   ],
-   "description": "",
-   "firstSeen": "2026-12-16T18:03:11Z",
-   "priceHistory": [
-    [
-     "2026-12-16T18:03:11Z",
-     1800
-    ]
-   ]
-  },
-  {
-   "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96309186",
    "title": "2 bedroom flat",
    "address": "Haroldstone Road, Walthamstow",
@@ -726,7 +776,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a657734c1/96309186/a657734c1fa36a45d7cfc3e59d0367b9_max_476x317.jpeg"
    ],
    "agent": "Dexters",
-   "addedText": "Reduced yesterday",
+   "addedText": "Reduced on 15/12/2026",
    "firstVisible": "2026-12-09T16:23:34Z",
    "summary": "A large two double bedroom period conversion on Haroldstone Road. This well presented property has a large reception, high ceilings, separate kitchen leading onto a private garden with access to Permit parking if required.",
    "availableText": null,
@@ -795,104 +845,6 @@
   },
   {
    "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96491316",
-   "title": "2 bedroom apartment",
-   "address": "Eades Apartments, Selborne Road, London, E17 7GD",
-   "priceText": "£1,750 pcm",
-   "beds": 2,
-   "baths": 2,
-   "propertyType": "Apartment",
-   "lat": 51.58293,
-   "lon": -0.02335,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/57e78d415/96491316/57e78d415f83cd6dd6077901c55a9144_max_476x317.jpeg",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/57e78d415/96491316/57e78d415f83cd6dd6077901c55a9144_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c5084b444/96491316/c5084b444ddd76a6ec662252c8db8e3e_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6936b0179/96491316/6936b01793f804f2d3559b514cfeb2e4_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2896dff12/96491316/2896dff12e296c4137edbda64853b35e_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f0921eb27/96491316/f0921eb27875f5502e5f56e004f727da_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dff3a7570/96491316/dff3a757042cb9ba6bd4f2027828afd7_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ef4acf28b/96491316/ef4acf28b0f7f7f97e5ab4fe2e467555_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ae6513f30/96491316/ae6513f30498b053f010f63e7eb7c714_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c68c5787c/96491316/c68c5787c8bfca5b38291b4d9b9c6650_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b14cf107c/96491316/b14cf107c4953443168f7508e2beb0e1_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fe39f27c4/96491316/fe39f27c4043d3ba036767a90799ca34_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7fdb52028/96491316/7fdb5202849a82e4db2f93b730044f1b_max_476x317.jpeg"
-   ],
-   "agent": "Way of Life - The Eades",
-   "addedText": "Added yesterday",
-   "firstVisible": "2026-12-15T13:46:54Z",
-   "summary": "Enjoy 2 or 4 Weeks Rent Free on selected units Terms and Conditions apply. DMR units are excluded.  **Discounted Market Rent Apartment - please read description** Introducing The Eades, Walthamstow. Discover our luxury ready-to-move-in studio, 1-bed, and 2-bed apartme...",
-   "availableText": "2026-12-13T00:00:00Z",
-   "features": [
-    "Private Dining Room",
-    "Gym",
-    "Yoga Studio",
-    "Residents Lounge",
-    "Bespoke Events Programme",
-    "Pets Allowed",
-    "Free Wi-Fi",
-    "Co-working Spaces",
-    "Well Connected",
-    "Communal Spaces"
-   ],
-   "station": {
-    "name": "Walthamstow Central",
-    "lines": [
-     "Victoria",
-     "Overground"
-    ],
-    "mode": "tube",
-    "walkMins": 4,
-    "distanceM": 252
-   },
-   "tube": {
-    "name": "Walthamstow Central",
-    "lines": [
-     "Victoria",
-     "Overground"
-    ],
-    "walkMins": 4
-   },
-   "area": "Walthamstow",
-   "tier": 2,
-   "cycleMins": 41,
-   "availability": {
-    "kind": "date",
-    "date": "2026-12-13",
-    "flag": "ok",
-    "text": "Available 13 Dec 2026"
-   },
-   "tags": [
-    "Pets OK",
-    "Unfurnished"
-   ],
-   "furnished": "Unfurnished",
-   "id": "rm:96491316",
-   "price": 1750,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/96491316"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20961983/"
-    }
-   ],
-   "description": "  Incentives available on selected apartments. Up to 2 weeks' rent-free available on select 1-bed apartments and up to 4 weeks' rent-free available on select 2-bed apartments. Book a viewing and explore our latest offers available. Terms and conditions apply. DMR Units are excluded from promotion.     Ready to move in, we have a handful of unfurnished studio, one and two-bedroom apartments available to rent for eligible key workers. Apartment prices start at £1,188 for a studio, £1,609 for a 1-bedroom, and £1,640 for a 2-bedroom. Your rent includes free Wi-Fi (based on the average speed for the area), access to resident events, and complimentary use of all our amenity spaces, including a 24-hour gym, yoga studio, co-working spaces, roof terraces, and more.   Contact our friendly sales team today to find out more, a link to our eligibility checker will be sent to you following your enquiry.    We have worked closely with London Borough of Waltham Forest (\"LBWF\") to ensure that the selection process fulfils the needs of the local community and prioritises key workers.   Check the list below to ensure you meet the criteria:   Applicants:   - Must be able to move in from September 2025* (*exact date to be agreed with applicants)  - Must be a key worker  - Must live or work in a London borough  - Cannot be homeowners or in the process of purchasing a property  - Annual combined household income cannot exceed £60,000  - Must pass referencing with our partners Rent Profile   Priorit",
-   "firstSeen": "2026-12-16T18:03:11Z",
-   "priceHistory": [
-    [
-     "2026-12-16T18:03:11Z",
-     1750
-    ]
-   ]
-  },
-  {
-   "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96514869",
    "title": "2 bedroom flat",
    "address": "High Street, Walthamstow, Waltham Forest",
@@ -910,7 +862,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/65cf54f40/96514869/65cf54f40acdb0af8a5a97319090fef6_max_476x317.jpeg"
    ],
    "agent": "Homeview Property Group",
-   "addedText": "Added today",
+   "addedText": "Added yesterday",
    "firstVisible": "2026-12-16T12:29:00Z",
    "summary": "Two bedroom flat in Walthamstow with open-plan kitchen and living room, and bathroom with bath and separate shower. Unfurnished. Available now.",
    "availableText": "2026-12-16T00:00:00Z",
@@ -1074,10 +1026,10 @@
    "propertyType": "Apartment",
    "lat": 51.584199,
    "lon": 0.018731,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7fc62d0a6/95892267/7fc62d0a6a37d6a79ef2b4eb5f75c1ff_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a2bce6cff/95892267/a2bce6cff4e73dfe98dd197ec33f4fc0_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7fc62d0a6/95892267/7fc62d0a6a37d6a79ef2b4eb5f75c1ff_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a2bce6cff/95892267/a2bce6cff4e73dfe98dd197ec33f4fc0_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7fc62d0a6/95892267/7fc62d0a6a37d6a79ef2b4eb5f75c1ff_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f26382665/95892267/f26382665a2f3108d2f51ccb47ac6259_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d71f6b36/95892267/1d71f6b36b12a6a75db727259518bc74_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5b154e701/95892267/5b154e7013ccdd751b454cc962aa1431_max_476x317.jpeg",
@@ -1086,7 +1038,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7113c4717/95892267/7113c47172cc4468a81e2ac2231d7831_max_476x317.jpeg"
    ],
    "agent": "haart",
-   "addedText": "Reduced yesterday",
+   "addedText": "Reduced on 15/12/2026",
    "firstVisible": "2026-11-26T16:41:51Z",
    "summary": "Looking for the perfect blend of space, style, and convenience in South Woodford?",
    "availableText": "2027-01-09T00:00:00Z",
@@ -1165,7 +1117,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/106ed6876/96506157/106ed687684e81c84137d302556ba208_max_476x317.jpeg"
    ],
    "agent": "OpenRent",
-   "addedText": "Added yesterday",
+   "addedText": "Added on 15/12/2026",
    "firstVisible": "2026-12-15T20:15:12Z",
    "summary": "Newly refurbished 2 bedroom flat with balcony, Archway, N19 *NEWLY REFURBISHED THROUGHOUT* Split-level flat in a period conversion Brand new fitted open plan kitchen / living area with gas hob an... ** Property Reference: 3100111 **",
    "availableText": "2026-12-15T00:00:00Z",
@@ -1405,11 +1357,11 @@
    "propertyType": "Flat",
    "lat": 51.57329,
    "lon": -0.00631,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b45da0a40/95533221/b45da0a40211ee40e76120093b1c9c79_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ce16f883f/95533221/ce16f883fc14d356bfa8c89190e82537_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b45da0a40/95533221/b45da0a40211ee40e76120093b1c9c79_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ce16f883f/95533221/ce16f883fc14d356bfa8c89190e82537_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/edd36c796/95533221/edd36c796fb2f83e93a79bae32e9e970_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f80732d1d/95533221/f80732d1d3fbe0e4037b0751f580c666_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e8273e33b/95533221/e8273e33bcf085de07f79e1c34414599_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/af5b8cedc/95533221/af5b8cedcf4a782230374dbe7da2901f_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/93046e526/95533221/93046e52695aa4363439ae941e21acbc_max_476x317.jpeg"
@@ -1493,7 +1445,7 @@
     "https://media.onthemarket.com/properties/20907932/1663813313/image-4-480x320.jpg"
    ],
    "agent": "Hammonds - Mile End",
-   "addedText": "Added < 7 days",
+   "addedText": "Added < 14 days",
    "summary": "",
    "availableText": null,
    "features": [
@@ -1571,7 +1523,7 @@
     "https://media.onthemarket.com/properties/20778207/1665968753/image-4-480x320.jpg"
    ],
    "agent": "Sunshine Estates - London",
-   "addedText": "Reduced yesterday",
+   "addedText": "Reduced < 7 days",
    "summary": "",
    "availableText": "now",
    "features": [
@@ -1721,7 +1673,7 @@
     "https://media.onthemarket.com/properties/20961734/1666062135/image-4-480x320.jpg"
    ],
    "agent": "Inner City Estates - Bow",
-   "addedText": "Added yesterday",
+   "addedText": "Added < 7 days",
    "summary": "",
    "availableText": "now",
    "features": [
@@ -1954,93 +1906,6 @@
   },
   {
    "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96214299",
-   "title": "2 bedroom flat",
-   "address": "Adelaide Road, Leyton",
-   "priceText": "£1,900 pcm",
-   "beds": 2,
-   "baths": 2,
-   "propertyType": "Flat",
-   "lat": 51.558761,
-   "lon": -0.008069,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/90e547bac/96214299/90e547baccf2950a2d5be001ab18c3c3_max_476x317.jpeg",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/90e547bac/96214299/90e547baccf2950a2d5be001ab18c3c3_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6d1ac3846/96214299/6d1ac38462474a1bc60922ecf2d66d2d_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fda07a269/96214299/fda07a2695abe3a5a7423fcc62379128_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/99c0cecc8/96214299/99c0cecc8f317fe5669272d8f866d090_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/909582e08/96214299/909582e080bca2f47511450ae0a8de49_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d008c3202/96214299/d008c3202a32f5286d242cdb6ac809fa_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cedc2944d/96214299/cedc2944d62216873dbca22aa2ede36d_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ae96b1c22/96214299/ae96b1c22497840c21aaa757b029580f_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/280817dfe/96214299/280817dfe6c049c39f45e68850929bae_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9e1b0e5ba/96214299/9e1b0e5ba697871c647399020a963193_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7f8e69eb7/96214299/7f8e69eb71f4da2c06b1af6bb38e2de7_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/90174cf4d/96214299/90174cf4d7dea0b46a1bdb727943c493_max_476x317.jpeg"
-   ],
-   "agent": "The Stow Brothers",
-   "addedText": "Added on 07/12/2026",
-   "firstVisible": "2026-12-07T15:02:37Z",
-   "summary": "A thoughtfully arranged two double bedroom apartment set within the historic Technical Institute on Adelaide Road, right in the heart of Leyton. This is a well-loved pocket of London, where grand architecture meets a lively high street and weekends naturally spill towards independent ca...",
-   "availableText": "2026-12-11T00:00:00Z",
-   "features": [
-    "Two Double Bedroom Apartment",
-    "Large Reception",
-    "Two Bathrooms (One En-suite)",
-    "Large Windows",
-    "Modern Kitchen Units",
-    "Set Within a Historic Building",
-    "Moments to Leyton Station",
-    "Close to the Olympic Park",
-    "No Parking Available",
-    "Holding Deposit: equivalent to one week's rent capped at £400"
-   ],
-   "station": {
-    "name": "Leyton",
-    "lines": [
-     "Central"
-    ],
-    "mode": "tube",
-    "walkMins": 5,
-    "distanceM": 307
-   },
-   "tube": {
-    "name": "Leyton",
-    "lines": [
-     "Central"
-    ],
-    "walkMins": 5
-   },
-   "area": "Leyton",
-   "tier": 2,
-   "cycleMins": 39,
-   "availability": {
-    "kind": "date",
-    "date": "2026-12-11",
-    "flag": "ok",
-    "text": "Available 11 Dec 2026"
-   },
-   "tags": [],
-   "id": "rm:96214299",
-   "price": 1900,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/96214299"
-    }
-   ],
-   "description": "",
-   "firstSeen": "2026-12-08T19:36:31Z",
-   "priceHistory": [
-    [
-     "2026-12-08T19:36:31Z",
-     1900
-    ]
-   ]
-  },
-  {
-   "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/95890623",
    "title": "2 bedroom apartment",
    "address": "Granleigh Road, London, E11",
@@ -2106,10 +1971,8 @@
    },
    "tags": [
     "Furnished",
-    "Garden",
-    "Separate lounge"
+    "Garden"
    ],
-   "furnished": "Furnished",
    "id": "rm:95890623",
    "price": 2000,
    "links": [
@@ -2117,14 +1980,9 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/95890623"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/14223386/"
     }
    ],
-   "description": "Hello Neighbour is delighted to present this charming and characterful 2-bedroom split-level garden flat, offering an approximate total internal area of 651 sq ft (61 sq m) in Leytonstone, E11. Offered furnished, this stylish period conversion blends original architectural details with contemporary finishes and a private rear garden.  The ground floor opens into an inviting bay-fronted reception room with warm wood flooring, crisp white walls, high ceilings, and a focal fireplace mantel. Centrally positioned is a bright and well-proportioned double, featuring matching wood flooring and dual built-in alcove wardrobes.  Toward the rear is a kitchen and dining area, complete with a sunny side-bay dining nook, an integrated gas hob and oven, and glossy tiled flooring. A rear door leads directly out onto a private, enclosed garden with paved seating areas and established borders.   Stairs from the hallway descend to the lower-ground floor, revealing a spacious, bedroom with painted exposed ceiling beams, soft carpeting, and generous storage, ideal as a dedicated home office or second bedroom. The stylish family bathroom is located off the rear hallway and is finished in eye-catching pink metro wall tiling, equipped with a white panelled bathtub with an overhead shower and glass screen, a modern vanity wash basin, and a WC.  Conveniently situated within easy walking distance of Leytonstone High Road Station (London Overground) and Leytonstone Station (Central Line), providing rapid",
+   "description": "",
    "firstSeen": "2026-12-08T19:36:31Z",
    "priceHistory": [
     [
@@ -2420,7 +2278,7 @@
    "addedText": "Reduced on 03/12/2026",
    "firstVisible": "2026-09-14T14:43:23Z",
    "summary": "LONG LET. A bright and well-proportioned 2 bedroom flat situated on the second floor of a purpose built block boasting an excellent Bow location.",
-   "availableText": "now",
+   "availableText": null,
    "features": [
     "Spacious reception room",
     "Modern separate kitchen",
@@ -2452,10 +2310,10 @@
    "tier": 1,
    "cycleMins": 33,
    "availability": {
-    "kind": "now",
+    "kind": "unknown",
     "date": null,
-    "flag": "early",
-    "text": "Available now"
+    "flag": "unknown",
+    "text": null
    },
    "tags": [
     "Furnished",
@@ -2469,100 +2327,6 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/93119172"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20770077/"
-    }
-   ],
-   "description": "W J Meade are delighted to offer this two bedroom top floor flat to rent in St Mary's Court, situated on Bow Road next to both Bow Road and Bow Church Stations. Comprising a large reception room with both living and dining areas, stylish kitchen, two double bedrooms and a modern bathroom. The property is fully furnished and comes with private allocated parking. Deposit is 5 week's rent.  ",
-   "firstSeen": "2026-12-04T15:58:40Z",
-   "priceHistory": [
-    [
-     "2026-12-04T15:58:40Z",
-     2000
-    ]
-   ]
-  },
-  {
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95555169",
-   "title": "2 bedroom flat",
-   "address": "St Mary's Court, Bow, E3",
-   "priceText": "£2,000 pcm",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Flat",
-   "lat": 51.528129,
-   "lon": -0.018409,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/911cd9e27/95555169/911cd9e279b49d660cf20361c9dd8ecf_max_476x317.jpeg",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/911cd9e27/95555169/911cd9e279b49d660cf20361c9dd8ecf_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5839e303c/95555169/5839e303c19179e5c6ec67c5ca1b631f_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9e1dd80c5/95555169/9e1dd80c5180133d218bb10e8ebb8748_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0245be890/95555169/0245be8908049ff83cbee71dadde6876_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6a1e25a58/95555169/6a1e25a5877c0b48221fde653b20c148_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8bf20d2b0/95555169/8bf20d2b0d7447f2a5530ae85b169543_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/db949e46b/95555169/db949e46b03fbcddb29a0f141376f246_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7b581d992/95555169/7b581d99228747f11f7c9d9ed4f1848f_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/08e0adfb6/95555169/08e0adfb606a16d30a87bd9580f8fc5e_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/67ec05e5a/95555169/67ec05e5a1413c16ca132496420ea94d_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/386225276/95555169/386225276f2063c1ec612736ce5f4881_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/548322b88/95555169/548322b88cc97e0ee5466cb8d9928fac_max_476x317.jpeg"
-   ],
-   "agent": "W J Meade",
-   "addedText": "Reduced on 09/12/2026",
-   "firstVisible": "2026-11-17T11:10:37Z",
-   "summary": "W J Meade are delighted to offer this two bedroom top floor flat to rent in St Mary's Court, situated on Bow Road next to both Bow Road and Bow Church Stations. Comprising a large reception room with both living and dining areas, stylish kitchen, two double bedrooms and a modern bathroom. The pro...",
-   "availableText": "2026-12-09T00:00:00Z",
-   "features": [
-    "Allocated Parking",
-    "Modern Bathroom",
-    "Stylish Kitchen",
-    "Two Double Bedrooms",
-    "Top Floor Apartment",
-    "Next to Bow Road & Bow Church DLR Stations"
-   ],
-   "station": {
-    "name": "Bow Road",
-    "lines": [
-     "District",
-     "H&C"
-    ],
-    "mode": "tube",
-    "walkMins": 7,
-    "distanceM": 456
-   },
-   "tube": {
-    "name": "Bow Road",
-    "lines": [
-     "District",
-     "H&C"
-    ],
-    "walkMins": 7
-   },
-   "area": "Bow",
-   "tier": 1,
-   "cycleMins": 33,
-   "availability": {
-    "kind": "date",
-    "date": "2026-12-09",
-    "flag": "early",
-    "text": "Available 9 Dec 2026"
-   },
-   "tags": [
-    "Furnished",
-    "Separate lounge"
-   ],
-   "furnished": "Furnished",
-   "id": "rm:95555169",
-   "price": 2000,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/95555169"
     },
     {
      "source": "onthemarket",
@@ -3946,11 +3710,11 @@
    "propertyType": "Flat",
    "lat": 51.52061,
    "lon": -0.01798,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/570de14b7/95142261/570de14b7bf2bcde3d8ba5bc9d01d5e8_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e152ba6bf/95142261/e152ba6bf7189c9eefee069db56dacf6_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/570de14b7/95142261/570de14b7bf2bcde3d8ba5bc9d01d5e8_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e152ba6bf/95142261/e152ba6bf7189c9eefee069db56dacf6_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6d677b559/95142261/6d677b559bf16b96ec9f1a22c554ae0d_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/570de14b7/95142261/570de14b7bf2bcde3d8ba5bc9d01d5e8_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/51e4aa094/95142261/51e4aa09447ab4253343cef7251e2d97_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0cdc11116/95142261/0cdc111167da749689d57673f28541ff_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/de9554339/95142261/de9554339c639c22216a1e33666ac05e_max_476x317.jpeg",
@@ -4248,7 +4012,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/88111d294/95453799/88111d294517b1e6623bfae97e82b110_max_476x317.jpeg"
    ],
    "agent": "OpenRent",
-   "addedText": "Reduced yesterday",
+   "addedText": "Reduced on 15/12/2026",
    "firstVisible": "2026-11-13T14:46:30Z",
    "summary": "A fantastic 2 bedroom, ground floor, furnished flat, situated in the lovely, sought after neighbourhood of Wanstead with its high street of trendy shops, restuarants and several parks. A 7 minute... ** Property Reference: 2212121 **",
    "availableText": "2027-01-02T00:00:00Z",
@@ -5673,7 +5437,6 @@
    "tags": [
     "Unfurnished"
    ],
-   "furnished": "Unfurnished",
    "id": "rm:93473631",
    "price": 1900,
    "links": [
@@ -5681,14 +5444,9 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/93473631"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20394794/"
     }
    ],
-   "description": "*VIDEO AVAILABLE ON REQUEST*  Hammonds are delighted to present this modern and airy three-bed apartment. This third-floor property, with no lift, boasts three spacious bedrooms, is well-naturally lit throughout, and comes unfurnished.  Reside here and benefit from the close proximity to Leyton Underground, plentiful local amenities, chain and independent eateries and outlets in the immediate and broader vicinity, a stunning and spacious three bed property at a highly reasonable price and good links into the city.   -Three Bedrooms  -    -Light And Airy Space  -    -Fitted Kitchen  - -Unfurnished Property With White Goods   -Five Mins To Underground Station   -Good Inner-City Transport Links  -    -Well Naturally-Lit  -   ",
+   "description": "",
    "firstSeen": "2026-11-01T22:28:38Z",
    "priceHistory": [
     [
@@ -6105,7 +5863,7 @@
     "https://media.onthemarket.com/properties/6960143/1660708149/image-4-480x320.jpg"
    ],
    "agent": "Platinum Estates - London",
-   "addedText": "Reduced > 14 days",
+   "addedText": "Added > 14 days",
    "summary": "",
    "availableText": null,
    "features": [
