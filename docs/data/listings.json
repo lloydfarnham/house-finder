@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T13:53:22Z",
+ "generatedAt": "2026-12-18T18:56:29Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -57,26 +57,110 @@
  "sources": {
   "Rightmove": {
    "ok": true,
-   "found": 82,
-   "at": "2026-12-18T13:51:45Z"
+   "found": 81,
+   "at": "2026-12-18T18:54:53Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 339,
-   "at": "2026-12-18T13:53:22Z"
+   "found": 337,
+   "at": "2026-12-18T18:56:28Z"
   }
  },
  "excluded": {
-  "too far from a station": 169,
-  "excluded area": 13,
+  "too far from a station": 167,
+  "excluded area": 12,
   "keyword": 2,
   "price": 127,
   "available after January": 5,
   "no living space": 1,
   "location": 1
  },
- "count": 72,
+ "count": 71,
  "listings": [
+  {
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96593541",
+   "title": "2 bedroom house",
+   "address": "62 Hove Avenue , Walthamstow,",
+   "priceText": "£1,800 pcm",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "House",
+   "lat": 51.579521,
+   "lon": -0.028449,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7e00a317c/96593541/7e00a317c6f0125fbed87f720929c9b9_max_476x317.jpeg",
+   "images": [
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7e00a317c/96593541/7e00a317c6f0125fbed87f720929c9b9_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c58be52b1/96593541/c58be52b1881d92228ba6d61c3b4bb3a_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4b568f76a/96593541/4b568f76aca45fa87d92d8ccd8640c32_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cdf6fc443/96593541/cdf6fc44357a0eebccd9fcf2f195d8c3_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a5631ac03/96593541/a5631ac03a60284db811c202d2716d5c_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1f4ce0400/96593541/1f4ce0400cf064435a41bc80a4ce7ab6_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c787e9d9d/96593541/c787e9d9de41b44860f76dc5af407fa7_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/322fa5b71/96593541/322fa5b719fc1f3dda5d2b2cbb7638fc_max_476x317.jpeg"
+   ],
+   "agent": "Payne & Co",
+   "addedText": "Added today",
+   "firstVisible": "2026-12-18T14:53:18Z",
+   "summary": "We are pleased to offer this large 2 bedroom maisonette in Hove Avenue, Walthamstow E17. The property has been totally refurbished throughout to a high standard, benefits to include a fully fitted Kitchen with hob/oven, fridge/freezer and washing machine, large lounge/dining area, 2 good size be...",
+   "availableText": "2026-12-18T00:00:00Z",
+   "features": [
+    "Long Term"
+   ],
+   "station": {
+    "name": "St James Street",
+    "lines": [
+     "Overground"
+    ],
+    "mode": "overground",
+    "walkMins": 6,
+    "distanceM": 349
+   },
+   "tube": {
+    "name": "Walthamstow Central",
+    "lines": [
+     "Victoria",
+     "Overground"
+    ],
+    "walkMins": 12
+   },
+   "area": "Walthamstow",
+   "tier": 2,
+   "cycleMins": 39,
+   "availability": {
+    "kind": "date",
+    "date": "2026-12-18",
+    "flag": "ok",
+    "text": "Available 18 Dec 2026"
+   },
+   "tags": [
+    "Garden",
+    "Unfurnished"
+   ],
+   "furnished": "Unfurnished",
+   "id": "rm:96593541",
+   "price": 1800,
+   "links": [
+    {
+     "source": "rightmove",
+     "label": "Rightmove",
+     "url": "https://www.rightmove.co.uk/properties/96593541"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20987381/"
+    }
+   ],
+   "description": "We are pleased to offer this large 2 bedroom maisonette in Hove Avenue, Walthamstow E17.  The property has been totally refurbished throughout to a high standard, benefits to include a fully fitted Kitchen with hob/oven, fridge/freezer and washing machine, large lounge/dining area, 2 good size bedrooms, gas central heating, shower room/w.c., garden, short walk to Station and shops, early viewing strongly advised to avoid disappointment.  Minimum Household Income £54,000 Holding Fee £415.00 Council Tax Band B Deposit £2076.00  ",
+   "firstSeen": "2026-12-18T18:56:29Z",
+   "priceHistory": [
+    [
+     "2026-12-18T18:56:29Z",
+     1800
+    ]
+   ]
+  },
   {
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96577353",
@@ -579,85 +663,6 @@
     [
      "2026-12-17T14:22:08Z",
      2000
-    ]
-   ]
-  },
-  {
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96538911",
-   "title": "2 bedroom flat",
-   "address": "Healey Street, Barking, IG11",
-   "priceText": "£1,600 pcm",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Flat",
-   "lat": 51.545633,
-   "lon": -0.145371,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4ffd97d15/96538911/4ffd97d15bf451bf34e21cb81964bd6b_max_476x317.jpeg",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4ffd97d15/96538911/4ffd97d15bf451bf34e21cb81964bd6b_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3955093e1/96538911/3955093e10e0aca2d8c2457328e6bf49_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/956e55e73/96538911/956e55e7314550e5e1b4b55643a5695d_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8cc29267d/96538911/8cc29267d573532fa6d81f54145618a5_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/defd5212e/96538911/defd5212eb86a517ce04f3f89a53dbd9_max_476x317.jpeg"
-   ],
-   "agent": "Kinleigh Folkard & Hayward - Lettings",
-   "addedText": "Added on 14/12/2026",
-   "firstVisible": "2026-12-16T18:16:50Z",
-   "summary": "Well presented two double bedroom apartment avilablle for rent in Barking. Modern and spacious throughout with balcony and lift. Well located for transport links.",
-   "availableText": "2027-01-27T00:00:00Z",
-   "features": [
-    "Two double bedrooms",
-    "Reception room",
-    "Fully fitted kitchen",
-    "Bathroom",
-    "Balcony & Lift",
-    "Well presented throughout"
-   ],
-   "station": {
-    "name": "Chalk Farm",
-    "lines": [
-     "Northern"
-    ],
-    "mode": "tube",
-    "walkMins": 10,
-    "distanceM": 607
-   },
-   "tube": {
-    "name": "Chalk Farm",
-    "lines": [
-     "Northern"
-    ],
-    "walkMins": 10
-   },
-   "area": "Chalk Farm",
-   "tier": 2,
-   "cycleMins": 9,
-   "availability": {
-    "kind": "date",
-    "date": "2027-01-27",
-    "flag": "ok",
-    "text": "Available 27 Jan 2027"
-   },
-   "tags": [
-    "Balcony",
-    "Separate lounge"
-   ],
-   "id": "rm:96538911",
-   "price": 1600,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/96538911"
-    }
-   ],
-   "description": "",
-   "firstSeen": "2026-12-17T14:22:08Z",
-   "priceHistory": [
-    [
-     "2026-12-17T14:22:08Z",
-     1600
     ]
    ]
   },
@@ -2851,85 +2856,6 @@
      1646
     ]
    ]
-  },
-  {
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96154164",
-   "title": "3 bedroom terraced house",
-   "address": "Huxley Road, Leyton, Waltham Forest",
-   "priceText": "£1,800 pcm",
-   "beds": 3,
-   "baths": 1,
-   "propertyType": "Terraced",
-   "lat": 51.560708,
-   "lon": -0.009239,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bf87344d0/96154164/bf87344d0979c07ba00550e29b460d50_max_476x317.png",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bf87344d0/96154164/bf87344d0979c07ba00550e29b460d50_max_476x317.png",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0cc3224fe/96154164/0cc3224fe5f5ca1074672a17f98e29fc_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d131e0a79/96154164/d131e0a7973a9c7933b269a585bfef0d_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3805cfbfa/96154164/3805cfbfac3a5c70c220c8ee21f4672d_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fa4b46f61/96154164/fa4b46f613650ff66026996f223d1287_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b0764049e/96154164/b0764049e536307b86a32fce6451af46_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cd7c2e16c/96154164/cd7c2e16c9e9a32c061dba62f4a07545_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61eed1f60/96154164/61eed1f60eb139e0a611273ee6c4ec53_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/492fdd161/96154164/492fdd161082b93bece556e3c2be53e2_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e44f968da/96154164/e44f968da183e1b667693aabb9336386_max_476x317.png"
-   ],
-   "agent": "B Bailey Property Management Ltd",
-   "addedText": "Reduced on 14/12/2026",
-   "firstVisible": "2026-12-04T13:55:33Z",
-   "summary": "Situated in a sought-after area just off Leyton High Road, this well-presented house offers convenient access to a variety of local shops, cafés and amenities, as well as the popular Coronation Gardens. Available immediately\nViewings highly recommended",
-   "availableText": null,
-   "features": [],
-   "station": {
-    "name": "Leyton",
-    "lines": [
-     "Central"
-    ],
-    "mode": "tube",
-    "walkMins": 9,
-    "distanceM": 532
-   },
-   "tube": {
-    "name": "Leyton",
-    "lines": [
-     "Central"
-    ],
-    "walkMins": 9
-   },
-   "area": "Leyton",
-   "tier": 2,
-   "cycleMins": 39,
-   "availability": {
-    "kind": "unknown",
-    "date": null,
-    "flag": "unknown",
-    "text": null
-   },
-   "tags": [],
-   "id": "rm:96154164",
-   "price": 1800,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/96154164"
-    }
-   ],
-   "description": "",
-   "firstSeen": "2026-12-04T15:58:40Z",
-   "priceHistory": [
-    [
-     "2026-12-04T15:58:40Z",
-     1900
-    ],
-    [
-     "2026-12-16T18:03:11Z",
-     1800
-    ]
-   ],
-   "reducedFrom": 1900
   },
   {
    "source": "rightmove",
