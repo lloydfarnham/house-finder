@@ -1,7 +1,7 @@
 {
  "lastResults": {
   "rightmove": {
-   "at": "2026-12-19T13:13:51Z",
+   "at": "2026-12-19T17:40:23Z",
    "items": [
     {
      "key": "rm:96226404",
@@ -649,11 +649,11 @@
      "propertyType": "Flat",
      "lat": 51.53199,
      "lon": -0.10774,
-     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
+     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f1026115c/94049262/f1026115c714ccd583e56d931970edd5_max_476x317.jpeg",
      "images": [
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f1026115c/94049262/f1026115c714ccd583e56d931970edd5_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79f32f451/94049262/79f32f45185941806e40debd1af95426_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5278b1334/94049262/5278b133493c6e0ad2af4f62624e3a98_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d37fb83be/94049262/d37fb83bee84c58181424809a140eb3e_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/75cd5414f/94049262/75cd5414fad74430965595d36947a0fc_max_476x317.jpeg",
@@ -3184,81 +3184,6 @@
      ]
     },
     {
-     "key": "rm:96006555",
-     "source": "rightmove",
-     "sourceId": "96006555",
-     "url": "https://www.rightmove.co.uk/properties/96006555",
-     "title": "2 bedroom apartment",
-     "address": "Byron Court, 7 Makepeace Road",
-     "pricePcm": 2000,
-     "priceText": "£2,000 pcm",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Apartment",
-     "lat": 51.58378,
-     "lon": 0.02621,
-     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dc5ce3ed8/96006555/dc5ce3ed822a5865a33609de6f7517fb_max_476x317.jpeg",
-     "images": [
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dc5ce3ed8/96006555/dc5ce3ed822a5865a33609de6f7517fb_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fd6628602/96006555/fd6628602c035948b82119c50d4fb297_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/56120715a/96006555/56120715a9a1853bbaf00fd3147b435c_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bc87819e6/96006555/bc87819e6a323ac1c0fa83fcc700de78_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/efccedbf4/96006555/efccedbf4cb62f8238fa721984a6c57b_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2b115c6ce/96006555/2b115c6ced6a12007accf88eca15b447_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7b8c754c6/96006555/7b8c754c603343d530a1dc7e88283f65_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8d84d8029/96006555/8d84d8029774d23d1c768c889bbf16a1_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8214db947/96006555/8214db94730a75e052636655a3251d05_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5e127198f/96006555/5e127198fce05fa1f618b528feb6831d_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/eb98d954b/96006555/eb98d954bf9f5e668a4f0e8b95ee987b_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cc3e651c7/96006555/cc3e651c7e656e8b25856a0b49280719_max_476x317.jpeg"
-     ],
-     "agent": "Martin & Co",
-     "addedText": "Added on 01/12/2026",
-     "firstVisible": "2026-12-01T11:53:49Z",
-     "summary": "* ALLOCATED PARKING SPACE * 0.5 MILES TO STATION * MODERN BUILD * TOP FLOOR (3RD) * UNFURNISHED * MODERN THROUGHOUT * DOUBLE GLAZED * ELECTRIC HEATING *",
-     "availableText": "2027-02-01T00:00:00Z",
-     "features": [
-      "TOP FLOOR",
-      "UNURNISHED",
-      "OFF STREET PARKING",
-      "KITCHEN WITH APPLIANCES",
-      "MODERN THROUGHOUT",
-      "ELECTRIC HEATING & DOUBLE GLAZED",
-      "EPC - C, COUNCIL TAX - D",
-      "EASY ACCESS TO STATION & HIGH ST"
-     ],
-     "letAgreed": false,
-     "searchedStation": "Snaresbrook",
-     "station": {
-      "name": "Snaresbrook",
-      "lines": [
-       "Central"
-      ],
-      "mode": "tube",
-      "walkMins": 7,
-      "distanceM": 460
-     },
-     "tube": {
-      "name": "Snaresbrook",
-      "lines": [
-       "Central"
-      ],
-      "walkMins": 7
-     },
-     "area": "Wanstead",
-     "tier": 2,
-     "cycleMins": 53,
-     "availability": {
-      "kind": "date",
-      "date": "2027-02-01",
-      "flag": "late",
-      "text": "Available 1 Feb 2027"
-     },
-     "tags": [
-      "Unfurnished"
-     ]
-    },
-    {
      "key": "rm:96290319",
      "source": "rightmove",
      "sourceId": "96290319",
@@ -5012,7 +4937,7 @@
    ]
   },
   "onthemarket": {
-   "at": "2026-12-19T13:15:31Z",
+   "at": "2026-12-19T17:42:02Z",
    "items": [
     {
      "key": "otm:20330731",
@@ -5159,7 +5084,7 @@
       "https://media.onthemarket.com/properties/20120372/1656058759/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
-     "addedText": "Reduced > 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -7315,11 +7240,11 @@
      "propertyType": "Flat",
      "lat": 51.532058,
      "lon": -0.107583,
-     "image": "https://media.onthemarket.com/properties/20498563/1650418126/image-0-480x320.jpg",
+     "image": "https://media.onthemarket.com/properties/20498563/1650418136/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20498563/1650418126/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20498563/1650418126/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20498563/1650418126/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20498563/1650418136/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20498563/1650418136/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20498563/1650418136/image-2-480x320.jpg",
       "https://media.onthemarket.com/properties/20498563/1650418136/image-3-480x320.jpg",
       "https://media.onthemarket.com/properties/20498563/1650418136/image-4-480x320.jpg"
      ],
@@ -7585,95 +7510,6 @@
      "searchedStation": "Angel"
     },
     {
-     "key": "otm:20948385",
-     "source": "onthemarket",
-     "sourceId": "20948385",
-     "url": "https://www.onthemarket.com/details/20948385/",
-     "title": "2 bedroom flat to rent",
-     "address": "Marlborough Road, Archway N19",
-     "pricePcm": 1820,
-     "priceText": "£1,820",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.564356,
-     "lon": -0.127709,
-     "image": "https://media.onthemarket.com/properties/20948385/1664947506/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20948385/1664947506/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20948385/1664947506/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20948385/1664947506/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20948385/1664947506/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20948385/1664947506/image-4-480x320.jpg"
-     ],
-     "agent": "One to One Estates - Archway",
-     "addedText": "Added < 14 days",
-     "summary": "",
-     "availableText": "16 January.",
-     "letAgreed": false,
-     "searchedStation": "Angel",
-     "features": [
-      "Online viewing",
-      "495 sq ft floor area",
-      "Nearest station 0.1mi."
-     ],
-     "description": " A beautiful ground floor flat in a period house located close to Archway tube station, comprises two double bedrooms (no lounge) , separate fitted kitchen with washing machine giving direct access to rear private patio garden, bath with shower, wooden floors, gas central heated (new boiler), furnished, available from 16 January. ",
-     "furnished": "Furnished",
-     "station": {
-      "name": "Archway",
-      "lines": [
-       "Northern"
-      ],
-      "mode": "tube",
-      "walkMins": 9,
-      "distanceM": 535
-     },
-     "tube": {
-      "name": "Archway",
-      "lines": [
-       "Northern"
-      ],
-      "walkMins": 9
-     },
-     "area": "Archway",
-     "tier": 2,
-     "cycleMins": 17,
-     "availability": {
-      "kind": "date",
-      "date": "2027-01-16",
-      "flag": "ok",
-      "text": "Available 16 Jan 2027"
-     },
-     "tags": [
-      "Garden",
-      "Patio",
-      "Furnished"
-     ]
-    },
-    {
-     "key": "otm:46138",
-     "source": "onthemarket",
-     "sourceId": "46138",
-     "url": "https://www.onthemarket.com/agents/branch/one-to-one-estates-archway/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Angel"
-    },
-    {
      "key": "otm:20950456",
      "source": "onthemarket",
      "sourceId": "20950456",
@@ -7826,6 +7662,95 @@
       "No Agent Fees",
       "Property Reference Number: 3150391"
      ]
+    },
+    {
+     "key": "otm:20990684",
+     "source": "onthemarket",
+     "sourceId": "20990684",
+     "url": "https://www.onthemarket.com/details/20990684/",
+     "title": "2 bedroom flat to rent",
+     "address": "Marlborough Road, Archway N19",
+     "pricePcm": 1820,
+     "priceText": "£1,820",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.564356,
+     "lon": -0.127709,
+     "image": "https://media.onthemarket.com/properties/20990684/1667662267/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20990684/1667662267/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20990684/1667662267/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20990684/1667662267/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20990684/1667662267/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20990684/1667662267/image-4-480x320.jpg"
+     ],
+     "agent": "One to One Estates - Archway",
+     "addedText": "Added today",
+     "summary": "",
+     "availableText": "16 January.",
+     "letAgreed": false,
+     "searchedStation": "Angel",
+     "features": [
+      "Online viewing",
+      "495 sq ft floor area",
+      "Nearest station 0.1mi."
+     ],
+     "description": " A beautiful ground floor flat in a period house located close to Archway tube station, comprises two double bedrooms (no lounge) , separate fitted kitchen with washing machine giving direct access to rear private patio garden, bath with shower, wooden floors, gas central heated (new boiler), furnished, available from 16 January. ",
+     "furnished": "Furnished",
+     "station": {
+      "name": "Archway",
+      "lines": [
+       "Northern"
+      ],
+      "mode": "tube",
+      "walkMins": 9,
+      "distanceM": 535
+     },
+     "tube": {
+      "name": "Archway",
+      "lines": [
+       "Northern"
+      ],
+      "walkMins": 9
+     },
+     "area": "Archway",
+     "tier": 2,
+     "cycleMins": 17,
+     "availability": {
+      "kind": "date",
+      "date": "2027-01-16",
+      "flag": "ok",
+      "text": "Available 16 Jan 2027"
+     },
+     "tags": [
+      "Garden",
+      "Patio",
+      "Furnished"
+     ]
+    },
+    {
+     "key": "otm:46138",
+     "source": "onthemarket",
+     "sourceId": "46138",
+     "url": "https://www.onthemarket.com/agents/branch/one-to-one-estates-archway/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Angel"
     },
     {
      "key": "otm:20635853",
@@ -8835,62 +8760,6 @@
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Manor House"
-    },
-    {
-     "key": "otm:20884088",
-     "source": "onthemarket",
-     "sourceId": "20884088",
-     "url": "https://www.onthemarket.com/details/20884088/",
-     "title": "2 bedroom flat to rent",
-     "address": "543 Green Lanes, Palmers Green",
-     "pricePcm": 1950,
-     "priceText": "£1,950",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.624655,
-     "lon": -0.101523,
-     "image": "https://media.onthemarket.com/properties/20884088/1663152159/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20884088/1663152159/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20884088/1663152159/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20884088/1663152159/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20884088/1663152159/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20884088/1663152159/image-4-480x320.jpg"
-     ],
-     "agent": "Peter Michael Estates & Lettings - Palmers Green",
-     "addedText": "Added < 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Wood Green",
-     "features": [
-      "Flat - Unfurnished",
-      "2 Beds   1 Reception"
-     ]
-    },
-    {
-     "key": "otm:46799",
-     "source": "onthemarket",
-     "sourceId": "46799",
-     "url": "https://www.onthemarket.com/agents/branch/peter-michael-estates-and-lettings-palmers-green/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Wood Green"
     },
     {
      "key": "otm:20864084",
@@ -10168,45 +10037,101 @@
      ]
     },
     {
-     "key": "otm:20539309",
+     "key": "otm:12491396",
      "source": "onthemarket",
-     "sourceId": "20539309",
-     "url": "https://www.onthemarket.com/details/20539309/",
-     "title": "2 bedroom flat to rent",
-     "address": "Alexandra Park Road London N10",
-     "pricePcm": 2000,
-     "priceText": "£2,000",
+     "sourceId": "12491396",
+     "url": "https://www.onthemarket.com/details/12491396/",
+     "title": "2 bedroom apartment to rent",
+     "address": "Brownlow Road, Bounds Green",
+     "pricePcm": 1895,
+     "priceText": "£1,895",
      "beds": 2,
      "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.596954,
-     "lon": -0.143352,
-     "image": "https://media.onthemarket.com/properties/20539309/1659789587/image-0-480x320.jpg",
+     "propertyType": "Apartment",
+     "lat": 51.611189,
+     "lon": -0.122479,
+     "image": "https://media.onthemarket.com/properties/12491396/1667664628/image-0-480x320.png",
      "images": [
-      "https://media.onthemarket.com/properties/20539309/1659789587/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20539309/1659789587/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20539309/1659789587/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20539309/1659789587/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20539309/1659789587/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/12491396/1667664628/image-0-480x320.png",
+      "https://media.onthemarket.com/properties/12491396/1667664628/image-1-480x320.png",
+      "https://media.onthemarket.com/properties/12491396/1667664628/image-2-480x320.png",
+      "https://media.onthemarket.com/properties/12491396/1667664628/image-3-480x320.png",
+      "https://media.onthemarket.com/properties/12491396/1667664628/image-4-480x320.png"
      ],
-     "agent": "Hamptons - Muswell Hill",
+     "agent": "Peter Michael Estates & Lettings - Palmers Green",
+     "addedText": "Added today",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Wood Green",
+     "features": [
+      "Apartment - Part Furnished",
+      "2 Beds   1 Reception"
+     ]
+    },
+    {
+     "key": "otm:46799",
+     "source": "onthemarket",
+     "sourceId": "46799",
+     "url": "https://www.onthemarket.com/agents/branch/peter-michael-estates-and-lettings-palmers-green/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Wood Green"
+    },
+    {
+     "key": "otm:20350093",
+     "source": "onthemarket",
+     "sourceId": "20350093",
+     "url": "https://www.onthemarket.com/details/20350093/",
+     "title": "2 bedroom house to rent",
+     "address": "Wilbury Way, London, N18",
+     "pricePcm": 1900,
+     "priceText": "£1,900",
+     "beds": 2,
+     "baths": 2,
+     "propertyType": "House",
+     "lat": 51.61168,
+     "lon": -0.078811,
+     "image": "https://media.onthemarket.com/properties/20350093/1657480984/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-4-480x320.jpg"
+     ],
+     "agent": "Knights Residential - Edmonton",
      "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Wood Green",
      "features": [
-      "Two double bedrooms",
-      "First floor period conversion",
-      "Double glazing windows",
-      "Main bedroom has built-in storage"
+      "Two bedrooms",
+      "Front reception room",
+      "Fitted kitchen",
+      "Private rear garden"
      ]
     },
     {
-     "key": "otm:73918",
+     "key": "otm:46732",
      "source": "onthemarket",
-     "sourceId": "73918",
-     "url": "https://www.onthemarket.com/agents/branch/hamptons-muswell-hill/",
+     "sourceId": "46732",
+     "url": "https://www.onthemarket.com/agents/branch/knights-residential-edmonton/",
      "title": "",
      "address": "",
      "pricePcm": null,
@@ -14437,38 +14362,71 @@
      "searchedStation": "Wanstead"
     },
     {
-     "key": "otm:4265723",
+     "key": "otm:20990609",
      "source": "onthemarket",
-     "sourceId": "4265723",
-     "url": "https://www.onthemarket.com/details/4265723/",
+     "sourceId": "20990609",
+     "url": "https://www.onthemarket.com/details/20990609/",
      "title": "2 bedroom flat to rent",
-     "address": "Albany Road, London",
-     "pricePcm": 1700,
-     "priceText": "£1,700",
+     "address": "Axon Place, Ilford IG1",
+     "pricePcm": 1800,
+     "priceText": "£1,800",
      "beds": 2,
      "baths": 1,
      "propertyType": "Flat",
-     "lat": 51.55061485,
-     "lon": 0.0436905,
-     "image": "https://media.onthemarket.com/properties/4265723/1667450799/image-0-480x320.jpg",
+     "lat": 51.560322,
+     "lon": 0.076801,
+     "image": "https://media.onthemarket.com/properties/20990609/1667652401/image-0-480x320.png",
      "images": [
-      "https://media.onthemarket.com/properties/4265723/1667450799/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/4265723/1666887749/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/4265723/1667450799/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/4265723/1663530963/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/4265723/1663530963/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/20990609/1667652401/image-0-480x320.png",
+      "https://media.onthemarket.com/properties/20990609/1667652401/image-1-480x320.png",
+      "https://media.onthemarket.com/properties/20990609/1667652401/image-2-480x320.png",
+      "https://media.onthemarket.com/properties/20990609/1667652401/image-3-480x320.png",
+      "https://media.onthemarket.com/properties/20990609/1667652401/image-4-480x320.png"
      ],
-     "agent": "haart Estate Agents - Stratford",
-     "addedText": "Added < 14 days",
+     "agent": "Josh Properties - Ilford",
+     "addedText": "Added today",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Wanstead",
      "features": [
-      "Private terraced area",
-      "Separate modern kitchen",
-      "Spacious modern bathroom",
-      "Great location"
+      "505 sq ft floor area",
+      "Nearest station 0.4mi."
+     ]
+    },
+    {
+     "key": "otm:20812027",
+     "source": "onthemarket",
+     "sourceId": "20812027",
+     "url": "https://www.onthemarket.com/details/20812027/",
+     "title": "2 bedroom maisonette to rent",
+     "address": "Chigwell Road, Woodford green",
+     "pricePcm": 1750,
+     "priceText": "£1,750",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Maisonette",
+     "lat": 51.600020007044,
+     "lon": 0.042489962672,
+     "image": "https://media.onthemarket.com/properties/20812027/1666887729/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20812027/1666887729/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20812027/1660453733/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20812027/1663526423/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20812027/1663526423/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20812027/1663526423/image-4-480x320.jpg"
+     ],
+     "agent": "haart Estate Agents - Walthamstow",
+     "addedText": "Added > 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Wanstead",
+     "features": [
+      "Large Living Space",
+      "Recently Refurbished",
+      "Partly Furnished",
+      "Available Immediately"
      ]
     },
     {
@@ -19508,6 +19466,12 @@
    ],
    "furnished": "Unfurnished",
    "_at": "2026-12-18T18:56:29Z"
+  },
+  "otm:20990684": {
+   "availableText": "16 January.",
+   "description": " A beautiful ground floor flat in a period house located close to Archway tube station, comprises two double bedrooms (no lounge) , separate fitted kitchen with washing machine giving direct access to rear private patio garden, bath with shower, wooden floors, gas central heated (new boiler), furnished, available from 16 January. ",
+   "furnished": "Furnished",
+   "_at": "2026-12-19T17:42:03Z"
   }
  },
  "aliases": {
@@ -20076,7 +20040,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:94789998": {
    "firstSeen": "2026-11-01T21:19:13Z",
@@ -20139,7 +20103,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:93937143": {
    "firstSeen": "2026-11-01T21:19:13Z",
@@ -20502,7 +20466,7 @@
      1550
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:94553520": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20631,7 +20595,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:94588494": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20649,7 +20613,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:94044006": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20922,7 +20886,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:94732923": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21023,7 +20987,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:94378821": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21245,7 +21209,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:17128456": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21255,7 +21219,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20365794": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21284,7 +21248,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20575470": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21353,7 +21317,7 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20388898": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21363,7 +21327,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20290981": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21906,7 +21870,7 @@
      1700
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20721604": {
    "firstSeen": "2026-11-10T15:39:00Z",
@@ -22023,7 +21987,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95405691": {
    "firstSeen": "2026-11-12T16:02:30Z",
@@ -22269,7 +22233,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95621361": {
    "firstSeen": "2026-11-18T16:30:38Z",
@@ -22331,7 +22295,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95652831": {
    "firstSeen": "2026-11-19T16:37:07Z",
@@ -22374,7 +22338,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20787555": {
    "firstSeen": "2026-11-19T16:37:07Z",
@@ -22384,7 +22348,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20782780": {
    "firstSeen": "2026-11-19T16:37:07Z",
@@ -22424,7 +22388,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95696127": {
    "firstSeen": "2026-11-20T16:10:40Z",
@@ -22526,7 +22490,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20799413": {
    "firstSeen": "2026-11-22T15:20:42Z",
@@ -22540,7 +22504,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:94863036": {
    "firstSeen": "2026-11-23T19:18:56Z",
@@ -22561,7 +22525,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95453799": {
    "firstSeen": "2026-11-23T19:18:56Z",
@@ -22587,7 +22551,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95734941": {
    "firstSeen": "2026-11-23T19:18:56Z",
@@ -22619,7 +22583,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95795775": {
    "firstSeen": "2026-11-24T18:56:57Z",
@@ -22644,7 +22608,7 @@
      1650
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95844990": {
    "firstSeen": "2026-11-25T18:02:20Z",
@@ -22665,7 +22629,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95826750": {
    "firstSeen": "2026-11-25T18:02:20Z",
@@ -22690,7 +22654,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20817790": {
    "firstSeen": "2026-11-25T18:02:20Z",
@@ -22700,7 +22664,7 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:94502442": {
    "firstSeen": "2026-11-26T17:47:05Z",
@@ -22743,7 +22707,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95869506": {
    "firstSeen": "2026-11-26T17:47:05Z",
@@ -22845,7 +22809,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20834132": {
    "firstSeen": "2026-11-28T16:14:35Z",
@@ -22855,7 +22819,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95816226": {
    "firstSeen": "2026-12-03T09:04:48Z",
@@ -22887,7 +22851,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:7170148": {
    "firstSeen": "2026-12-03T09:04:48Z",
@@ -22930,7 +22894,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95648094": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22951,7 +22915,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96150858": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22961,7 +22925,7 @@
      1646
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96154164": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22986,7 +22950,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95009727": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22996,7 +22960,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:19838290": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -23006,7 +22970,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20871079": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -23016,7 +22980,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96168459": {
    "firstSeen": "2026-12-05T16:24:50Z",
@@ -23026,7 +22990,7 @@
      1650
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:4069733": {
    "firstSeen": "2026-12-05T16:24:50Z",
@@ -23058,7 +23022,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96198561": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -23068,7 +23032,7 @@
      1999
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96214299": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -23078,7 +23042,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95890623": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -23088,7 +23052,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96266700": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -23109,7 +23073,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96198189": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -23119,7 +23083,7 @@
      1700
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20880328": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -23140,7 +23104,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96450846": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23150,7 +23114,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96525432": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23160,7 +23124,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96340146": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23170,7 +23134,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96434700": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23180,7 +23144,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96477924": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23212,7 +23176,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96491316": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23244,7 +23208,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95892267": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23254,7 +23218,7 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96506157": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23264,7 +23228,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96291513": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23274,7 +23238,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96445026": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23284,7 +23248,7 @@
      1650
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:95533221": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23294,7 +23258,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20907932": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23304,7 +23268,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20778207": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23314,7 +23278,7 @@
      1995
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:19283993": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23324,7 +23288,7 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20961734": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23334,7 +23298,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96538911": {
    "firstSeen": "2026-12-17T14:22:08Z",
@@ -23355,7 +23319,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:19834612": {
    "firstSeen": "2026-12-17T14:22:08Z",
@@ -23365,7 +23329,7 @@
      1675
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96562440": {
    "firstSeen": "2026-12-17T19:47:44Z",
@@ -23375,7 +23339,7 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96564072": {
    "firstSeen": "2026-12-17T19:47:44Z",
@@ -23385,7 +23349,7 @@
      1890
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20981487": {
    "firstSeen": "2026-12-17T19:47:44Z",
@@ -23395,7 +23359,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96577353": {
    "firstSeen": "2026-12-18T13:53:22Z",
@@ -23405,7 +23369,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "otm:20983317": {
    "firstSeen": "2026-12-18T13:53:22Z",
@@ -23415,7 +23379,7 @@
      1350
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   },
   "rm:96593541": {
    "firstSeen": "2026-12-18T18:56:29Z",
@@ -23425,10 +23389,10 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-19T13:15:31Z"
+   "lastSeen": "2026-12-19T17:42:03Z"
   }
  },
- "lastRun": "2026-12-19T13:15:31Z",
+ "lastRun": "2026-12-19T17:42:03Z",
  "onthemarketSlugs": {
   "Mile End": "mile-end-london"
  }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T13:15:31Z",
+ "generatedAt": "2026-12-19T17:42:03Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -57,21 +57,21 @@
  "sources": {
   "Rightmove": {
    "ok": true,
-   "found": 81,
-   "at": "2026-12-19T13:13:51Z"
+   "found": 80,
+   "at": "2026-12-19T17:40:23Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 346,
-   "at": "2026-12-19T13:15:31Z"
+   "found": 347,
+   "at": "2026-12-19T17:42:02Z"
   }
  },
  "excluded": {
-  "too far from a station": 171,
+  "too far from a station": 172,
   "excluded area": 15,
   "keyword": 2,
   "price": 130,
-  "available after January": 5,
+  "available after January": 4,
   "no living space": 1,
   "location": 1
  },
@@ -4859,11 +4859,11 @@
    "propertyType": "Flat",
    "lat": 51.53199,
    "lon": -0.10774,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f1026115c/94049262/f1026115c714ccd583e56d931970edd5_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f1026115c/94049262/f1026115c714ccd583e56d931970edd5_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79f32f451/94049262/79f32f45185941806e40debd1af95426_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5278b1334/94049262/5278b133493c6e0ad2af4f62624e3a98_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d37fb83be/94049262/d37fb83bee84c58181424809a140eb3e_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/75cd5414f/94049262/75cd5414fad74430965595d36947a0fc_max_476x317.jpeg",
