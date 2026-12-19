@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T18:56:29Z",
+ "generatedAt": "2026-12-19T13:15:31Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -58,19 +58,19 @@
   "Rightmove": {
    "ok": true,
    "found": 81,
-   "at": "2026-12-18T18:54:53Z"
+   "at": "2026-12-19T13:13:51Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 337,
-   "at": "2026-12-18T18:56:28Z"
+   "found": 346,
+   "at": "2026-12-19T13:15:31Z"
   }
  },
  "excluded": {
-  "too far from a station": 167,
-  "excluded area": 12,
+  "too far from a station": 171,
+  "excluded area": 15,
   "keyword": 2,
-  "price": 127,
+  "price": 130,
   "available after January": 5,
   "no living space": 1,
   "location": 1
@@ -100,7 +100,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/322fa5b71/96593541/322fa5b719fc1f3dda5d2b2cbb7638fc_max_476x317.jpeg"
    ],
    "agent": "Payne & Co",
-   "addedText": "Added today",
+   "addedText": "Added yesterday",
    "firstVisible": "2026-12-18T14:53:18Z",
    "summary": "We are pleased to offer this large 2 bedroom maisonette in Hove Avenue, Walthamstow E17. The property has been totally refurbished throughout to a high standard, benefits to include a fully fitted Kitchen with hob/oven, fridge/freezer and washing machine, large lounge/dining area, 2 good size be...",
    "availableText": "2026-12-18T00:00:00Z",
@@ -270,7 +270,7 @@
     "https://media.onthemarket.com/properties/20983317/1667064726/image-4-480x320.jpg"
    ],
    "agent": "Redburry Group - London",
-   "addedText": "Added today",
+   "addedText": "Added yesterday",
    "summary": "",
    "availableText": null,
    "features": [
@@ -348,7 +348,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d05e55a2e/96562440/d05e55a2e3de4a0cb8973890cb5c5cb1_max_476x317.jpeg"
    ],
    "agent": "OpenRent",
-   "addedText": "Added yesterday",
+   "addedText": "Added on 17/12/2026",
    "firstVisible": "2026-12-17T15:07:10Z",
    "summary": "Beautifully presented, newly built two-bedroom ground-floor flat, offered fully furnished and finished to an exceptionally high standard.The property features a generous open-plan kitchen and livi... ** Property Reference: 3148969 **",
    "availableText": "2026-12-17T00:00:00Z",
@@ -436,7 +436,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/86908141c/96564072/86908141c6d7ca8bb8feb437e0a2fb32_max_476x317.jpeg"
    ],
    "agent": "Portico",
-   "addedText": "Added yesterday",
+   "addedText": "Added on 17/12/2026",
    "firstVisible": "2026-12-17T15:41:21Z",
    "summary": "TWO BEDROOM FIRST FLOOR APARTMENT IN PERFECT LOCATION - NO DEPOSIT OPTION AVAILABLE",
    "availableText": "2026-12-31T00:00:00Z",
@@ -522,7 +522,7 @@
     "https://media.onthemarket.com/properties/20981487/1666862218/image-4-480x320.jpeg"
    ],
    "agent": "Axsa Property Services - London",
-   "addedText": "Added yesterday",
+   "addedText": "Added < 7 days",
    "summary": "",
    "availableText": null,
    "features": [
@@ -602,7 +602,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0d4b57d5f/96226404/0d4b57d5f774a297d2b2970653364f77_max_476x317.jpeg"
    ],
    "agent": "Capital Heights Estate Agents",
-   "addedText": "Reduced yesterday",
+   "addedText": "Reduced on 17/12/2026",
    "firstVisible": "2026-12-07T17:45:04Z",
    "summary": "Capital Heights are pleased bring to the market this stunning two bedroom recently refurbished apartment, located in this stunning period conversion in Stepney E1. The property offers a good size living room with a lovely open plan kitchen. The Bedrooms are both good size doubles and you also hav...",
    "availableText": "2027-01-04T00:00:00Z",
@@ -686,7 +686,7 @@
     "https://media.onthemarket.com/properties/19834612/1666634785/image-4-480x320.jpg"
    ],
    "agent": "Kaseer Properties - Edmonton",
-   "addedText": "Added yesterday",
+   "addedText": "Added < 7 days",
    "summary": "",
    "availableText": null,
    "features": [
@@ -1380,12 +1380,12 @@
    "propertyType": "Apartment",
    "lat": 51.584199,
    "lon": 0.018731,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f26382665/95892267/f26382665a2f3108d2f51ccb47ac6259_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d71f6b36/95892267/1d71f6b36b12a6a75db727259518bc74_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f26382665/95892267/f26382665a2f3108d2f51ccb47ac6259_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d71f6b36/95892267/1d71f6b36b12a6a75db727259518bc74_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7fc62d0a6/95892267/7fc62d0a6a37d6a79ef2b4eb5f75c1ff_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a2bce6cff/95892267/a2bce6cff4e73dfe98dd197ec33f4fc0_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d71f6b36/95892267/1d71f6b36b12a6a75db727259518bc74_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f26382665/95892267/f26382665a2f3108d2f51ccb47ac6259_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5b154e701/95892267/5b154e7013ccdd751b454cc962aa1431_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/288c75082/95892267/288c75082e84902e5537d3f719e96a2d_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/52b646a1b/95892267/52b646a1b9d2178ee9c44cecf3de5a30_max_476x317.jpeg",
@@ -2263,6 +2263,93 @@
   },
   {
    "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96214299",
+   "title": "2 bedroom flat",
+   "address": "Adelaide Road, Leyton",
+   "priceText": "£1,900 pcm",
+   "beds": 2,
+   "baths": 2,
+   "propertyType": "Flat",
+   "lat": 51.558761,
+   "lon": -0.008069,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/90e547bac/96214299/90e547baccf2950a2d5be001ab18c3c3_max_476x317.jpeg",
+   "images": [
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/90e547bac/96214299/90e547baccf2950a2d5be001ab18c3c3_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6d1ac3846/96214299/6d1ac38462474a1bc60922ecf2d66d2d_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fda07a269/96214299/fda07a2695abe3a5a7423fcc62379128_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/99c0cecc8/96214299/99c0cecc8f317fe5669272d8f866d090_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/909582e08/96214299/909582e080bca2f47511450ae0a8de49_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d008c3202/96214299/d008c3202a32f5286d242cdb6ac809fa_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cedc2944d/96214299/cedc2944d62216873dbca22aa2ede36d_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ae96b1c22/96214299/ae96b1c22497840c21aaa757b029580f_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/280817dfe/96214299/280817dfe6c049c39f45e68850929bae_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9e1b0e5ba/96214299/9e1b0e5ba697871c647399020a963193_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7f8e69eb7/96214299/7f8e69eb71f4da2c06b1af6bb38e2de7_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/90174cf4d/96214299/90174cf4d7dea0b46a1bdb727943c493_max_476x317.jpeg"
+   ],
+   "agent": "The Stow Brothers",
+   "addedText": "Added on 07/12/2026",
+   "firstVisible": "2026-12-07T15:02:37Z",
+   "summary": "A thoughtfully arranged two double bedroom apartment set within the historic Technical Institute on Adelaide Road, right in the heart of Leyton. This is a well-loved pocket of London, where grand architecture meets a lively high street and weekends naturally spill towards independent ca...",
+   "availableText": "2026-12-11T00:00:00Z",
+   "features": [
+    "Two Double Bedroom Apartment",
+    "Large Reception",
+    "Two Bathrooms (One En-suite)",
+    "Large Windows",
+    "Modern Kitchen Units",
+    "Set Within a Historic Building",
+    "Moments to Leyton Station",
+    "Close to the Olympic Park",
+    "No Parking Available",
+    "Holding Deposit: equivalent to one week's rent capped at £400"
+   ],
+   "station": {
+    "name": "Leyton",
+    "lines": [
+     "Central"
+    ],
+    "mode": "tube",
+    "walkMins": 5,
+    "distanceM": 307
+   },
+   "tube": {
+    "name": "Leyton",
+    "lines": [
+     "Central"
+    ],
+    "walkMins": 5
+   },
+   "area": "Leyton",
+   "tier": 2,
+   "cycleMins": 39,
+   "availability": {
+    "kind": "date",
+    "date": "2026-12-11",
+    "flag": "ok",
+    "text": "Available 11 Dec 2026"
+   },
+   "tags": [],
+   "id": "rm:96214299",
+   "price": 1900,
+   "links": [
+    {
+     "source": "rightmove",
+     "label": "Rightmove",
+     "url": "https://www.rightmove.co.uk/properties/96214299"
+    }
+   ],
+   "description": "",
+   "firstSeen": "2026-12-08T19:36:31Z",
+   "priceHistory": [
+    [
+     "2026-12-08T19:36:31Z",
+     1900
+    ]
+   ]
+  },
+  {
+   "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/95890623",
    "title": "2 bedroom apartment",
    "address": "Granleigh Road, London, E11",
@@ -2614,11 +2701,11 @@
    "propertyType": "Flat",
    "lat": 51.52808,
    "lon": -0.01837,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b2c51dab/93119172/8b2c51dab815238c518e4a3904bf0d01_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e8d3189/93119172/63e8d3189045a39d63f32ea0c3d9c4cd_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b2c51dab/93119172/8b2c51dab815238c518e4a3904bf0d01_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e8d3189/93119172/63e8d3189045a39d63f32ea0c3d9c4cd_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e9dfaae0/93119172/8e9dfaae0b7065b18fae6064d00cbe2c_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9a7707f10/93119172/9a7707f10750d19da7722f9369274113_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b2c51dab/93119172/8b2c51dab815238c518e4a3904bf0d01_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/33c9993c6/93119172/33c9993c691dd4e5819a31b8e3ccb4c7_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fcf8fe343/93119172/fcf8fe34372fdac0e211c3a78f2a4978_max_476x317.jpeg"
    ],
@@ -3614,7 +3701,7 @@
    "url": "https://www.rightmove.co.uk/properties/95840355",
    "title": "2 bedroom flat",
    "address": "Callis Road, Walthamstow, E17",
-   "priceText": "£2,000 pcm",
+   "priceText": "£1,900 pcm",
    "beds": 2,
    "baths": 1,
    "propertyType": "Flat",
@@ -3684,7 +3771,7 @@
    ],
    "furnished": "Unfurnished",
    "id": "rm:95840355",
-   "price": 2000,
+   "price": 1900,
    "links": [
     {
      "source": "rightmove",
@@ -3703,8 +3790,13 @@
     [
      "2026-11-25T18:02:20Z",
      2000
+    ],
+    [
+     "2026-12-19T13:15:31Z",
+     1900
     ]
-   ]
+   ],
+   "reducedFrom": 2000
   },
   {
    "source": "onthemarket",
@@ -3783,101 +3875,6 @@
   },
   {
    "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/95005338",
-   "title": "2 bedroom apartment",
-   "address": "Barry Blandford Way, E3",
-   "priceText": "£2,000 pcm",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Apartment",
-   "lat": 51.52069,
-   "lon": -0.01697,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b6a9abea3/95005338/b6a9abea30b7510f4be50a06898b94b1_max_476x317.jpeg",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b6a9abea3/95005338/b6a9abea30b7510f4be50a06898b94b1_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b5bf85af0/95005338/b5bf85af0676f0899016704f252118c5_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/930c22d4d/95005338/930c22d4d82c26bbad4fa81a949ec944_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a9ad66586/95005338/a9ad66586fcbbabbd1e7d56260651e53_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/eadb8543a/95005338/eadb8543a59b33700170c0ea1aa3a90a_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/95b4c09ef/95005338/95b4c09ef86a9a99df0915ba83c4dea5_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c8a0f0cc8/95005338/c8a0f0cc8d0e3287cda1dc513bdf808c_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b3a2900ea/95005338/b3a2900eadc8adae7af73256a1152045_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8d46f460a/95005338/8d46f460a54731dd515ded977df93b53_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ff15c7cd1/95005338/ff15c7cd11c30104825b0c248e35f8c1_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/556ad7a0b/95005338/556ad7a0b22e79ae340f395c25ea8778_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c1478491/95005338/7c1478491cc1c521a8e2597165ed285e_max_476x317.jpeg"
-   ],
-   "agent": "Hamptons",
-   "addedText": "Reduced on 24/11/2026",
-   "firstVisible": "2026-11-02T12:34:53Z",
-   "summary": "Modern and well proportioned two bedroom apartment in Bromley-by-Bow, located within easy reach of Devons Road DLR station and Bromley-by-Bow underground station for both the District line and the Hammersmith & City line.",
-   "availableText": "2026-12-02T00:00:00Z",
-   "features": [
-    "Modern Apartment",
-    "Second Floor",
-    "Two Bedrooms",
-    "Open Plan",
-    "Balcony",
-    "Superb Location",
-    "Council Tax Band D"
-   ],
-   "station": {
-    "name": "Bromley-by-Bow",
-    "lines": [
-     "District",
-     "H&C"
-    ],
-    "mode": "tube",
-    "walkMins": 9,
-    "distanceM": 576
-   },
-   "tube": {
-    "name": "Bromley-by-Bow",
-    "lines": [
-     "District",
-     "H&C"
-    ],
-    "walkMins": 9
-   },
-   "area": "Bow",
-   "tier": 1,
-   "cycleMins": 34,
-   "availability": {
-    "kind": "date",
-    "date": "2026-12-02",
-    "flag": "early",
-    "text": "Available 2 Dec 2026"
-   },
-   "tags": [
-    "Balcony",
-    "Unfurnished"
-   ],
-   "furnished": "Unfurnished",
-   "id": "rm:95005338",
-   "price": 2000,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/95005338"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/10662599/"
-    }
-   ],
-   "description": "No Deposit Option Available For Tenants.   A contemporary two bedroom apartment ideally located just moments from Devons Road DLR.  Spanning approximately 692 square feet, the property features two generously sized double bedrooms, a stylish bathroom with Jack and Jill access and a bright open-plan living area enhanced by floor-to-ceiling windows.   The living space opens onto a full-length private balcony, perfect for outdoor relaxation or entertaining. Conveniently positioned, the apartment is just an approximate three-minute walk from Devons Road DLR and around ten minutes from Bromley-by-Bow Underground Station, offering excellent transport links across London.  All known suppliers for mobile phone and broadband services are available in this area. Information regarding broadband options and phone signal can be obtained from the Ofcom broadband and mobile coverage checker. Please contact us for further details.  It is not permitted for a tenant to register a company to the property or operate a business trade or profession from the property. ",
-   "firstSeen": "2026-11-24T18:56:57Z",
-   "priceHistory": [
-    [
-     "2026-11-24T18:56:57Z",
-     2000
-    ]
-   ]
-  },
-  {
-   "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/95378280",
    "title": "2 bedroom apartment",
    "address": "Violet Road, Bow, London, E3",
@@ -3942,9 +3939,9 @@
    },
    "tags": [
     "Balcony",
-    "Part furnished"
+    "Unfurnished"
    ],
-   "furnished": "Part furnished",
+   "furnished": "Unfurnished",
    "id": "rm:95005338",
    "price": 2000,
    "links": [
@@ -3956,10 +3953,10 @@
     {
      "source": "onthemarket",
      "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20695734/"
+     "url": "https://www.onthemarket.com/details/10662599/"
     }
    ],
-   "description": "LONG LET. Situated in a modern building, this 2 bed apartment offers easy access to the lush Brock Place Gardens and Limehouse Cut. Stylish open plan living leads onto a private balcony with picturesque suburban views.\r The Cubix Building is centrally located near green spaces such as Langdon Park, Three Mills Park and The Olympic Park. It is also a short distance from Devons Road (DLR), Langdon Park (DLR) and Bromley-by-Bow tube stations.\r Please use the reference CHPK0302227 when contacting Foxtons.",
+   "description": "No Deposit Option Available For Tenants.   A contemporary two bedroom apartment ideally located just moments from Devons Road DLR.  Spanning approximately 692 square feet, the property features two generously sized double bedrooms, a stylish bathroom with Jack and Jill access and a bright open-plan living area enhanced by floor-to-ceiling windows.   The living space opens onto a full-length private balcony, perfect for outdoor relaxation or entertaining. Conveniently positioned, the apartment is just an approximate three-minute walk from Devons Road DLR and around ten minutes from Bromley-by-Bow Underground Station, offering excellent transport links across London.  All known suppliers for mobile phone and broadband services are available in this area. Information regarding broadband options and phone signal can be obtained from the Ofcom broadband and mobile coverage checker. Please contact us for further details.  It is not permitted for a tenant to register a company to the property or operate a business trade or profession from the property. ",
    "firstSeen": "2026-11-24T18:56:57Z",
    "priceHistory": [
     [
@@ -3998,7 +3995,7 @@
    "addedText": "Reduced on 09/12/2026",
    "firstVisible": "2026-11-05T10:31:09Z",
    "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. Situated in a modern building, this 2 bed apartment offers easy access to the lush Brock Place Gardens and Limehouse Cut. Stylish open plan living leads onto a private balcony with picturesque suburban views.",
-   "availableText": "now",
+   "availableText": null,
    "features": [
     "Welcoming 2nd floor flat",
     "Private balcony accessed from the reception",
@@ -4031,18 +4028,17 @@
    "tier": 1,
    "cycleMins": 34,
    "availability": {
-    "kind": "now",
+    "kind": "unknown",
     "date": null,
-    "flag": "early",
-    "text": "Available now"
+    "flag": "unknown",
+    "text": null
    },
    "tags": [
     "Balcony",
-    "Furnished",
     "Garden",
-    "Separate lounge"
+    "Part furnished"
    ],
-   "furnished": "Furnished",
+   "furnished": "Part furnished",
    "id": "rm:95005338",
    "price": 2000,
    "links": [
@@ -4054,10 +4050,10 @@
     {
      "source": "onthemarket",
      "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20670127/"
+     "url": "https://www.onthemarket.com/details/20695734/"
     }
    ],
-   "description": "This modern and well proportioned two bedroom apartment is situated in Bromley-by-Bow.   The property is situated on the second floor, is bright and airy and boasts reception room with wooden flooring and balcony, open plan fully integrated kitchen, principal bedroom with built in wardrobe, a second double bedroom and a separate bathroom with shower over bath.   The development is located within easy reach of Devons Road DLR station (approx. 0.2 miles), offering access to Canary Wharf and the City. Bromley-by-Bow underground station is approx. 0.5 miles away and offers access to Liverpool Street, Moorgate, Euston Square and Baker Street via the Hammersmith & City line and Tower Hill, Cannon Street, Blackfriars, Westminster and Victoria via the District line. To check broadband and mobile phone coverage please visit Ofcom here ",
+   "description": "LONG LET. Situated in a modern building, this 2 bed apartment offers easy access to the lush Brock Place Gardens and Limehouse Cut. Stylish open plan living leads onto a private balcony with picturesque suburban views.\r The Cubix Building is centrally located near green spaces such as Langdon Park, Three Mills Park and The Olympic Park. It is also a short distance from Devons Road (DLR), Langdon Park (DLR) and Bromley-by-Bow tube stations.\r Please use the reference CHPK0302227 when contacting Foxtons.",
    "firstSeen": "2026-11-24T18:56:57Z",
    "priceHistory": [
     [
