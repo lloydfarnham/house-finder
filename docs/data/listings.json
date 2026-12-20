@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T17:42:03Z",
+ "generatedAt": "2026-12-20T13:19:19Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -57,25 +57,25 @@
  "sources": {
   "Rightmove": {
    "ok": true,
-   "found": 80,
-   "at": "2026-12-19T17:40:23Z"
+   "found": 81,
+   "at": "2026-12-20T13:17:47Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 347,
-   "at": "2026-12-19T17:42:02Z"
+   "found": 346,
+   "at": "2026-12-20T13:19:19Z"
   }
  },
  "excluded": {
-  "too far from a station": 172,
+  "too far from a station": 174,
   "excluded area": 15,
   "keyword": 2,
-  "price": 130,
+  "price": 129,
   "available after January": 4,
   "no living space": 1,
   "location": 1
  },
- "count": 71,
+ "count": 70,
  "listings": [
   {
    "source": "rightmove",
@@ -100,7 +100,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/322fa5b71/96593541/322fa5b719fc1f3dda5d2b2cbb7638fc_max_476x317.jpeg"
    ],
    "agent": "Payne & Co",
-   "addedText": "Added yesterday",
+   "addedText": "Added on 18/12/2026",
    "firstVisible": "2026-12-18T14:53:18Z",
    "summary": "We are pleased to offer this large 2 bedroom maisonette in Hove Avenue, Walthamstow E17. The property has been totally refurbished throughout to a high standard, benefits to include a fully fitted Kitchen with hob/oven, fridge/freezer and washing machine, large lounge/dining area, 2 good size be...",
    "availableText": "2026-12-18T00:00:00Z",
@@ -247,81 +247,6 @@
     [
      "2026-12-18T13:53:22Z",
      1850
-    ]
-   ]
-  },
-  {
-   "source": "onthemarket",
-   "url": "https://www.onthemarket.com/details/20983317/",
-   "title": "2 bedroom flat to rent",
-   "address": "Thorpe Road, London",
-   "priceText": "£1,350",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Flat",
-   "lat": 51.576471,
-   "lon": -0.076009,
-   "image": "https://media.onthemarket.com/properties/20983317/1667064726/image-0-480x320.jpg",
-   "images": [
-    "https://media.onthemarket.com/properties/20983317/1667064726/image-0-480x320.jpg",
-    "https://media.onthemarket.com/properties/20983317/1667064726/image-1-480x320.jpg",
-    "https://media.onthemarket.com/properties/20983317/1667064726/image-2-480x320.jpg",
-    "https://media.onthemarket.com/properties/20983317/1667064726/image-3-480x320.jpg",
-    "https://media.onthemarket.com/properties/20983317/1667064726/image-4-480x320.jpg"
-   ],
-   "agent": "Redburry Group - London",
-   "addedText": "Added yesterday",
-   "summary": "",
-   "availableText": null,
-   "features": [
-    "516 sq ft floor area",
-    "Nearest station 0.1mi."
-   ],
-   "furnished": "Part furnished",
-   "station": {
-    "name": "Seven Sisters",
-    "lines": [
-     "Victoria"
-    ],
-    "mode": "tube",
-    "walkMins": 10,
-    "distanceM": 642
-   },
-   "tube": {
-    "name": "Seven Sisters",
-    "lines": [
-     "Victoria"
-    ],
-    "walkMins": 10
-   },
-   "area": "Seven Sisters / Tottenham",
-   "tier": 2,
-   "cycleMins": 28,
-   "availability": {
-    "kind": "unknown",
-    "date": null,
-    "flag": "unknown",
-    "text": null
-   },
-   "tags": [
-    "Garden",
-    "Part furnished"
-   ],
-   "id": "otm:20983317",
-   "price": 1350,
-   "links": [
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20983317/"
-    }
-   ],
-   "description": "Ground-floor flat with a garden, three minutes from the train: bright 2-bed on Thorpe Road  Two-bedroom ground-floor flat, Thorpe Road, South Tottenham N15  Fancy a flat with its own garden, a Victoria line tube stop and two Overground stations all within a short walk? This ground-floor two-bed has all three, and room to stretch out.  Living room At the front of the flat, with a bay window and plenty of space (about 14'6\" x 11'4\") for a sofa, dining table and TV. There's a feature fireplace for a bit of character, and the wood-effect flooring keeps it easy to look after.  Kitchen Fresh and bright, with white gloss units, metro-tiled walls and dark worktops. It has a four-ring gas hob with oven, extractor, a sink with a pull-out tap, and space for your fridge and washing machine. A door leads straight out to the garden, handy for bins, washing or a quick breath of fresh air.  Bedrooms  Bedroom one: a good double at about 11'4\" x 9'2\", carpeted, with plenty of wall space Bedroom two: about 10' x 9'9\", with a built-in cupboard and a window looking out over the garden  Bathroom Clean white tiling, a full bath with glass shower screen and a window for natural light.  Outside A private garden of around 15ft, for morning coffees and summer evenings.  Good to know  Gas-heated with a combi boiler and radiators EPC rating C Gas safety certificate and electrical safety report both in date  Getting about  Stamford Hill (Overground): about 3 minutes' walk, with Weaver line trains to Liver",
-   "firstSeen": "2026-12-18T13:53:22Z",
-   "priceHistory": [
-    [
-     "2026-12-18T13:53:22Z",
-     1350
     ]
    ]
   },
@@ -1380,13 +1305,13 @@
    "propertyType": "Apartment",
    "lat": 51.584199,
    "lon": 0.018731,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d71f6b36/95892267/1d71f6b36b12a6a75db727259518bc74_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5b154e701/95892267/5b154e7013ccdd751b454cc962aa1431_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d71f6b36/95892267/1d71f6b36b12a6a75db727259518bc74_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5b154e701/95892267/5b154e7013ccdd751b454cc962aa1431_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7fc62d0a6/95892267/7fc62d0a6a37d6a79ef2b4eb5f75c1ff_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a2bce6cff/95892267/a2bce6cff4e73dfe98dd197ec33f4fc0_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f26382665/95892267/f26382665a2f3108d2f51ccb47ac6259_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5b154e701/95892267/5b154e7013ccdd751b454cc962aa1431_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d71f6b36/95892267/1d71f6b36b12a6a75db727259518bc74_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/288c75082/95892267/288c75082e84902e5537d3f719e96a2d_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/52b646a1b/95892267/52b646a1b9d2178ee9c44cecf3de5a30_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7113c4717/95892267/7113c47172cc4468a81e2ac2231d7831_max_476x317.jpeg"
@@ -1714,11 +1639,11 @@
    "propertyType": "Flat",
    "lat": 51.57329,
    "lon": -0.00631,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ce16f883f/95533221/ce16f883fc14d356bfa8c89190e82537_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/edd36c796/95533221/edd36c796fb2f83e93a79bae32e9e970_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ce16f883f/95533221/ce16f883fc14d356bfa8c89190e82537_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/edd36c796/95533221/edd36c796fb2f83e93a79bae32e9e970_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f80732d1d/95533221/f80732d1d3fbe0e4037b0751f580c666_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b45da0a40/95533221/b45da0a40211ee40e76120093b1c9c79_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ce16f883f/95533221/ce16f883fc14d356bfa8c89190e82537_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e8273e33b/95533221/e8273e33bcf085de07f79e1c34414599_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/af5b8cedc/95533221/af5b8cedcf4a782230374dbe7da2901f_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/93046e526/95533221/93046e52695aa4363439ae941e21acbc_max_476x317.jpeg"
@@ -3976,11 +3901,11 @@
    "propertyType": "Flat",
    "lat": 51.52061,
    "lon": -0.01798,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e152ba6bf/95142261/e152ba6bf7189c9eefee069db56dacf6_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6d677b559/95142261/6d677b559bf16b96ec9f1a22c554ae0d_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e152ba6bf/95142261/e152ba6bf7189c9eefee069db56dacf6_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6d677b559/95142261/6d677b559bf16b96ec9f1a22c554ae0d_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/570de14b7/95142261/570de14b7bf2bcde3d8ba5bc9d01d5e8_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e152ba6bf/95142261/e152ba6bf7189c9eefee069db56dacf6_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/51e4aa094/95142261/51e4aa09447ab4253343cef7251e2d97_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0cdc11116/95142261/0cdc111167da749689d57673f28541ff_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/de9554339/95142261/de9554339c639c22216a1e33666ac05e_max_476x317.jpeg",
