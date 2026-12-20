@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T13:19:19Z",
+ "generatedAt": "2026-12-20T18:24:46Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -58,17 +58,17 @@
   "Rightmove": {
    "ok": true,
    "found": 81,
-   "at": "2026-12-20T13:17:47Z"
+   "at": "2026-12-20T18:21:12Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 346,
-   "at": "2026-12-20T13:19:19Z"
+   "found": 347,
+   "at": "2026-12-20T18:22:53Z"
   }
  },
  "excluded": {
-  "too far from a station": 174,
-  "excluded area": 15,
+  "too far from a station": 175,
+  "excluded area": 14,
   "keyword": 2,
   "price": 129,
   "available after January": 4,
@@ -1453,7 +1453,7 @@
      "url": "https://www.onthemarket.com/details/20964980/"
     }
    ],
-   "description": "Property Reference: 3100111.  Newly refurbished 2 bedroom flat with balcony, Archway, N19  *NEWLY REFURBISHED THROUGHOUT* Split-level flat in a period conversion Brand new fitted open plan kitchen / living area with gas hob and oven Glazed doors opening onto a private balcony 2 double bedrooms, one with built-in shelving Modern fully tiled bathroom with bath and shower Washing machine Wood-effect flooring and spotlights throughout Double glazing  *FANTASTIC LOCATION* 2 mins walk to Upper Holloway Station (Overground) 7 mins walk to Archway Station (Northern Line)  *AVAILABLE* Immediately  Available furnished or unfurnished at the tenant's request Video viewings available upon request   Summary & Exclusions:  - Rent Amount: £2,000.00 per month (£461.54 per week) - Deposit / Bond: £2,307.69 - 2 Bedrooms - 1 Bathrooms - Property comes furnished or unfurnished (tenant can decide) - Available to move in from 16 December 2026 - Maximum number of tenants is 2 - Students welcome to enquire - No Pets, sorry - No Smokers - Not Suitable for Families / Children - Bills not included - No Parking Available - No Garden Access - EPC Rating: Currently Being Obtained     If calling, please quote reference: 3100111      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars ",
+   "description": "Property Reference: 3100111.  Newly refurbished 2 bedroom flat with balcony, Archway, N19  *NEWLY REFURBISHED THROUGHOUT* Split-level flat in a period conversion Brand new fitted open plan kitchen / living area with gas hob and oven Glazed doors opening onto a private balcony 2 double bedrooms, one with built-in shelving Modern fully tiled bathroom with bath and shower Washing machine Wood-effect flooring and spotlights throughout Double glazing  *FANTASTIC LOCATION* 2 mins walk to Upper Holloway Station (Overground) 7 mins walk to Archway Station (Northern Line)  *AVAILABLE* Immediately  Available furnished or unfurnished at the tenant's request Video viewings available upon request   Summary & Exclusions:  - Rent Amount: £2,000.00 per month (£461.54 per week) - Deposit / Bond: £2,307.69 - 2 Bedrooms - 1 Bathrooms - Property comes furnished or unfurnished (tenant can decide) - Available to move in from 20 December 2026 - Maximum number of tenants is 2 - Students welcome to enquire - No Pets, sorry - No Smokers - Not Suitable for Families / Children - Bills not included - No Parking Available - No Garden Access - EPC Rating: Currently Being Obtained     If calling, please quote reference: 3100111      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars ",
    "firstSeen": "2026-12-16T18:03:11Z",
    "priceHistory": [
     [
@@ -1551,11 +1551,11 @@
    "propertyType": "Flat",
    "lat": 51.56963,
    "lon": -0.01325,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba25f15ac/96445026/ba25f15ac80e9706fc6e59c0a1dd7460_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f4ab03883/96445026/f4ab0388301dc88797c945e4c8de0f02_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba25f15ac/96445026/ba25f15ac80e9706fc6e59c0a1dd7460_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f4ab03883/96445026/f4ab0388301dc88797c945e4c8de0f02_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/611ec0818/96445026/611ec0818b83f681ce9f4e08eea2ad5e_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba25f15ac/96445026/ba25f15ac80e9706fc6e59c0a1dd7460_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a5c9657cf/96445026/a5c9657cf2a8626ce7cf9d498fefbb74_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/de4bfa8b0/96445026/de4bfa8b0febbdfc1b5626999fc41e9f_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bbe60a53d/96445026/bbe60a53d11e8fabf0f5d4eb9ed2e610_max_476x317.jpeg",
@@ -2512,7 +2512,11 @@
     "flag": "ok",
     "text": "Available 22 Dec 2026"
    },
-   "tags": [],
+   "tags": [
+    "Furnished",
+    "Separate lounge"
+   ],
+   "furnished": "Furnished",
    "id": "rm:96198189",
    "price": 1700,
    "links": [
@@ -2520,9 +2524,14 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/96198189"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20877504/"
     }
    ],
-   "description": "",
+   "description": "Welcome to this modern and spacious two-bedroom flat, ideally situated on Station Parade in the vibrant area of Leyton. With a generous 624 square feet of living space, this property offers a comfortable and inviting atmosphere, perfect for both individuals and small families.  Upon entering, you will find a well-proportioned reception room that serves as the heart of the home, providing ample space for relaxation and entertaining guests. The flat features two bright and airy bedrooms, each designed to maximise natural light and comfort. The modern bathroom is equipped with contemporary fixtures, ensuring a pleasant experience for daily routines.  The flat's modern design and layout make it an appealing choice for those seeking a stylish living space in a bustling neighbourhood. Leyton is known for its excellent transport links, local amenities, and a diverse community, making it a desirable location for city living.  This property is an excellent opportunity for anyone looking to rent a contemporary flat in a lively area. Don't miss the chance to make this lovely flat your new home.  ",
    "firstSeen": "2026-12-08T19:36:31Z",
    "priceHistory": [
     [
@@ -3261,8 +3270,10 @@
     "text": "Available 2 Dec 2026"
    },
    "tags": [
-    "Separate lounge"
+    "Separate lounge",
+    "Unfurnished"
    ],
+   "furnished": "Unfurnished",
    "id": "rm:96060036",
    "price": 2000,
    "links": [
@@ -3434,7 +3445,7 @@
      "url": "https://www.onthemarket.com/details/20834132/"
     }
    ],
-   "description": " Spacious 2/3 Bedroom Flat with Garden – Leyton (E10)     Rent: £2,000 per calendar month     Deposit: £2,000     Furnishing: Partly furnished     Parking: On-street parking     Property Overview:     Greenwood Lettings Ltd. is pleased to present this versatile and spacious 2/3 bedroom flat located in a popular residential area of Leyton (E10). With council tax included in the rent, a private garden, and a flexible layout, this property is ideal for families, sharers, or working professionals seeking space and convenience.     Key Features:     * Flexible 2/3 bedroom layout (can be arranged as three bedrooms or two bedrooms with a separate living room)  * Bright living area  * Fully fitted kitchen finished to a high specification  * Access to a garden  * Partly furnished  * On-street parking available  * Well-connected E10 location close to local shops, amenities, and transport links     Early viewing is highly recommended. Contact Greenwood Lettings Ltd to arrange an appointment. ",
+   "description": " Spacious 2/3 Bedroom Flat with Garden – Leyton (E10)     Rent: £2,000 per calendar month     Deposit: £2,000     Furnishing: Partly furnished     Parking: On-street parking     Property Overview:     Greenwood Lettings Ltd. is pleased to present this versatile, spacious 2/3-bedroom flat in a popular residential area of Leyton (E10). With a private garden and a flexible layout, this property is ideal for families, sharers, or working professionals seeking space and convenience.     Key Features:     * Flexible 2/3 bedroom layout (can be arranged as three bedrooms or two bedrooms with a separate living room)  * Bright living area  * Fully fitted kitchen finished to a high specification  * Access to a garden  * Partly furnished  * On-street parking available  * Well-connected E10 location close to local shops, amenities, and transport links     Early viewing is highly recommended. Contact Greenwood Lettings Ltd to arrange an appointment. ",
    "firstSeen": "2026-11-28T16:14:35Z",
    "priceHistory": [
     [
@@ -4352,7 +4363,7 @@
      "url": "https://www.onthemarket.com/details/20799310/"
     }
    ],
-   "description": "Property Reference: 3120866.  Two Double  Bedroom  large Flat, spacious reception room( 20' by 16'), long Corridor, Kitchen and Bathroom, Ground Floor  drive away   Summary & Exclusions:  - Rent Amount: £1,900.00 per month (£438.46 per week) - Deposit / Bond: £2,192.30 - 2 Bedrooms - 1 Bathrooms - Property comes furnished or unfurnished (tenant can decide) - Available to move in from 16 December 2026 - Maximum number of tenants is 2 - No Students - No Pets, sorry - Smokers considered - Family Friendly - Bills not included - No Parking Available - Property has garden access - EPC Rating: E     If calling, please quote reference: 3120866      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
+   "description": "Property Reference: 3120866.  Two Double  Bedroom  large Flat, spacious reception room( 20' by 16'), long Corridor, Kitchen and Bathroom, Ground Floor  drive away   Summary & Exclusions:  - Rent Amount: £1,900.00 per month (£438.46 per week) - Deposit / Bond: £2,192.30 - 2 Bedrooms - 1 Bathrooms - Property comes furnished or unfurnished (tenant can decide) - Available to move in from 20 December 2026 - Maximum number of tenants is 2 - No Students - No Pets, sorry - Smokers considered - Family Friendly - Bills not included - No Parking Available - Property has garden access - EPC Rating: E     If calling, please quote reference: 3120866      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
    "firstSeen": "2026-11-22T15:20:42Z",
    "priceHistory": [
     [
@@ -4443,7 +4454,7 @@
      "url": "https://www.onthemarket.com/details/20799413/"
     }
    ],
-   "description": "Property Reference: 3120912.  We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location.  Available to move in from 04 December 2026, this property benefits from available parking, and garden access. Property is offered unfurnished.  Viewing highly recommended. Contact OpenRent today for more details or to arrange a viewing!    Summary   Rent £1,900.00 per month (£438.46 per week) Deposit / Bond is £2,192.30  Maximum number of tenants is 4   Summary & Exclusions:  - Rent Amount: £1,900.00 per month (£438.46 per week) - Deposit / Bond: £2,192.30 - 2 Bedrooms - 1 Bathrooms - Property comes unfurnished - Available to move in from 16 December 2026 - Maximum number of tenants is 4 - No Students - Pets considered / by arrangement - No Smokers - Family Friendly - Bills not included - Property has parking - Property has garden access - EPC Rating: D     If calling, please quote reference: 3120912      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent",
+   "description": "Property Reference: 3120912.  We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location.  Available to move in from 04 December 2026, this property benefits from available parking, and garden access. Property is offered unfurnished.  Viewing highly recommended. Contact OpenRent today for more details or to arrange a viewing!    Summary   Rent £1,900.00 per month (£438.46 per week) Deposit / Bond is £2,192.30  Maximum number of tenants is 4   Summary & Exclusions:  - Rent Amount: £1,900.00 per month (£438.46 per week) - Deposit / Bond: £2,192.30 - 2 Bedrooms - 1 Bathrooms - Property comes unfurnished - Available to move in from 20 December 2026 - Maximum number of tenants is 4 - No Students - Pets considered / by arrangement - No Smokers - Family Friendly - Bills not included - Property has parking - Property has garden access - EPC Rating: D     If calling, please quote reference: 3120912      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent",
    "firstSeen": "2026-11-22T15:20:42Z",
    "priceHistory": [
     [
@@ -6022,7 +6033,7 @@
      "url": "https://www.onthemarket.com/details/20514619/"
     }
    ],
-   "description": "Property Reference: 3068763.  Recently redecorated and newly carpeted throughout, this larger than average second floor flat is available to rent now.   Conveniently located on the quieter end of the vibrant High Street within walking distance  of both Wanstead and Snaresbrook  Central Line Stations. Surrounded by an excellent selection of shops, restaurants and bars, parks and open spaces.   Property comprises two generously sized double bedrooms, bright and airy living room, separate modern kitchen with a range of wall and base units with worktops over, one bowl stainless steel sink unit with drainer, integrated oven with hob and extractor hood overhead, washing machine and free standing fridge/freezer, bathroom fitted with a three piece suite consisting of bath with mixer taps/shower attachment and folding glass screen, vanity unit with wash hand basin and WC.  Further benefits include entry phone system, double glazing, GCH.  Ideally suited to a professional couple.  Council Tax Band B EPC Rating C Resident Parking Permit available from Redbridge Council   Summary & Exclusions:  - Rent Amount: £1,750.00 per month (£403.85 per week) - Deposit / Bond: £1,750.00 - 2 Bedrooms - 1 Bathrooms - Property comes unfurnished - Available to move in from 16 December 2026 - Maximum number of tenants is 2 - No Students - No Pets, sorry - No Smokers - Family Friendly - Bills not included - No Parking Available - No Garden Access - EPC Rating: C     If calling, please quote reference: 306",
+   "description": "Property Reference: 3068763.  Recently redecorated and newly carpeted throughout, this larger than average second floor flat is available to rent now.   Conveniently located on the quieter end of the vibrant High Street within walking distance  of both Wanstead and Snaresbrook  Central Line Stations. Surrounded by an excellent selection of shops, restaurants and bars, parks and open spaces.   Property comprises two generously sized double bedrooms, bright and airy living room, separate modern kitchen with a range of wall and base units with worktops over, one bowl stainless steel sink unit with drainer, integrated oven with hob and extractor hood overhead, washing machine and free standing fridge/freezer, bathroom fitted with a three piece suite consisting of bath with mixer taps/shower attachment and folding glass screen, vanity unit with wash hand basin and WC.  Further benefits include entry phone system, double glazing, GCH.  Ideally suited to a professional couple.  Council Tax Band B EPC Rating C Resident Parking Permit available from Redbridge Council   Summary & Exclusions:  - Rent Amount: £1,750.00 per month (£403.85 per week) - Deposit / Bond: £1,750.00 - 2 Bedrooms - 1 Bathrooms - Property comes unfurnished - Available to move in from 20 December 2026 - Maximum number of tenants is 2 - No Students - No Pets, sorry - No Smokers - Family Friendly - Bills not included - No Parking Available - No Garden Access - EPC Rating: C     If calling, please quote reference: 306",
    "firstSeen": "2026-11-01T21:19:13Z",
    "priceHistory": [
     [
