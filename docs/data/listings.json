@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T18:24:46Z",
+ "generatedAt": "2026-12-21T16:54:57Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -57,26 +57,212 @@
  "sources": {
   "Rightmove": {
    "ok": true,
-   "found": 81,
-   "at": "2026-12-20T18:21:12Z"
+   "found": 80,
+   "at": "2026-12-21T16:53:17Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 347,
-   "at": "2026-12-20T18:22:53Z"
+   "found": 340,
+   "at": "2026-12-21T16:54:50Z"
   }
  },
  "excluded": {
-  "too far from a station": 175,
-  "excluded area": 14,
+  "too far from a station": 170,
+  "excluded area": 15,
   "keyword": 2,
-  "price": 129,
+  "price": 126,
   "available after January": 4,
   "no living space": 1,
   "location": 1
  },
  "count": 70,
  "listings": [
+  {
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96629259",
+   "title": "2 bedroom flat",
+   "address": "Turnpike Lane, Wood Green, Haringey, London, N8 ",
+   "priceText": "£2,000 pcm",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Flat",
+   "lat": 51.58971,
+   "lon": -0.107065,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/59fea85e8/96629259/59fea85e88cb905229206f264ec0a1a6_max_476x317.png",
+   "images": [
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/59fea85e8/96629259/59fea85e88cb905229206f264ec0a1a6_max_476x317.png",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6ef3ac694/96629259/6ef3ac694bdff3bafe9eb9ba5a08fad7_max_476x317.png",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8191ee9d9/96629259/8191ee9d9126596810bab670c649a3d9_max_476x317.png",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ad8c973a1/96629259/ad8c973a1532416f232c9790ea56b2cc_max_476x317.png",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6d20ce528/96629259/6d20ce5285a77cd89dd9111cc64a6f7c_max_476x317.png",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/82aedf217/96629259/82aedf21725e26c15dc463949d9a8e1c_max_476x317.png",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cbb24c1a8/96629259/cbb24c1a8e5d87326c0d9a3982867f63_max_476x317.png",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4d13db59e/96629259/4d13db59ef9022e34b09fb0e628b7283_max_476x317.png",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a1b94cc5c/96629259/a1b94cc5cc6134835c4a3bb1b18c57e3_max_476x317.png",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/af48cf62f/96629259/af48cf62f4281fed308bf699db988117_max_476x317.png"
+   ],
+   "agent": "Estate Ark",
+   "addedText": "Added today",
+   "firstVisible": "2026-12-21T12:07:57Z",
+   "summary": "Fully Furnished Two-Bedroom Mid-Floor Apartment - Prime Turnpike Lane Location | Turnpike Lane, N8",
+   "availableText": "2026-12-21T00:00:00Z",
+   "features": [
+    "Prime Turnpike Lane (N8) Location",
+    "Fully Furnished & Move-In Ready",
+    "Two Well-Proportioned Bedrooms",
+    "Kitchen & Dining Area",
+    "Modern Family Bathroom",
+    "Amenities on Your Doorstep"
+   ],
+   "station": {
+    "name": "Turnpike Lane",
+    "lines": [
+     "Piccadilly"
+    ],
+    "mode": "tube",
+    "walkMins": 5,
+    "distanceM": 304
+   },
+   "tube": {
+    "name": "Turnpike Lane",
+    "lines": [
+     "Piccadilly"
+    ],
+    "walkMins": 5
+   },
+   "area": "Turnpike Lane",
+   "tier": 2,
+   "cycleMins": 30,
+   "availability": {
+    "kind": "date",
+    "date": "2026-12-21",
+    "flag": "ok",
+    "text": "Available 21 Dec 2026"
+   },
+   "tags": [
+    "Furnished",
+    "Garden"
+   ],
+   "furnished": "Furnished",
+   "id": "rm:96629259",
+   "price": 2000,
+   "links": [
+    {
+     "source": "rightmove",
+     "label": "Rightmove",
+     "url": "https://www.rightmove.co.uk/properties/96629259"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20994214/"
+    }
+   ],
+   "description": " Fully Furnished Two-Bedroom Mid-Floor Apartment - Prime Turnpike Lane Location | Turnpike Lane, N8  Set on the vibrant and well-connected Turnpike Lane in North London (N8), this well-presented fully furnished two-bedroom mid-floor apartment offers comfortable, move-in-ready living right on the doorstep of superb transport links, independent cafes, and local amenities.     Inside, the apartment features two well-proportioned bedrooms, a fitted kitchen with dedicated dining space, and a crisp, modern bathroom-providing a practical layout ideal for professional sharers, couples, or a small family. Positioned on the mid-floor, the flat balances easy access with natural light and privacy. Offered fully furnished, it is ready for immediate occupancy with zero hassle.     With Turnpike Lane Underground Station (Piccadilly Line, Zone 3) just moments away, commuters enjoy direct, rapid connections into King's Cross St Pancras, Covent Garden, Leicester Square, and Heathrow. Wood Green Shopping City, Green Lanes' renowned restaurants and bakeries, supermarkets, and the green open spaces of Downhills Park and Finsbury Park are all within easy reach ",
+   "firstSeen": "2026-12-21T16:54:57Z",
+   "priceHistory": [
+    [
+     "2026-12-21T16:54:57Z",
+     2000
+    ]
+   ]
+  },
+  {
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96622161",
+   "title": "2 bedroom maisonette",
+   "address": "Copperfield Drive, London, N15",
+   "priceText": "£1,900 pcm",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Maisonette",
+   "lat": 51.586307,
+   "lon": -0.069312,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b3f69e8d5/96622161/b3f69e8d5acb11f1e39da5aaf66bd8f7_max_476x317.jpeg",
+   "images": [
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b3f69e8d5/96622161/b3f69e8d5acb11f1e39da5aaf66bd8f7_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/565d1ad8e/96622161/565d1ad8e8a0e8ad4b6a125fa50b40ac_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/24cb3d79a/96622161/24cb3d79af59d84cfd8a0d95c4df5278_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/93e80cb05/96622161/93e80cb05462b8c6f5f8ac02d269bac0_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/05c94ec69/96622161/05c94ec69a771b0be01a1a3d288cf760_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d125c9d9b/96622161/d125c9d9b9113063b10be1eca8c27225_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bdee287c3/96622161/bdee287c315fffb5073421b770e4106e_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/34316dbe7/96622161/34316dbe7cb9aa963db130fc1a776a8e_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7e61850c4/96622161/7e61850c45d07f26b52281bb7c82eca1_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/917eb65d5/96622161/917eb65d58bcbc853d46a5d20b1b8cfc_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/145ed76aa/96622161/145ed76aa0702685d408f348d65d8c2f_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c52266575/96622161/c5226657513fcacc8c854b485a5019fe_max_476x317.jpeg"
+   ],
+   "agent": "Hunters",
+   "addedText": "Added today",
+   "firstVisible": "2026-12-21T09:29:17Z",
+   "summary": "A split level two bedroom maisonette with a lovely sole use garden. The ground floor comprises of its own entrance, a fitted kitchen, a good size reception that has access to a wonderful sole use south east facing garden. On the first floor you will find two bedrooms and a famil...",
+   "availableText": "2024-08-24T00:00:00Z",
+   "features": [
+    "Two double bedroom maisonette",
+    "Split level",
+    "Newly fitted kitchen",
+    "Newly fitted bathroom",
+    "Sole use south east facing garden",
+    "Part furnished",
+    "Seven Sisters And Tottenham Hale (Victoria Line)",
+    "Stansted Express",
+    "EPC Rating C",
+    "Property available from 15th February 2027"
+   ],
+   "station": {
+    "name": "Seven Sisters",
+    "lines": [
+     "Victoria"
+    ],
+    "mode": "tube",
+    "walkMins": 10,
+    "distanceM": 598
+   },
+   "tube": {
+    "name": "Seven Sisters",
+    "lines": [
+     "Victoria"
+    ],
+    "walkMins": 10
+   },
+   "area": "Seven Sisters / Tottenham",
+   "tier": 2,
+   "cycleMins": 33,
+   "availability": {
+    "kind": "date",
+    "date": "2024-08-24",
+    "flag": "early",
+    "text": "Available 24 Aug 2024"
+   },
+   "tags": [
+    "Garden",
+    "Part furnished"
+   ],
+   "furnished": "Part furnished",
+   "id": "rm:96622161",
+   "price": 1900,
+   "links": [
+    {
+     "source": "rightmove",
+     "label": "Rightmove",
+     "url": "https://www.rightmove.co.uk/properties/96622161"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20992940/"
+    }
+   ],
+   "description": "A split level two bedroom maisonette with a lovely sole use garden.  The ground floor comprises of its own entrance, a fitted kitchen, a good size reception that has access to a wonderful sole use south east facing garden.  On the first floor you will find two bedrooms and a family bathroom.  Located on a quiet residential road in N15 this property is less than five minutes walk to Seven Sisters and less than six minutes to Tottenham Hale, offering fast access to central London (average 10 minutes to King's Cross and 20 Minutes to Liverpool St). Tottenham Hale retail park is also just moments away and it offers a superb selection of well-known stores and coffee shops.  You will be able to take a short stroll around the corner to one of the most talked about coffee shops in town. Tottenham Green Market, the Bernie Grant Arts Centre and Tottenham Leisure Centre all conveniently located together, and amenities contribute to make this neighbourhood offer great benefits for young professionals and families.  If the array of local shops and the number of new cafés, bars, music venues, leisure and art centres all offer the convenience and excitement, then perhaps the short walk to Markfield Park on the Lea Valley Canal, with its cafés and bistros as well as taking great walks by River Lee and Tottenham marshes will relax you instead.  Enviably located in the heart of Tottenham’s culture and transport access.  EPC Rating C Property available from 15th February 2027  Please contact th",
+   "firstSeen": "2026-12-21T16:54:57Z",
+   "priceHistory": [
+    [
+     "2026-12-21T16:54:57Z",
+     1900
+    ]
+   ]
+  },
   {
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96593541",
@@ -1305,14 +1491,14 @@
    "propertyType": "Apartment",
    "lat": 51.584199,
    "lon": 0.018731,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5b154e701/95892267/5b154e7013ccdd751b454cc962aa1431_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/288c75082/95892267/288c75082e84902e5537d3f719e96a2d_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5b154e701/95892267/5b154e7013ccdd751b454cc962aa1431_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/288c75082/95892267/288c75082e84902e5537d3f719e96a2d_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7fc62d0a6/95892267/7fc62d0a6a37d6a79ef2b4eb5f75c1ff_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a2bce6cff/95892267/a2bce6cff4e73dfe98dd197ec33f4fc0_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f26382665/95892267/f26382665a2f3108d2f51ccb47ac6259_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d71f6b36/95892267/1d71f6b36b12a6a75db727259518bc74_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/288c75082/95892267/288c75082e84902e5537d3f719e96a2d_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5b154e701/95892267/5b154e7013ccdd751b454cc962aa1431_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/52b646a1b/95892267/52b646a1b9d2178ee9c44cecf3de5a30_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7113c4717/95892267/7113c47172cc4468a81e2ac2231d7831_max_476x317.jpeg"
    ],
@@ -1879,7 +2065,7 @@
     "https://media.onthemarket.com/properties/19283993/1665469406/image-4-480x320.jpg"
    ],
    "agent": "Homefinders - Hackney",
-   "addedText": "Added < 7 days",
+   "addedText": "Added < 14 days",
    "summary": "",
    "availableText": "NOW",
    "features": [
@@ -2512,11 +2698,7 @@
     "flag": "ok",
     "text": "Available 22 Dec 2026"
    },
-   "tags": [
-    "Furnished",
-    "Separate lounge"
-   ],
-   "furnished": "Furnished",
+   "tags": [],
    "id": "rm:96198189",
    "price": 1700,
    "links": [
@@ -2524,14 +2706,9 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/96198189"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20877504/"
     }
    ],
-   "description": "Welcome to this modern and spacious two-bedroom flat, ideally situated on Station Parade in the vibrant area of Leyton. With a generous 624 square feet of living space, this property offers a comfortable and inviting atmosphere, perfect for both individuals and small families.  Upon entering, you will find a well-proportioned reception room that serves as the heart of the home, providing ample space for relaxation and entertaining guests. The flat features two bright and airy bedrooms, each designed to maximise natural light and comfort. The modern bathroom is equipped with contemporary fixtures, ensuring a pleasant experience for daily routines.  The flat's modern design and layout make it an appealing choice for those seeking a stylish living space in a bustling neighbourhood. Leyton is known for its excellent transport links, local amenities, and a diverse community, making it a desirable location for city living.  This property is an excellent opportunity for anyone looking to rent a contemporary flat in a lively area. Don't miss the chance to make this lovely flat your new home.  ",
+   "description": "",
    "firstSeen": "2026-12-08T19:36:31Z",
    "priceHistory": [
     [
@@ -2709,92 +2886,6 @@
     [
      "2026-12-04T15:58:40Z",
      2000
-    ]
-   ]
-  },
-  {
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96106032",
-   "title": "2 bedroom flat",
-   "address": "Gosport House, 145 Gosport Road, Walthamstow",
-   "priceText": "£1,750 pcm",
-   "beds": 2,
-   "baths": 0,
-   "propertyType": "Flat",
-   "lat": 51.578116,
-   "lon": -0.026267,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9325baf90/96106032/9325baf90e741035f5a2acefaaaf015c_max_476x317.jpeg",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9325baf90/96106032/9325baf90e741035f5a2acefaaaf015c_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e9d35bf2/96106032/8e9d35bf2337477889f9dfe6f6da25a6_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6dcf0696b/96106032/6dcf0696b40852f3046cf94727c66751_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61d6becf1/96106032/61d6becf15043aaf050363a5ff5ee3f4_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a7b8f1edd/96106032/a7b8f1edd6a8e5d7a2345d97a95e1e11_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b816ebe52/96106032/b816ebe52037322d59864852d7e2d03f_max_476x317.jpeg"
-   ],
-   "agent": "Lifestyle Property",
-   "addedText": "Added on 03/12/2026",
-   "firstVisible": "2026-12-03T10:07:23Z",
-   "summary": "Lifestyle Property are pleased to market this 2 bedroom first floor purpose built flat. The property is located a short walk away from Walthamstow Market, Walthamstow Central Station and local schools. The property benefits from gas central heating, double glazing, a double bedroom and large sing...",
-   "availableText": "2026-12-03T00:00:00Z",
-   "features": [
-    "Short Walk To Walthamstow Central Station",
-    "First floor",
-    "Separate Kitchen & Living Room",
-    "Purpose Built Block",
-    "Double Glazing & Gas Central Heating Throughout",
-    "Double Bedroom and Single Bedroom"
-   ],
-   "station": {
-    "name": "St James Street",
-    "lines": [
-     "Overground"
-    ],
-    "mode": "overground",
-    "walkMins": 9,
-    "distanceM": 559
-   },
-   "tube": {
-    "name": "Walthamstow Central",
-    "lines": [
-     "Victoria",
-     "Overground"
-    ],
-    "walkMins": 12
-   },
-   "area": "Walthamstow",
-   "tier": 2,
-   "cycleMins": 39,
-   "availability": {
-    "kind": "date",
-    "date": "2026-12-03",
-    "flag": "early",
-    "text": "Available 3 Dec 2026"
-   },
-   "tags": [
-    "Part furnished"
-   ],
-   "furnished": "Part furnished",
-   "id": "rm:96106032",
-   "price": 1750,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/96106032"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20860658/"
-    }
-   ],
-   "description": "Lifestyle Property are pleased to market this 2 bedroom first floor purpose built flat. The property is located a short walk away from Walthamstow Market, Walthamstow Central Station and local schools. The property benefits from gas central heating, double glazing, a double bedroom and large single bedroom as well as a separate kitchen and laminate flooring throughout. *AVAILABLE NOW*",
-   "firstSeen": "2026-12-04T15:58:40Z",
-   "priceHistory": [
-    [
-     "2026-12-04T15:58:40Z",
-     1750
     ]
    ]
   },
@@ -5957,95 +6048,6 @@
     ]
    ],
    "reducedFrom": 1850
-  },
-  {
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/94418868",
-   "title": "2 bedroom flat",
-   "address": "High Street Wanstead, London, E11",
-   "priceText": "£1,750 pcm",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Flat",
-   "lat": 51.579845,
-   "lon": 0.024105,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/76c99ce71/94418868/76c99ce716ced851ccf3bd8575b93796_max_476x317.jpeg",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/76c99ce71/94418868/76c99ce716ced851ccf3bd8575b93796_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/278e9c1cc/94418868/278e9c1cceb44a2abe7dd45b2454ec55_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/68a04dbf5/94418868/68a04dbf546de3a68a5c22ebf409d3e8_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b660de4ca/94418868/b660de4ca8ffc53ee5d2d889bb081350_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/19d9c9cff/94418868/19d9c9cff9b1e784529ad5aa96c6b75d_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ecd18dfae/94418868/ecd18dfae4139e8f819945a4b99818da_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f7ea5e1f5/94418868/f7ea5e1f5b987ac8fa8a079ef8106304_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f8de484d4/94418868/f8de484d484be59c45f8543835550014_max_476x317.jpeg"
-   ],
-   "agent": "OpenRent",
-   "addedText": "Reduced on 06/11/2026",
-   "firstVisible": "2026-10-16T20:07:00Z",
-   "summary": "Recently redecorated and newly carpeted throughout, this larger than average second floor flat is available to rent now. Conveniently located on the quieter end of the vibrant High Street within... ** Property Reference: 3068763 **",
-   "availableText": "2026-11-29T00:00:00Z",
-   "features": [
-    "No Agent Fees",
-    "Property Reference Number: 3068763"
-   ],
-   "station": {
-    "name": "Snaresbrook",
-    "lines": [
-     "Central"
-    ],
-    "mode": "tube",
-    "walkMins": 3,
-    "distanceM": 203
-   },
-   "tube": {
-    "name": "Snaresbrook",
-    "lines": [
-     "Central"
-    ],
-    "walkMins": 3
-   },
-   "area": "Wanstead",
-   "tier": 2,
-   "cycleMins": 51,
-   "availability": {
-    "kind": "date",
-    "date": "2026-11-29",
-    "flag": "early",
-    "text": "Available 29 Nov 2026"
-   },
-   "tags": [
-    "Garden",
-    "Unfurnished"
-   ],
-   "furnished": "Unfurnished",
-   "id": "rm:94418868",
-   "price": 1750,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/94418868"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20514619/"
-    }
-   ],
-   "description": "Property Reference: 3068763.  Recently redecorated and newly carpeted throughout, this larger than average second floor flat is available to rent now.   Conveniently located on the quieter end of the vibrant High Street within walking distance  of both Wanstead and Snaresbrook  Central Line Stations. Surrounded by an excellent selection of shops, restaurants and bars, parks and open spaces.   Property comprises two generously sized double bedrooms, bright and airy living room, separate modern kitchen with a range of wall and base units with worktops over, one bowl stainless steel sink unit with drainer, integrated oven with hob and extractor hood overhead, washing machine and free standing fridge/freezer, bathroom fitted with a three piece suite consisting of bath with mixer taps/shower attachment and folding glass screen, vanity unit with wash hand basin and WC.  Further benefits include entry phone system, double glazing, GCH.  Ideally suited to a professional couple.  Council Tax Band B EPC Rating C Resident Parking Permit available from Redbridge Council   Summary & Exclusions:  - Rent Amount: £1,750.00 per month (£403.85 per week) - Deposit / Bond: £1,750.00 - 2 Bedrooms - 1 Bathrooms - Property comes unfurnished - Available to move in from 20 December 2026 - Maximum number of tenants is 2 - No Students - No Pets, sorry - No Smokers - Family Friendly - Bills not included - No Parking Available - No Garden Access - EPC Rating: C     If calling, please quote reference: 306",
-   "firstSeen": "2026-11-01T21:19:13Z",
-   "priceHistory": [
-    [
-     "2026-11-01T21:19:13Z",
-     1795
-    ],
-    [
-     "2026-11-06T15:05:10Z",
-     1750
-    ]
-   ],
-   "reducedFrom": 1795
   }
  ]
 }
