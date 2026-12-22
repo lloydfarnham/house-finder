@@ -1,7 +1,7 @@
 {
  "lastResults": {
   "rightmove": {
-   "at": "2026-12-21T16:53:17Z",
+   "at": "2026-12-22T15:01:01Z",
    "items": [
     {
      "key": "rm:96226404",
@@ -206,11 +206,11 @@
      "propertyType": "Flat",
      "lat": 51.52808,
      "lon": -0.01837,
-     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e8d3189/93119172/63e8d3189045a39d63f32ea0c3d9c4cd_max_476x317.jpeg",
+     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e9dfaae0/93119172/8e9dfaae0b7065b18fae6064d00cbe2c_max_476x317.jpeg",
      "images": [
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e8d3189/93119172/63e8d3189045a39d63f32ea0c3d9c4cd_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9a7707f10/93119172/9a7707f10750d19da7722f9369274113_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e9dfaae0/93119172/8e9dfaae0b7065b18fae6064d00cbe2c_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b2c51dab/93119172/8b2c51dab815238c518e4a3904bf0d01_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e8d3189/93119172/63e8d3189045a39d63f32ea0c3d9c4cd_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/33c9993c6/93119172/33c9993c691dd4e5819a31b8e3ccb4c7_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fcf8fe343/93119172/fcf8fe34372fdac0e211c3a78f2a4978_max_476x317.jpeg"
      ],
@@ -801,7 +801,7 @@
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ab47b3432/96615723/ab47b34325bf4daf13f7edd9d4bb2021_max_476x317.jpeg"
      ],
      "agent": "OpenRent",
-     "addedText": "Added yesterday",
+     "addedText": "Added on 20/12/2026",
      "firstVisible": "2026-12-20T10:04:17Z",
      "summary": "NO FEES: A lovely 2 bedroom flat in a Victorian conversion, around 5 -8 mins walk from Finsbury Park station [Zone 2, Piccadilly and Victoria Lines, and BR]. Close to Stroud Green shopping, restau... ** Property Reference: 3147005 **",
      "availableText": "2027-01-24T00:00:00Z",
@@ -957,7 +957,7 @@
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/af48cf62f/96629259/af48cf62f4281fed308bf699db988117_max_476x317.png"
      ],
      "agent": "Estate Ark",
-     "addedText": "Added today",
+     "addedText": "Added yesterday",
      "firstVisible": "2026-12-21T12:07:57Z",
      "summary": "Fully Furnished Two-Bedroom Mid-Floor Apartment - Prime Turnpike Lane Location | Turnpike Lane, N8",
      "availableText": "2026-12-21T00:00:00Z",
@@ -1598,7 +1598,7 @@
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c52266575/96622161/c5226657513fcacc8c854b485a5019fe_max_476x317.jpeg"
      ],
      "agent": "Hunters",
-     "addedText": "Added today",
+     "addedText": "Added yesterday",
      "firstVisible": "2026-12-21T09:29:17Z",
      "summary": "A split level two bedroom maisonette with a lovely sole use garden. The ground floor comprises of its own entrance, a fitted kitchen, a good size reception that has access to a wonderful sole use south east facing garden. On the first floor you will find two bedrooms and a famil...",
      "availableText": "2024-08-24T00:00:00Z",
@@ -1675,7 +1675,7 @@
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f01526c18/96642183/f01526c18ade610f2af911a061dbdaed_max_476x317.png"
      ],
      "agent": "Mays Management",
-     "addedText": "Added today",
+     "addedText": "Added yesterday",
      "firstVisible": "2026-12-21T16:19:26Z",
      "summary": "Situated on the second floor, this well-proportioned two-bedroom flat offers comfortable accommodation and convenient access to a wide range of local amenities and transport links. The property comprises two generous double bedrooms, a main bathroom and a bright, open-plan kitchen and re...",
      "availableText": "2026-12-21T00:00:00Z",
@@ -1962,8 +1962,8 @@
      "url": "https://www.rightmove.co.uk/properties/96309186",
      "title": "2 bedroom flat",
      "address": "Haroldstone Road, Walthamstow",
-     "pricePcm": 2000,
-     "priceText": "£2,000 pcm",
+     "pricePcm": 1875,
+     "priceText": "£1,875 pcm",
      "beds": 2,
      "baths": 1,
      "propertyType": "Flat",
@@ -1981,7 +1981,7 @@
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a657734c1/96309186/a657734c1fa36a45d7cfc3e59d0367b9_max_476x317.jpeg"
      ],
      "agent": "Dexters",
-     "addedText": "Reduced on 15/12/2026",
+     "addedText": "Reduced today",
      "firstVisible": "2026-12-09T16:23:34Z",
      "summary": "A large two double bedroom period conversion on Haroldstone Road. This well presented property has a large reception, high ceilings, separate kitchen leading onto a private garden with access to Permit parking if required.",
      "availableText": null,
@@ -2917,81 +2917,6 @@
      ]
     },
     {
-     "key": "rm:95890623",
-     "source": "rightmove",
-     "sourceId": "95890623",
-     "url": "https://www.rightmove.co.uk/properties/95890623",
-     "title": "2 bedroom apartment",
-     "address": "Granleigh Road, London, E11",
-     "pricePcm": 2000,
-     "priceText": "£2,000 pcm",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Apartment",
-     "lat": 51.562786,
-     "lon": 0.006116,
-     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/767610ac3/95890623/767610ac3b429b93cdc6180df0fd4d3b_max_476x317.jpeg",
-     "images": [
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/767610ac3/95890623/767610ac3b429b93cdc6180df0fd4d3b_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2e55eaf99/95890623/2e55eaf99a6d016dc76fee6630e29023_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8de7ffe63/95890623/8de7ffe63cbd7389444972f31bb41375_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0657336ad/95890623/0657336add9101e3ea1e49971688f843_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/603ea02cb/95890623/603ea02cb497005309561d84092e7560_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/499a08f00/95890623/499a08f00a35078a9368b7b31d76f88b_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/18702fa3a/95890623/18702fa3a2c54ee695e3773465c2d147_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/08cf379cd/95890623/08cf379cde1f48cac951768d6af1dfbe_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e801675e3/95890623/e801675e3381dd00f18893358244fa06_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/57cb17e66/95890623/57cb17e66a1dd2ea799872638f7c98ec_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7e5f23859/95890623/7e5f2385927730b0f6133cea2203f415_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/39b3fb99f/95890623/39b3fb99f39395b6b281d18925ff9110_max_476x317.jpeg"
-     ],
-     "agent": "Hello Neighbour",
-     "addedText": "Reduced on 07/12/2026",
-     "firstVisible": "2026-11-26T16:13:54Z",
-     "summary": "Modern Split Level 2-Bedroom flat in Leytonstone, E11",
-     "availableText": "2026-12-07T00:00:00Z",
-     "features": [
-      "*To book a viewing: submit your enquiry and you'll receive an email and SMS detailing availability - within 10 min.",
-      "Fully furnished",
-      "3 Minute Walk to Leytonstone High Road Overground Station",
-      "Split Level",
-      "Modern",
-      "Private garden",
-      "To book a viewing: submit your enquiry and you'll receive an email and SMS detailing availability - within 10 min"
-     ],
-     "letAgreed": false,
-     "searchedStation": "Leytonstone",
-     "station": {
-      "name": "Leytonstone",
-      "lines": [
-       "Central"
-      ],
-      "mode": "tube",
-      "walkMins": 10,
-      "distanceM": 631
-     },
-     "tube": {
-      "name": "Leytonstone",
-      "lines": [
-       "Central"
-      ],
-      "walkMins": 10
-     },
-     "area": "Leytonstone",
-     "tier": 2,
-     "cycleMins": 43,
-     "availability": {
-      "kind": "date",
-      "date": "2026-12-07",
-      "flag": "early",
-      "text": "Available 7 Dec 2026"
-     },
-     "tags": [
-      "Garden",
-      "Furnished"
-     ]
-    },
-    {
      "key": "rm:96367140",
      "source": "rightmove",
      "sourceId": "96367140",
@@ -3253,6 +3178,81 @@
      ]
     },
     {
+     "key": "rm:96006555",
+     "source": "rightmove",
+     "sourceId": "96006555",
+     "url": "https://www.rightmove.co.uk/properties/96006555",
+     "title": "2 bedroom apartment",
+     "address": "Byron Court, 7 Makepeace Road",
+     "pricePcm": 2000,
+     "priceText": "£2,000 pcm",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Apartment",
+     "lat": 51.58378,
+     "lon": 0.02621,
+     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dc5ce3ed8/96006555/dc5ce3ed822a5865a33609de6f7517fb_max_476x317.jpeg",
+     "images": [
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dc5ce3ed8/96006555/dc5ce3ed822a5865a33609de6f7517fb_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fd6628602/96006555/fd6628602c035948b82119c50d4fb297_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/56120715a/96006555/56120715a9a1853bbaf00fd3147b435c_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bc87819e6/96006555/bc87819e6a323ac1c0fa83fcc700de78_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/efccedbf4/96006555/efccedbf4cb62f8238fa721984a6c57b_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2b115c6ce/96006555/2b115c6ced6a12007accf88eca15b447_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7b8c754c6/96006555/7b8c754c603343d530a1dc7e88283f65_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8d84d8029/96006555/8d84d8029774d23d1c768c889bbf16a1_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8214db947/96006555/8214db94730a75e052636655a3251d05_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5e127198f/96006555/5e127198fce05fa1f618b528feb6831d_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/eb98d954b/96006555/eb98d954bf9f5e668a4f0e8b95ee987b_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cc3e651c7/96006555/cc3e651c7e656e8b25856a0b49280719_max_476x317.jpeg"
+     ],
+     "agent": "Martin & Co",
+     "addedText": "Added on 01/12/2026",
+     "firstVisible": "2026-12-01T11:53:49Z",
+     "summary": "* ALLOCATED PARKING SPACE * 0.5 MILES TO STATION * MODERN BUILD * TOP FLOOR (3RD) * UNFURNISHED * MODERN THROUGHOUT * DOUBLE GLAZED * ELECTRIC HEATING *",
+     "availableText": "2027-02-01T00:00:00Z",
+     "features": [
+      "TOP FLOOR",
+      "UNURNISHED",
+      "OFF STREET PARKING",
+      "KITCHEN WITH APPLIANCES",
+      "MODERN THROUGHOUT",
+      "ELECTRIC HEATING & DOUBLE GLAZED",
+      "EPC - C, COUNCIL TAX - D",
+      "EASY ACCESS TO STATION & HIGH ST"
+     ],
+     "letAgreed": false,
+     "searchedStation": "Snaresbrook",
+     "station": {
+      "name": "Snaresbrook",
+      "lines": [
+       "Central"
+      ],
+      "mode": "tube",
+      "walkMins": 7,
+      "distanceM": 460
+     },
+     "tube": {
+      "name": "Snaresbrook",
+      "lines": [
+       "Central"
+      ],
+      "walkMins": 7
+     },
+     "area": "Wanstead",
+     "tier": 2,
+     "cycleMins": 53,
+     "availability": {
+      "kind": "date",
+      "date": "2027-02-01",
+      "flag": "late",
+      "text": "Available 1 Feb 2027"
+     },
+     "tags": [
+      "Unfurnished"
+     ]
+    },
+    {
      "key": "rm:96290319",
      "source": "rightmove",
      "sourceId": "96290319",
@@ -3374,14 +3374,14 @@
      "propertyType": "Apartment",
      "lat": 51.584199,
      "lon": 0.018731,
-     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/288c75082/95892267/288c75082e84902e5537d3f719e96a2d_max_476x317.jpeg",
+     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7fc62d0a6/95892267/7fc62d0a6a37d6a79ef2b4eb5f75c1ff_max_476x317.jpeg",
      "images": [
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/288c75082/95892267/288c75082e84902e5537d3f719e96a2d_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7fc62d0a6/95892267/7fc62d0a6a37d6a79ef2b4eb5f75c1ff_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a2bce6cff/95892267/a2bce6cff4e73dfe98dd197ec33f4fc0_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f26382665/95892267/f26382665a2f3108d2f51ccb47ac6259_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d71f6b36/95892267/1d71f6b36b12a6a75db727259518bc74_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5b154e701/95892267/5b154e7013ccdd751b454cc962aa1431_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/288c75082/95892267/288c75082e84902e5537d3f719e96a2d_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/52b646a1b/95892267/52b646a1b9d2178ee9c44cecf3de5a30_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7113c4717/95892267/7113c47172cc4468a81e2ac2231d7831_max_476x317.jpeg"
      ],
@@ -4957,7 +4957,7 @@
    ]
   },
   "onthemarket": {
-   "at": "2026-12-21T16:54:50Z",
+   "at": "2026-12-22T15:02:40Z",
    "items": [
     {
      "key": "otm:20330731",
@@ -4973,11 +4973,11 @@
      "propertyType": "Flat",
      "lat": 51.528165,
      "lon": -0.018315,
-     "image": "https://media.onthemarket.com/properties/20330731/1645849406/image-0-480x320.jpg",
+     "image": "https://media.onthemarket.com/properties/20330731/1644122117/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20330731/1645849406/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20330731/1645849406/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20330731/1645849406/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20330731/1644122117/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20330731/1644122117/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20330731/1644122117/image-2-480x320.jpg",
       "https://media.onthemarket.com/properties/20330731/1644122117/image-3-480x320.jpg",
       "https://media.onthemarket.com/properties/20330731/1644122117/image-4-480x320.jpg"
      ],
@@ -5160,7 +5160,7 @@
       "https://media.onthemarket.com/properties/10662599/1660505676/image-4-480x320.jpg"
      ],
      "agent": "Stirling Ackroyd - Canary Wharf",
-     "addedText": "Reduced < 14 days",
+     "addedText": "Reduced > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -5579,7 +5579,7 @@
       "https://media.onthemarket.com/properties/17975513/1662541636/image-4-480x320.jpg"
      ],
      "agent": "Keatons - Bow",
-     "addedText": "Reduced < 7 days",
+     "addedText": "Reduced < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -6021,7 +6021,7 @@
       "https://media.onthemarket.com/properties/8625351/1661028246/image-4-480x320.jpg"
      ],
      "agent": "Keatons - Bow",
-     "addedText": "Reduced < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -6032,6 +6032,62 @@
       "Close to DLR stations",
       "Balcony"
      ]
+    },
+    {
+     "key": "otm:21006877",
+     "source": "onthemarket",
+     "sourceId": "21006877",
+     "url": "https://www.onthemarket.com/details/21006877/",
+     "title": "2 bedroom flat to rent",
+     "address": "Otter Close, Stratford",
+     "pricePcm": 1900,
+     "priceText": "£1,900",
+     "beds": 2,
+     "baths": 2,
+     "propertyType": "Flat",
+     "lat": 51.534186,
+     "lon": -0.009604,
+     "image": "https://media.onthemarket.com/properties/21006877/1668008342/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/21006877/1668008342/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006877/1668008342/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006877/1668008342/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006877/1668008342/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006877/1668008342/image-4-480x320.jpg"
+     ],
+     "agent": "David Daniels - Stratford",
+     "addedText": "Added today",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Mile End",
+     "features": [
+      "Two bedroom apartment",
+      "Second floor"
+     ]
+    },
+    {
+     "key": "otm:45103",
+     "source": "onthemarket",
+     "sourceId": "45103",
+     "url": "https://www.onthemarket.com/agents/branch/david-daniels-stratford/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Mile End"
     },
     {
      "key": "otm:20749030",
@@ -6065,6 +6121,62 @@
       "No Agent Fees",
       "Students Can Enquire"
      ]
+    },
+    {
+     "key": "otm:21016258",
+     "source": "onthemarket",
+     "sourceId": "21016258",
+     "url": "https://www.onthemarket.com/details/21016258/",
+     "title": "2 bedroom apartment to rent",
+     "address": "Albion Street, Rotherhithe SE16",
+     "pricePcm": 1900,
+     "priceText": "£1,900",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Apartment",
+     "lat": 51.5003603,
+     "lon": -0.0511194,
+     "image": "https://media.onthemarket.com/properties/21016258/1668325366/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/21016258/1668325366/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/21016258/1668325366/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/21016258/1668325366/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/21016258/1668325366/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/21016258/1668325366/image-4-480x320.jpg"
+     ],
+     "agent": "Oliver Jaques - Surrey Quays",
+     "addedText": "Added today",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Stepney Green",
+     "features": [
+      "Two Bedroom Apartment",
+      "New Carpets"
+     ]
+    },
+    {
+     "key": "otm:44814",
+     "source": "onthemarket",
+     "sourceId": "44814",
+     "url": "https://www.onthemarket.com/agents/branch/oliver-jaques-surrey-quays/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Stepney Green"
     },
     {
      "key": "otm:16896815",
@@ -6210,29 +6322,6 @@
       "Two bedroom end of terrace house",
       "Open plan lounge and kitchen"
      ]
-    },
-    {
-     "key": "otm:45103",
-     "source": "onthemarket",
-     "sourceId": "45103",
-     "url": "https://www.onthemarket.com/agents/branch/david-daniels-stratford/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Bow Road"
     },
     {
      "key": "otm:20864583",
@@ -6505,63 +6594,6 @@
      "searchedStation": "Bow Road"
     },
     {
-     "key": "otm:20951571",
-     "source": "onthemarket",
-     "sourceId": "20951571",
-     "url": "https://www.onthemarket.com/details/20951571/",
-     "title": "2 bedroom flat to rent",
-     "address": "Savoy Close, London, E15",
-     "pricePcm": 1800,
-     "priceText": "£1,800",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.536476,
-     "lon": 0.004872,
-     "image": "https://media.onthemarket.com/properties/20951571/1665399311/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20951571/1665399311/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20951571/1665399311/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20951571/1665399311/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20951571/1665399311/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20951571/1665399311/image-4-480x320.jpg"
-     ],
-     "agent": "Bairstow Eves - Stratford",
-     "addedText": "Added < 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Bow Road",
-     "features": [
-      "Nearest station 0.2mi.",
-      "Furnished",
-      "Nearest school 0.1mi."
-     ]
-    },
-    {
-     "key": "otm:73402",
-     "source": "onthemarket",
-     "sourceId": "73402",
-     "url": "https://www.onthemarket.com/agents/branch/bairstow-eves-stratford/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Bow Road"
-    },
-    {
      "key": "otm:20962243",
      "source": "onthemarket",
      "sourceId": "20962243",
@@ -6584,7 +6616,7 @@
       "https://media.onthemarket.com/properties/20962243/1666087175/image-4-480x320.jpg"
      ],
      "agent": "Highcastle Estates - Stratford",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -6640,7 +6672,7 @@
       "https://media.onthemarket.com/properties/20883398/1663435188/image-4-480x320.jpg"
      ],
      "agent": "K&O Estates - London",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -6743,10 +6775,10 @@
      "propertyType": "Terraced house",
      "lat": 51.54123730467,
      "lon": 0.0070381164550781,
-     "image": "https://media.onthemarket.com/properties/20847612/1661826421/image-0-480x320.jpg",
+     "image": "https://media.onthemarket.com/properties/20847612/1663528689/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20847612/1661826421/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20847612/1661826421/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20847612/1663528689/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20847612/1663528689/image-1-480x320.jpg",
       "https://media.onthemarket.com/properties/20847612/1661826421/image-2-480x320.jpg",
       "https://media.onthemarket.com/properties/20847612/1661826421/image-3-480x320.jpg",
       "https://media.onthemarket.com/properties/20847612/1661826421/image-4-480x320.jpg"
@@ -6866,7 +6898,7 @@
       "https://media.onthemarket.com/properties/20994194/1667916658/image-4-480x320.jpg"
      ],
      "agent": "Birchills - Leytonstone",
-     "addedText": "Added today",
+     "addedText": "Added yesterday",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -6979,7 +7011,7 @@
       "https://media.onthemarket.com/properties/20891999/1663268810/image-4-480x320.jpg"
      ],
      "agent": "Completion Sales & Lettings - Walthamstow",
-     "addedText": "Added < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -7068,7 +7100,7 @@
       "https://media.onthemarket.com/properties/20599336/1653615677/image-4-480x320.jpg"
      ],
      "agent": "NEON Estates - Ilford",
-     "addedText": "Reduced < 7 days",
+     "addedText": "Reduced < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -7124,7 +7156,7 @@
       "https://media.onthemarket.com/properties/13014679/1665946753/image-4-480x320.jpg"
      ],
      "agent": "Milegate - Cricklewood",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -7244,45 +7276,395 @@
      "searchedStation": "Old Street"
     },
     {
-     "key": "otm:14539158",
+     "key": "otm:20441842",
      "source": "onthemarket",
-     "sourceId": "14539158",
-     "url": "https://www.onthemarket.com/details/14539158/",
-     "title": "3 bedroom flat to rent",
-     "address": "Camley Street, Kings Cross, London, N1C",
-     "pricePcm": 660,
-     "priceText": "£660",
-     "beds": 3,
-     "baths": 2,
-     "propertyType": "Flat",
-     "lat": 51.537102,
-     "lon": -0.130067,
-     "image": "https://media.onthemarket.com/properties/14539158/1651817288/image-0-480x320.jpg",
+     "sourceId": "20441842",
+     "url": "https://www.onthemarket.com/details/20441842/",
+     "title": "2 bedroom apartment to rent",
+     "address": "Marlborough Road, Upper Holloway, London, N19",
+     "pricePcm": 2000,
+     "priceText": "£2,000",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Apartment",
+     "lat": 51.564312,
+     "lon": -0.127754,
+     "image": "https://media.onthemarket.com/properties/20441842/1664550250/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/14539158/1651817288/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/14539158/1662395373/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/14539158/1661260407/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/14539158/1651817288/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/14539158/1651817288/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/20441842/1664550250/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20441842/1664550250/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20441842/1664550250/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20441842/1664550250/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20441842/1649169630/image-4-480x320.jpg"
      ],
-     "agent": "Chestertons - Camden",
-     "addedText": "Reduced yesterday",
+     "agent": "Martyn Gerrard - Kentish Town",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Angel",
      "features": [
-      "Selection Of Three Bedroom Flats",
-      "Residents Lounge & Roof Terrace",
-      "Residents Gym",
-      "Pet Friendly (With Spa)"
+      "2 Bedrooms",
+      "1 Reception"
+     ],
+     "description": "NO DEPOSIT OPTION AVAILABLE. A two-bedroom flat situated on the first floor of a converted period house, within walking distance of Archway Underground Station and Upper Holloway Rail Station.   The property comprises two bedrooms, an open-plan reception room and kitchen, creating a practical living and dining space, and a bathroom with WC.   Further benefits include wooden flooring throughout and convenient access to local amenities and transport links.  The landlord is open to longer-term tenancies, making the property a suitable option for tenants seeking a longer-term home. The property is fully managed by Martyn Gerrard Estate Agents.",
+     "station": {
+      "name": "Archway",
+      "lines": [
+       "Northern"
+      ],
+      "mode": "tube",
+      "walkMins": 9,
+      "distanceM": 533
+     },
+     "tube": {
+      "name": "Archway",
+      "lines": [
+       "Northern"
+      ],
+      "walkMins": 9
+     },
+     "area": "Archway",
+     "tier": 2,
+     "cycleMins": 17,
+     "availability": {
+      "kind": "unknown",
+      "date": null,
+      "flag": "unknown",
+      "text": null
+     },
+     "tags": [
+      "Separate lounge"
      ]
     },
     {
-     "key": "otm:4978",
+     "key": "otm:70866",
      "source": "onthemarket",
-     "sourceId": "4978",
-     "url": "https://www.onthemarket.com/agents/branch/chestertons-camden/",
+     "sourceId": "70866",
+     "url": "https://www.onthemarket.com/agents/branch/martyn-gerrard-kentish-town/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Angel"
+    },
+    {
+     "key": "otm:10789688",
+     "source": "onthemarket",
+     "sourceId": "10789688",
+     "url": "https://www.onthemarket.com/details/10789688/",
+     "title": "2 bedroom flat to rent",
+     "address": "Sussex Way, Archway, N7",
+     "pricePcm": 1998,
+     "priceText": "£1,998",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.561667,
+     "lon": -0.1182729,
+     "image": "https://media.onthemarket.com/properties/10789688/1656976965/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/10789688/1656976965/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/10789688/1656976965/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/10789688/1656976965/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/10789688/1656976965/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/10789688/1656976965/image-4-480x320.jpg"
+     ],
+     "agent": "Robert Lehrer Properties - Highgate",
+     "addedText": "Added > 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Angel",
+     "features": [
+      "Nearest station 0.5mi.",
+      "Available as furnished or unfurnished"
+     ]
+    },
+    {
+     "key": "otm:44856",
+     "source": "onthemarket",
+     "sourceId": "44856",
+     "url": "https://www.onthemarket.com/agents/branch/robert-lehrer-properties-highgate/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Angel"
+    },
+    {
+     "key": "otm:20950456",
+     "source": "onthemarket",
+     "sourceId": "20950456",
+     "url": "https://www.onthemarket.com/details/20950456/",
+     "title": "2 bedroom flat to rent",
+     "address": "624 Holloway Road, London N19",
+     "pricePcm": 1800,
+     "priceText": "£1,800",
+     "beds": 2,
+     "baths": null,
+     "propertyType": "Flat",
+     "lat": 51.56203,
+     "lon": -0.124878,
+     "image": "https://media.onthemarket.com/properties/20950456/1665346724/image-0-480x320.jpeg",
+     "images": [
+      "https://media.onthemarket.com/properties/20950456/1665346724/image-0-480x320.jpeg",
+      "https://media.onthemarket.com/properties/20950456/1665346724/image-1-480x320.jpeg",
+      "https://media.onthemarket.com/properties/20950456/1665346724/image-2-480x320.jpeg",
+      "https://media.onthemarket.com/properties/20950456/1665346724/image-3-480x320.jpeg",
+      "https://media.onthemarket.com/properties/20950456/1665346724/image-4-480x320.jpeg"
+     ],
+     "agent": "Anthea Lettings - Highbury",
+     "addedText": "Added < 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Angel",
+     "features": [
+      "387 sq ft floor area",
+      "Nearest station 0.2mi."
+     ]
+    },
+    {
+     "key": "otm:38645",
+     "source": "onthemarket",
+     "sourceId": "38645",
+     "url": "https://www.onthemarket.com/agents/branch/anthea-lettings-highbury/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Angel"
+    },
+    {
+     "key": "otm:20964980",
+     "source": "onthemarket",
+     "sourceId": "20964980",
+     "url": "https://www.onthemarket.com/details/20964980/",
+     "title": "2 bedroom flat to rent",
+     "address": "Marlborough Road, London, N19",
+     "pricePcm": 2000,
+     "priceText": "£2,000",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.564359,
+     "lon": -0.127683,
+     "image": "https://media.onthemarket.com/properties/20964980/1666876047/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20964980/1666876047/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20964980/1666876047/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20964980/1666876047/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20964980/1667104893/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20964980/1667104893/image-4-480x320.jpg"
+     ],
+     "agent": "OpenRent - UK",
+     "addedText": "Added < 14 days",
+     "summary": "",
+     "availableText": "now",
+     "letAgreed": false,
+     "searchedStation": "Angel",
+     "features": [
+      "No Agent Fees",
+      "Students Can Enquire"
+     ],
+     "description": "Property Reference: 3100111.  Newly refurbished 2 bedroom flat with balcony, Archway, N19  *NEWLY REFURBISHED THROUGHOUT* Split-level flat in a period conversion Brand new fitted open plan kitchen / living area with gas hob and oven Glazed doors opening onto a private balcony 2 double bedrooms, one with built-in shelving Modern fully tiled bathroom with bath and shower Washing machine Wood-effect flooring and spotlights throughout Double glazing  *FANTASTIC LOCATION* 2 mins walk to Upper Holloway Station (Overground) 7 mins walk to Archway Station (Northern Line)  *AVAILABLE* Immediately  Available furnished or unfurnished at the tenant's request Video viewings available upon request   Summary & Exclusions:  - Rent Amount: £2,000.00 per month (£461.54 per week) - Deposit / Bond: £2,307.69 - 2 Bedrooms - 1 Bathrooms - Property comes furnished or unfurnished (tenant can decide) - Available to move in from 20 December 2026 - Maximum number of tenants is 2 - Students welcome to enquire - No Pets, sorry - No Smokers - Not Suitable for Families / Children - Bills not included - No Parking Available - No Garden Access - EPC Rating: Currently Being Obtained     If calling, please quote reference: 3100111      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
+     "furnished": "Furnished",
+     "station": {
+      "name": "Archway",
+      "lines": [
+       "Northern"
+      ],
+      "mode": "tube",
+      "walkMins": 9,
+      "distanceM": 537
+     },
+     "tube": {
+      "name": "Archway",
+      "lines": [
+       "Northern"
+      ],
+      "walkMins": 9
+     },
+     "area": "Archway",
+     "tier": 2,
+     "cycleMins": 17,
+     "availability": {
+      "kind": "now",
+      "date": null,
+      "flag": "early",
+      "text": "Available now"
+     },
+     "tags": [
+      "Garden",
+      "Balcony",
+      "Furnished"
+     ]
+    },
+    {
+     "key": "otm:20990684",
+     "source": "onthemarket",
+     "sourceId": "20990684",
+     "url": "https://www.onthemarket.com/details/20990684/",
+     "title": "2 bedroom flat to rent",
+     "address": "Marlborough Road, Archway N19",
+     "pricePcm": 1820,
+     "priceText": "£1,820",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.564356,
+     "lon": -0.127709,
+     "image": "https://media.onthemarket.com/properties/20990684/1667662267/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20990684/1667662267/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20990684/1667662267/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20990684/1667662267/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20990684/1667662267/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20990684/1667662267/image-4-480x320.jpg"
+     ],
+     "agent": "One to One Estates - Archway",
+     "addedText": "Added < 7 days",
+     "summary": "",
+     "availableText": "16 January.",
+     "letAgreed": false,
+     "searchedStation": "Angel",
+     "features": [
+      "Online viewing",
+      "495 sq ft floor area",
+      "Nearest station 0.1mi."
+     ],
+     "description": " A beautiful ground floor flat in a period house located close to Archway tube station, comprises two double bedrooms (no lounge) , separate fitted kitchen with washing machine giving direct access to rear private patio garden, bath with shower, wooden floors, gas central heated (new boiler), furnished, available from 16 January. ",
+     "furnished": "Furnished",
+     "station": {
+      "name": "Archway",
+      "lines": [
+       "Northern"
+      ],
+      "mode": "tube",
+      "walkMins": 9,
+      "distanceM": 535
+     },
+     "tube": {
+      "name": "Archway",
+      "lines": [
+       "Northern"
+      ],
+      "walkMins": 9
+     },
+     "area": "Archway",
+     "tier": 2,
+     "cycleMins": 17,
+     "availability": {
+      "kind": "date",
+      "date": "2027-01-16",
+      "flag": "ok",
+      "text": "Available 16 Jan 2027"
+     },
+     "tags": [
+      "Garden",
+      "Patio",
+      "Furnished"
+     ]
+    },
+    {
+     "key": "otm:46138",
+     "source": "onthemarket",
+     "sourceId": "46138",
+     "url": "https://www.onthemarket.com/agents/branch/one-to-one-estates-archway/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Angel"
+    },
+    {
+     "key": "otm:21003882",
+     "source": "onthemarket",
+     "sourceId": "21003882",
+     "url": "https://www.onthemarket.com/details/21003882/",
+     "title": "2 bedroom flat to rent",
+     "address": "Sussex Way, London N7",
+     "pricePcm": 2000,
+     "priceText": "£2,000",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.561976,
+     "lon": -0.118691,
+     "image": "https://media.onthemarket.com/properties/21003882/1667935438/image-0-480x320.jpeg",
+     "images": [
+      "https://media.onthemarket.com/properties/21003882/1667935438/image-0-480x320.jpeg",
+      "https://media.onthemarket.com/properties/21003882/1667935438/image-1-480x320.jpeg",
+      "https://media.onthemarket.com/properties/21003882/1667935438/image-2-480x320.jpeg",
+      "https://media.onthemarket.com/properties/21003882/1667935438/image-3-480x320.jpeg",
+      "https://media.onthemarket.com/properties/21003882/1667935438/image-4-480x320.jpeg"
+     ],
+     "agent": "Homebear - Islington",
+     "addedText": "Added yesterday",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Angel",
+     "features": [
+      "Online viewing",
+      "Nearest station 0.5mi.",
+      "Furnished"
+     ]
+    },
+    {
+     "key": "otm:64081",
+     "source": "onthemarket",
+     "sourceId": "64081",
+     "url": "https://www.onthemarket.com/agents/branch/homebear-islington/",
      "title": "",
      "address": "",
      "pricePcm": null,
@@ -7623,147 +8005,6 @@
      "searchedStation": "Highbury & Islington"
     },
     {
-     "key": "otm:20441842",
-     "source": "onthemarket",
-     "sourceId": "20441842",
-     "url": "https://www.onthemarket.com/details/20441842/",
-     "title": "2 bedroom apartment to rent",
-     "address": "Marlborough Road, Upper Holloway, London, N19",
-     "pricePcm": 2000,
-     "priceText": "£2,000",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Apartment",
-     "lat": 51.564312,
-     "lon": -0.127754,
-     "image": "https://media.onthemarket.com/properties/20441842/1664550250/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20441842/1664550250/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20441842/1664550250/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20441842/1664550250/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20441842/1664550250/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20441842/1649169630/image-4-480x320.jpg"
-     ],
-     "agent": "Martyn Gerrard - Kentish Town",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Highbury & Islington",
-     "features": [
-      "2 Bedrooms",
-      "1 Reception"
-     ],
-     "description": "NO DEPOSIT OPTION AVAILABLE. A two-bedroom flat situated on the first floor of a converted period house, within walking distance of Archway Underground Station and Upper Holloway Rail Station.   The property comprises two bedrooms, an open-plan reception room and kitchen, creating a practical living and dining space, and a bathroom with WC.   Further benefits include wooden flooring throughout and convenient access to local amenities and transport links.  The landlord is open to longer-term tenancies, making the property a suitable option for tenants seeking a longer-term home. The property is fully managed by Martyn Gerrard Estate Agents.",
-     "station": {
-      "name": "Archway",
-      "lines": [
-       "Northern"
-      ],
-      "mode": "tube",
-      "walkMins": 9,
-      "distanceM": 533
-     },
-     "tube": {
-      "name": "Archway",
-      "lines": [
-       "Northern"
-      ],
-      "walkMins": 9
-     },
-     "area": "Archway",
-     "tier": 2,
-     "cycleMins": 17,
-     "availability": {
-      "kind": "unknown",
-      "date": null,
-      "flag": "unknown",
-      "text": null
-     },
-     "tags": [
-      "Separate lounge"
-     ]
-    },
-    {
-     "key": "otm:70866",
-     "source": "onthemarket",
-     "sourceId": "70866",
-     "url": "https://www.onthemarket.com/agents/branch/martyn-gerrard-kentish-town/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Highbury & Islington"
-    },
-    {
-     "key": "otm:10789688",
-     "source": "onthemarket",
-     "sourceId": "10789688",
-     "url": "https://www.onthemarket.com/details/10789688/",
-     "title": "2 bedroom flat to rent",
-     "address": "Sussex Way, Archway, N7",
-     "pricePcm": 1998,
-     "priceText": "£1,998",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.561667,
-     "lon": -0.1182729,
-     "image": "https://media.onthemarket.com/properties/10789688/1656976965/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/10789688/1656976965/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/10789688/1656976965/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/10789688/1656976965/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/10789688/1656976965/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/10789688/1656976965/image-4-480x320.jpg"
-     ],
-     "agent": "Robert Lehrer Properties - Highgate",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Highbury & Islington",
-     "features": [
-      "Nearest station 0.5mi.",
-      "Available as furnished or unfurnished"
-     ]
-    },
-    {
-     "key": "otm:44856",
-     "source": "onthemarket",
-     "sourceId": "44856",
-     "url": "https://www.onthemarket.com/agents/branch/robert-lehrer-properties-highgate/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Highbury & Islington"
-    },
-    {
      "key": "otm:18061043",
      "source": "onthemarket",
      "sourceId": "18061043",
@@ -7820,62 +8061,6 @@
      "searchedStation": "Highbury & Islington"
     },
     {
-     "key": "otm:20950456",
-     "source": "onthemarket",
-     "sourceId": "20950456",
-     "url": "https://www.onthemarket.com/details/20950456/",
-     "title": "2 bedroom flat to rent",
-     "address": "624 Holloway Road, London N19",
-     "pricePcm": 1800,
-     "priceText": "£1,800",
-     "beds": 2,
-     "baths": null,
-     "propertyType": "Flat",
-     "lat": 51.56203,
-     "lon": -0.124878,
-     "image": "https://media.onthemarket.com/properties/20950456/1665346724/image-0-480x320.jpeg",
-     "images": [
-      "https://media.onthemarket.com/properties/20950456/1665346724/image-0-480x320.jpeg",
-      "https://media.onthemarket.com/properties/20950456/1665346724/image-1-480x320.jpeg",
-      "https://media.onthemarket.com/properties/20950456/1665346724/image-2-480x320.jpeg",
-      "https://media.onthemarket.com/properties/20950456/1665346724/image-3-480x320.jpeg",
-      "https://media.onthemarket.com/properties/20950456/1665346724/image-4-480x320.jpeg"
-     ],
-     "agent": "Anthea Lettings - Highbury",
-     "addedText": "Added < 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Highbury & Islington",
-     "features": [
-      "387 sq ft floor area",
-      "Nearest station 0.2mi."
-     ]
-    },
-    {
-     "key": "otm:38645",
-     "source": "onthemarket",
-     "sourceId": "38645",
-     "url": "https://www.onthemarket.com/agents/branch/anthea-lettings-highbury/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Highbury & Islington"
-    },
-    {
      "key": "otm:20964718",
      "source": "onthemarket",
      "sourceId": "20964718",
@@ -7898,7 +8083,7 @@
       "https://media.onthemarket.com/properties/20964718/1666158071/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -7907,250 +8092,6 @@
       "No Agent Fees",
       "Students Can Enquire"
      ]
-    },
-    {
-     "key": "otm:20964980",
-     "source": "onthemarket",
-     "sourceId": "20964980",
-     "url": "https://www.onthemarket.com/details/20964980/",
-     "title": "2 bedroom flat to rent",
-     "address": "Marlborough Road, London, N19",
-     "pricePcm": 2000,
-     "priceText": "£2,000",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.564359,
-     "lon": -0.127683,
-     "image": "https://media.onthemarket.com/properties/20964980/1666876047/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20964980/1666876047/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20964980/1666876047/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20964980/1666876047/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20964980/1667104893/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20964980/1667104893/image-4-480x320.jpg"
-     ],
-     "agent": "OpenRent - UK",
-     "addedText": "Added < 7 days",
-     "summary": "",
-     "availableText": "now",
-     "letAgreed": false,
-     "searchedStation": "Highbury & Islington",
-     "features": [
-      "No Agent Fees",
-      "Students Can Enquire"
-     ],
-     "description": "Property Reference: 3100111.  Newly refurbished 2 bedroom flat with balcony, Archway, N19  *NEWLY REFURBISHED THROUGHOUT* Split-level flat in a period conversion Brand new fitted open plan kitchen / living area with gas hob and oven Glazed doors opening onto a private balcony 2 double bedrooms, one with built-in shelving Modern fully tiled bathroom with bath and shower Washing machine Wood-effect flooring and spotlights throughout Double glazing  *FANTASTIC LOCATION* 2 mins walk to Upper Holloway Station (Overground) 7 mins walk to Archway Station (Northern Line)  *AVAILABLE* Immediately  Available furnished or unfurnished at the tenant's request Video viewings available upon request   Summary & Exclusions:  - Rent Amount: £2,000.00 per month (£461.54 per week) - Deposit / Bond: £2,307.69 - 2 Bedrooms - 1 Bathrooms - Property comes furnished or unfurnished (tenant can decide) - Available to move in from 20 December 2026 - Maximum number of tenants is 2 - Students welcome to enquire - No Pets, sorry - No Smokers - Not Suitable for Families / Children - Bills not included - No Parking Available - No Garden Access - EPC Rating: Currently Being Obtained     If calling, please quote reference: 3100111      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
-     "furnished": "Furnished",
-     "station": {
-      "name": "Archway",
-      "lines": [
-       "Northern"
-      ],
-      "mode": "tube",
-      "walkMins": 9,
-      "distanceM": 537
-     },
-     "tube": {
-      "name": "Archway",
-      "lines": [
-       "Northern"
-      ],
-      "walkMins": 9
-     },
-     "area": "Archway",
-     "tier": 2,
-     "cycleMins": 17,
-     "availability": {
-      "kind": "now",
-      "date": null,
-      "flag": "early",
-      "text": "Available now"
-     },
-     "tags": [
-      "Garden",
-      "Balcony",
-      "Furnished"
-     ]
-    },
-    {
-     "key": "otm:20990431",
-     "source": "onthemarket",
-     "sourceId": "20990431",
-     "url": "https://www.onthemarket.com/details/20990431/",
-     "title": "2 bedroom flat to rent",
-     "address": "Wilberforce Road, London, N4",
-     "pricePcm": 1650,
-     "priceText": "£1,650",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.561704,
-     "lon": -0.096816,
-     "image": "https://media.onthemarket.com/properties/20990431/1667633610/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20990431/1667633610/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20990431/1667633610/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20990431/1667633610/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20990431/1667633610/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20990431/1667633610/image-4-480x320.jpg"
-     ],
-     "agent": "OpenRent - UK",
-     "addedText": "Added < 7 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Highbury & Islington",
-     "features": [
-      "No Agent Fees",
-      "Property Reference Number: 3150391"
-     ]
-    },
-    {
-     "key": "otm:20990684",
-     "source": "onthemarket",
-     "sourceId": "20990684",
-     "url": "https://www.onthemarket.com/details/20990684/",
-     "title": "2 bedroom flat to rent",
-     "address": "Marlborough Road, Archway N19",
-     "pricePcm": 1820,
-     "priceText": "£1,820",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.564356,
-     "lon": -0.127709,
-     "image": "https://media.onthemarket.com/properties/20990684/1667662267/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20990684/1667662267/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20990684/1667662267/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20990684/1667662267/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20990684/1667662267/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20990684/1667662267/image-4-480x320.jpg"
-     ],
-     "agent": "One to One Estates - Archway",
-     "addedText": "Added < 7 days",
-     "summary": "",
-     "availableText": "16 January.",
-     "letAgreed": false,
-     "searchedStation": "Highbury & Islington",
-     "features": [
-      "Online viewing",
-      "495 sq ft floor area",
-      "Nearest station 0.1mi."
-     ],
-     "description": " A beautiful ground floor flat in a period house located close to Archway tube station, comprises two double bedrooms (no lounge) , separate fitted kitchen with washing machine giving direct access to rear private patio garden, bath with shower, wooden floors, gas central heated (new boiler), furnished, available from 16 January. ",
-     "furnished": "Furnished",
-     "station": {
-      "name": "Archway",
-      "lines": [
-       "Northern"
-      ],
-      "mode": "tube",
-      "walkMins": 9,
-      "distanceM": 535
-     },
-     "tube": {
-      "name": "Archway",
-      "lines": [
-       "Northern"
-      ],
-      "walkMins": 9
-     },
-     "area": "Archway",
-     "tier": 2,
-     "cycleMins": 17,
-     "availability": {
-      "kind": "date",
-      "date": "2027-01-16",
-      "flag": "ok",
-      "text": "Available 16 Jan 2027"
-     },
-     "tags": [
-      "Garden",
-      "Patio",
-      "Furnished"
-     ]
-    },
-    {
-     "key": "otm:46138",
-     "source": "onthemarket",
-     "sourceId": "46138",
-     "url": "https://www.onthemarket.com/agents/branch/one-to-one-estates-archway/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Highbury & Islington"
-    },
-    {
-     "key": "otm:21003882",
-     "source": "onthemarket",
-     "sourceId": "21003882",
-     "url": "https://www.onthemarket.com/details/21003882/",
-     "title": "2 bedroom flat to rent",
-     "address": "Sussex Way, London N7",
-     "pricePcm": 2000,
-     "priceText": "£2,000",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.561976,
-     "lon": -0.118691,
-     "image": "https://media.onthemarket.com/properties/21003882/1667935438/image-0-480x320.jpeg",
-     "images": [
-      "https://media.onthemarket.com/properties/21003882/1667935438/image-0-480x320.jpeg",
-      "https://media.onthemarket.com/properties/21003882/1667935438/image-1-480x320.jpeg",
-      "https://media.onthemarket.com/properties/21003882/1667935438/image-2-480x320.jpeg",
-      "https://media.onthemarket.com/properties/21003882/1667935438/image-3-480x320.jpeg",
-      "https://media.onthemarket.com/properties/21003882/1667935438/image-4-480x320.jpeg"
-     ],
-     "agent": "Homebear - Islington",
-     "addedText": "Added today",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Highbury & Islington",
-     "features": [
-      "Online viewing",
-      "Nearest station 0.5mi.",
-      "Furnished"
-     ]
-    },
-    {
-     "key": "otm:64081",
-     "source": "onthemarket",
-     "sourceId": "64081",
-     "url": "https://www.onthemarket.com/agents/branch/homebear-islington/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Highbury & Islington"
     },
     {
      "key": "otm:20388894",
@@ -8358,7 +8299,7 @@
       "https://media.onthemarket.com/properties/20964007/1666147624/image-4-480x320.jpg"
      ],
      "agent": "Barnard Marcus - Tottenham High Road",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -8424,7 +8365,7 @@
       "No Agent Fees",
       "Students Can Enquire"
      ],
-     "description": "Property Reference: 3148969.   Beautifully presented, newly built two-bedroom ground-floor flat, offered fully furnished and finished to an exceptionally high standard.  The property features a generous open-plan kitchen and living area with a stylish fitted kitchen, integrated appliances, two sinks and ample space for dining and relaxing.  There are two well-proportioned bedrooms and a modern, fully tiled bathroom with a full-size bath and rainfall shower.  The flat further benefits from gas heating, attractive herringbone flooring throughout, contemporary wood-panelled features and a small outdoor area.  A lovely, thoughtfully designed home offering modern and comfortable living.   Viewing highly recommended.       Summary & Exclusions:  - Rent Amount: £1,950.00 per month (£450.00 per week) - Deposit / Bond: £1,950.00 - 2 Bedrooms - 1 Bathrooms - Property comes furnished - Available to move in from 17 December 2026 - Maximum number of tenants is 5 - Students welcome to enquire - Pets considered / by arrangement - Smokers considered - Family Friendly - Bills not included - No Parking Available - No Garden Access - EPC Rating: C     If calling, please quote reference: 3148969      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
+     "description": "Property Reference: 3148969.   Beautifully presented, newly built two-bedroom ground-floor flat, offered fully furnished and finished to an exceptionally high standard.  The property features a generous open-plan kitchen and living area with a stylish fitted kitchen, integrated appliances, two sinks and ample space for dining and relaxing.  There are two well-proportioned bedrooms and a modern, fully tiled bathroom with a full-size bath and rainfall shower.  The flat further benefits from gas heating, attractive herringbone flooring throughout, contemporary wood-panelled features and a small outdoor area.  A lovely, thoughtfully designed home offering modern and comfortable living.   Viewing highly recommended.       Summary & Exclusions:  - Rent Amount: £1,950.00 per month (£450.00 per week) - Deposit / Bond: £1,950.00 - 2 Bedrooms - 1 Bathrooms - Property comes furnished - Available to move in from 22 December 2026 - Maximum number of tenants is 5 - Students welcome to enquire - Pets considered / by arrangement - Smokers considered - Family Friendly - Bills not included - No Parking Available - No Garden Access - EPC Rating: C     If calling, please quote reference: 3148969      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
      "furnished": "Furnished",
      "station": {
       "name": "Seven Sisters",
@@ -8664,7 +8605,7 @@
       "https://media.onthemarket.com/properties/20962021/1666081302/image-4-480x320.jpg"
      ],
      "agent": "Element Properties & Co - Wood Green",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -8696,6 +8637,62 @@
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Manor House"
+    },
+    {
+     "key": "otm:7472453",
+     "source": "onthemarket",
+     "sourceId": "7472453",
+     "url": "https://www.onthemarket.com/details/7472453/",
+     "title": "2 bedroom apartment to rent",
+     "address": "Warwick Road, London, N11",
+     "pricePcm": 1825,
+     "priceText": "£1,825",
+     "beds": 2,
+     "baths": null,
+     "propertyType": "Apartment",
+     "lat": 51.611022,
+     "lon": -0.125869,
+     "image": "https://media.onthemarket.com/properties/7472453/1663488138/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/7472453/1663488138/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/7472453/1667476744/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/7472453/1667476744/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/7472453/1667476744/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/7472453/1667476744/image-4-480x320.jpg"
+     ],
+     "agent": "Ellis & Co  - Bounds Green",
+     "addedText": "Added < 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Wood Green",
+     "features": [
+      "753 sq ft floor area",
+      "Nearest station 0.3mi."
+     ]
+    },
+    {
+     "key": "otm:48810",
+     "source": "onthemarket",
+     "sourceId": "48810",
+     "url": "https://www.onthemarket.com/agents/branch/ellis-and-co-bounds-green/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Wood Green"
     },
     {
      "key": "otm:20787026",
@@ -9009,29 +9006,6 @@
      ]
     },
     {
-     "key": "otm:48810",
-     "source": "onthemarket",
-     "sourceId": "48810",
-     "url": "https://www.onthemarket.com/agents/branch/ellis-and-co-bounds-green/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Wood Green"
-    },
-    {
      "key": "otm:20949375",
      "source": "onthemarket",
      "sourceId": "20949375",
@@ -9045,13 +9019,13 @@
      "propertyType": "Flat",
      "lat": 51.607337,
      "lon": -0.114969,
-     "image": "https://media.onthemarket.com/properties/20949375/1665084398/image-0-480x320.jpg",
+     "image": "https://media.onthemarket.com/properties/20949375/1667997452/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20949375/1665084398/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20949375/1665084398/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20949375/1665084398/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20949375/1665084398/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20949375/1665084398/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/20949375/1667997452/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20949375/1667997452/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20949375/1667997452/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20949375/1667997452/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20949375/1667997452/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
      "addedText": "Added < 14 days",
@@ -9143,7 +9117,7 @@
       "https://media.onthemarket.com/properties/20778207/1665968753/image-4-480x320.jpg"
      ],
      "agent": "Sunshine Estates - London",
-     "addedText": "Reduced < 7 days",
+     "addedText": "Reduced < 14 days",
      "summary": "",
      "availableText": "now",
      "letAgreed": false,
@@ -9229,7 +9203,7 @@
       "https://media.onthemarket.com/properties/11289750/1661808821/image-4-480x320.jpg"
      ],
      "agent": "Maxwells Estates - Islington",
-     "addedText": "Reduced < 7 days",
+     "addedText": "Reduced < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -9282,7 +9256,7 @@
       "https://media.onthemarket.com/properties/20791891/1661791785/epc-0-480x320.png"
      ],
      "agent": "Foxtons - Wood Green",
-     "addedText": "Reduced < 7 days",
+     "addedText": "Reduced < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -9338,7 +9312,7 @@
       "https://media.onthemarket.com/properties/20893271/1663295625/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
-     "addedText": "Reduced < 7 days",
+     "addedText": "Reduced < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -9741,13 +9715,13 @@
      "propertyType": "Flat",
      "lat": 51.601684,
      "lon": -0.12921,
-     "image": "https://media.onthemarket.com/properties/20819280/1660686868/image-0-480x320.jpg",
+     "image": "https://media.onthemarket.com/properties/20819280/1668244007/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20819280/1660686868/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20819280/1660686868/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20819280/1660686868/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20819280/1660686868/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20819280/1660686868/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/20819280/1668244007/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20819280/1668244007/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20819280/1668244007/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20819280/1668244007/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20819280/1668244007/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
      "addedText": "Reduced < 7 days",
@@ -9758,39 +9732,6 @@
      "features": [
       "No Agent Fees",
       "Students Can Enquire"
-     ]
-    },
-    {
-     "key": "otm:20983622",
-     "source": "onthemarket",
-     "sourceId": "20983622",
-     "url": "https://www.onthemarket.com/details/20983622/",
-     "title": "2 bedroom flat to rent",
-     "address": "White Hart Lane, London N17",
-     "pricePcm": 1750,
-     "priceText": "£1,750",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.60527219439688,
-     "lon": -0.07282864930175434,
-     "image": "https://media.onthemarket.com/properties/20983622/1667095426/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20983622/1667095426/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20983622/1667095426/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20983622/1667095426/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20983622/1667095426/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20983622/1667095426/epc-graph-0-480x320.png"
-     ],
-     "agent": "Milegate - Cricklewood",
-     "addedText": "Added < 7 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Wood Green",
-     "features": [
-      "Two Bedroom Flat",
-      "First Floor"
      ]
     },
     {
@@ -9872,7 +9813,7 @@
       "https://media.onthemarket.com/properties/20994214/1667917262/image-4-480x320.png"
      ],
      "agent": "RE/MAX Star - Ilford",
-     "addedText": "Added today",
+     "addedText": "Added yesterday",
      "summary": "",
      "availableText": "now",
      "letAgreed": false,
@@ -9959,7 +9900,7 @@
       "https://media.onthemarket.com/properties/21005030/1667952789/image-4-480x320.jpg"
      ],
      "agent": "Mays Management - Stamford Hill",
-     "addedText": "Added today",
+     "addedText": "Added yesterday",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -10015,7 +9956,7 @@
       "https://media.onthemarket.com/properties/21005784/1667971733/image-4-480x320.png"
      ],
      "agent": "Mays Management - Stamford Hill",
-     "addedText": "Added today",
+     "addedText": "Added yesterday",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -10026,45 +9967,45 @@
      ]
     },
     {
-     "key": "otm:20864084",
+     "key": "otm:20350093",
      "source": "onthemarket",
-     "sourceId": "20864084",
-     "url": "https://www.onthemarket.com/details/20864084/",
-     "title": "3 bedroom flat to rent",
-     "address": "Willingdon Road, London",
-     "pricePcm": 1850,
-     "priceText": "£1,850",
-     "beds": 3,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.594856,
-     "lon": -0.096759,
-     "image": "https://media.onthemarket.com/properties/20864084/1662316356/image-0-480x320.png",
+     "sourceId": "20350093",
+     "url": "https://www.onthemarket.com/details/20350093/",
+     "title": "2 bedroom house to rent",
+     "address": "Wilbury Way, London, N18",
+     "pricePcm": 1900,
+     "priceText": "£1,900",
+     "beds": 2,
+     "baths": 2,
+     "propertyType": "House",
+     "lat": 51.61168,
+     "lon": -0.078811,
+     "image": "https://media.onthemarket.com/properties/20350093/1657480984/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20864084/1662316356/image-0-480x320.png",
-      "https://media.onthemarket.com/properties/20864084/1662316356/image-1-480x320.png",
-      "https://media.onthemarket.com/properties/20864084/1662316356/image-2-480x320.png",
-      "https://media.onthemarket.com/properties/20864084/1662316356/image-3-480x320.png",
-      "https://media.onthemarket.com/properties/20864084/1662316356/image-4-480x320.png"
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-4-480x320.jpg"
      ],
-     "agent": "Havilands - Winchmore Hill",
-     "addedText": "Reduced < 14 days",
+     "agent": "Knights Residential - Edmonton",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Wood Green",
      "features": [
-      "Three Bedroom, First Floor Flat To Let",
-      "Available Immediately and Offered Unfurnished",
-      "Shared Garden",
-      "Excellent Transport Links; Close to Turnpike Lane Underground (Piccadilly Line)"
+      "Two bedrooms",
+      "Front reception room",
+      "Fitted kitchen",
+      "Private rear garden"
      ]
     },
     {
-     "key": "otm:47306",
+     "key": "otm:46732",
      "source": "onthemarket",
-     "sourceId": "47306",
-     "url": "https://www.onthemarket.com/agents/branch/havilands-winchmore-hill/",
+     "sourceId": "46732",
+     "url": "https://www.onthemarket.com/agents/branch/knights-residential-edmonton/",
      "title": "",
      "address": "",
      "pricePcm": null,
@@ -10145,93 +10086,6 @@
      "tags": [
       "Part furnished"
      ]
-    },
-    {
-     "key": "otm:20817790",
-     "source": "onthemarket",
-     "sourceId": "20817790",
-     "url": "https://www.onthemarket.com/details/20817790/",
-     "title": "2 bedroom flat to rent",
-     "address": "2 Bedroom Flat Tottenham Hale London, N17",
-     "pricePcm": 1950,
-     "priceText": "£1,950",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.5886424,
-     "lon": -0.06528679999999999,
-     "image": "https://media.onthemarket.com/properties/20817790/1661029699/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20817790/1661029699/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20817790/1661029699/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20817790/1661029699/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20817790/1661029699/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20817790/1661029699/image-4-480x320.jpg"
-     ],
-     "agent": "BDS Property - Tottenham",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": "now",
-     "letAgreed": false,
-     "searchedStation": "Seven Sisters",
-     "features": [
-      "678 sq ft floor area",
-      "Nearest station 0.2mi."
-     ],
-     "description": "  Two Bedroom Flat with Balcony | Close to Tottenham Hale     High Cross Road, London, N17    BDS Property Ltd is pleased to present this well-proportioned two-bedroom flat, ideally located close to Tottenham Hale Shopping Centre and its excellent range of local amenities.   The property benefits from:      Two good-sized double bedrooms      Spacious and comfortable living room      Good-sized fitted kitchen      Private balcony      Laminate flooring throughout      Double-glazed windows      Convenient location close to Tottenham Hale Shopping Centre      An ideal home for professionals, couples or a small family, offering comfortable living space in a convenient North London location.    Early viewing is highly recommended.  ",
-     "furnished": "Part furnished",
-     "station": {
-      "name": "Tottenham Hale",
-      "lines": [
-       "Victoria"
-      ],
-      "mode": "tube",
-      "walkMins": 7,
-      "distanceM": 410
-     },
-     "tube": {
-      "name": "Tottenham Hale",
-      "lines": [
-       "Victoria"
-      ],
-      "walkMins": 7
-     },
-     "area": "Tottenham Hale",
-     "tier": 2,
-     "cycleMins": 34,
-     "availability": {
-      "kind": "now",
-      "date": null,
-      "flag": "early",
-      "text": "Available now"
-     },
-     "tags": [
-      "Balcony",
-      "Part furnished"
-     ]
-    },
-    {
-     "key": "otm:47095",
-     "source": "onthemarket",
-     "sourceId": "47095",
-     "url": "https://www.onthemarket.com/agents/branch/bds-property-tottenham/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Seven Sisters"
     },
     {
      "key": "otm:14276655",
@@ -10439,7 +10293,7 @@
       "https://media.onthemarket.com/properties/20992940/1667871135/image-4-480x320.jpg"
      ],
      "agent": "Hunters - Tottenham",
-     "addedText": "Added today",
+     "addedText": "Added yesterday",
      "summary": "",
      "availableText": "now",
      "letAgreed": false,
@@ -10992,7 +10846,7 @@
       "https://media.onthemarket.com/properties/12060128/1655021033/image-4-480x320.jpg"
      ],
      "agent": "Ellis & Co - Tottenham",
-     "addedText": "Reduced < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": "now",
      "letAgreed": false,
@@ -11085,94 +10939,6 @@
       "No Agent Fees",
       "Students Can Enquire"
      ]
-    },
-    {
-     "key": "otm:20898978",
-     "source": "onthemarket",
-     "sourceId": "20898978",
-     "url": "https://www.onthemarket.com/details/20898978/",
-     "title": "2 bedroom flat to rent",
-     "address": "Haroldstone Road, London E17",
-     "pricePcm": 2000,
-     "priceText": "£2,000",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.581838,
-     "lon": -0.038775,
-     "image": "https://media.onthemarket.com/properties/20898978/1663721770/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20898978/1663721770/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20898978/1663721770/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20898978/1663721770/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20898978/1663721770/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20898978/1663721770/image-4-480x320.jpg"
-     ],
-     "agent": "Dexters - Hackney Central",
-     "addedText": "Reduced < 7 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Tottenham Hale",
-     "features": [
-      "Period Conversion",
-      "Two Double Bedroom"
-     ],
-     "description": "A large two double bedroom period conversion on Haroldstone Road. This well presented property has a large reception, high ceilings, separate kitchen leading onto a private garden with access to Permit parking if required.  Central location close to Walthamstow town centre for all local shops, cafés and restaurant's.   Security Deposit:  £2,307  Council Tax Band:  B  ",
-     "furnished": "Part furnished",
-     "station": {
-      "name": "St James Street",
-      "lines": [
-       "Overground"
-      ],
-      "mode": "overground",
-      "walkMins": 7,
-      "distanceM": 417
-     },
-     "tube": {
-      "name": "Blackhorse Road",
-      "lines": [
-       "Victoria",
-       "Overground"
-      ],
-      "walkMins": 9
-     },
-     "area": "Walthamstow",
-     "tier": 2,
-     "cycleMins": 37,
-     "availability": {
-      "kind": "unknown",
-      "date": null,
-      "flag": "unknown",
-      "text": null
-     },
-     "tags": [
-      "Garden",
-      "Part furnished"
-     ]
-    },
-    {
-     "key": "otm:69401",
-     "source": "onthemarket",
-     "sourceId": "69401",
-     "url": "https://www.onthemarket.com/agents/branch/dexters-hackney-central/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Tottenham Hale"
     },
     {
      "key": "otm:20981487",
@@ -11286,7 +11052,7 @@
       "https://media.onthemarket.com/properties/20991802/1667784930/image-4-480x320.jpeg"
      ],
      "agent": "Next Location - Stoke Newington",
-     "addedText": "Added yesterday",
+     "addedText": "Added < 7 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -11320,102 +11086,148 @@
      "searchedStation": "Tottenham Hale"
     },
     {
-     "key": "otm:20804664",
+     "key": "otm:21012704",
      "source": "onthemarket",
-     "sourceId": "20804664",
-     "url": "https://www.onthemarket.com/details/20804664/",
+     "sourceId": "21012704",
+     "url": "https://www.onthemarket.com/details/21012704/",
      "title": "2 bedroom flat to rent",
-     "address": "High Road Leyton, London, E10",
+     "address": "Higham Hill Rd, London, E17",
      "pricePcm": 1800,
      "priceText": "£1,800",
      "beds": 2,
      "baths": 1,
      "propertyType": "Flat",
-     "lat": 51.569312,
-     "lon": -0.008561,
-     "image": "https://media.onthemarket.com/properties/20804664/1660713957/image-0-480x320.jpg",
+     "lat": 51.594831,
+     "lon": -0.03459,
+     "image": "https://media.onthemarket.com/properties/21012704/1668115464/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20804664/1660713957/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20804664/1660713957/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20804664/1660234138/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20804664/1660234138/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20804664/1660713957/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/21012704/1668115464/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/21012704/1668115464/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/21012704/1668115464/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/21012704/1668115464/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/21012704/1668115464/image-4-480x320.jpg"
      ],
-     "agent": "OpenRent - UK",
-     "addedText": "Reduced < 14 days",
+     "agent": "Havenway Lettings - Chiswick",
+     "addedText": "Added today",
      "summary": "",
-     "availableText": "now",
+     "availableText": null,
      "letAgreed": false,
-     "searchedStation": "Walthamstow Central",
+     "searchedStation": "Tottenham Hale",
      "features": [
-      "No Agent Fees",
-      "Students Can Enquire"
+      "2 Bedrooms",
+      "1 Bathrooms"
+     ]
+    },
+    {
+     "key": "otm:72313",
+     "source": "onthemarket",
+     "sourceId": "72313",
+     "url": "https://www.onthemarket.com/agents/branch/havenway-lettings-chiswick/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Tottenham Hale"
+    },
+    {
+     "key": "otm:20898978",
+     "source": "onthemarket",
+     "sourceId": "20898978",
+     "url": "https://www.onthemarket.com/details/20898978/",
+     "title": "2 bedroom flat to rent",
+     "address": "Haroldstone Road, London E17",
+     "pricePcm": 1875,
+     "priceText": "£1,875",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.581838,
+     "lon": -0.038775,
+     "image": "https://media.onthemarket.com/properties/20898978/1663721770/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20898978/1663721770/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20898978/1663721770/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20898978/1663721770/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20898978/1663721770/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20898978/1663721770/image-4-480x320.jpg"
      ],
-     "description": "Property Reference: 3089940.  Spacious 2-Bedroom First Floor Flat in Leyton (E10)  Rent £1,800 pcm  Key Features  2-bedroom first floor flat Spacious living room Double bedroom and a smaller second bedroom, currently furnished with a single bed Bathroom with bathtub and overhead shower Kitchen with gas hob and oven Less than a minute's walk from Leyton Midland Road Overground Station Available immediately Close to local shops, amenities and transport links  Description This spacious 2-bedroom first floor flat is located on High Road, Leyton, E10, less than a minute's walk from Leyton Midland Road Overground Station.  The property has a double bedroom measuring approximately 4.32m x 3.38m and a smaller second bedroom measuring approximately 3.53m x 2.34m, currently furnished with a single bed. There is a separate spacious living room and a kitchen with a gas hob and oven. The accommodation also includes a bathroom with a bathtub and overhead shower.  Presented with neutral decor and wood-effect flooring throughout, the flat offers bright and practical accommodation in a convenient East London location.  Set on High Road, Leyton, the property is close to local shops, amenities and excellent public transport links.  Ideal for Families welcome. Please see the floorplan for the layout and approximate room dimensions.   Summary & Exclusions:  - Rent Amount: £1,800.00 per month (£415.38 per week) - Deposit / Bond: £2,076.92 - 2 Bedrooms - 1 Bathrooms - Property comes furnished - Available to move in from 20 December 2026 - Maximum number of tenants is 6 - Students welcome to enquire - Pets considered / by arrangement - No Smokers - Family Friendly - Bills not included - No Parking Available - No Garden Access - EPC Rating: C     If calling, please quote reference: 3089940      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
-     "furnished": "Furnished",
+     "agent": "Dexters - Hackney Central",
+     "addedText": "Reduced today",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Tottenham Hale",
+     "features": [
+      "Period Conversion",
+      "Two Double Bedroom"
+     ],
+     "description": "A large two double bedroom period conversion on Haroldstone Road. This well presented property has a large reception, high ceilings, separate kitchen leading onto a private garden with access to Permit parking if required.  Central location close to Walthamstow town centre for all local shops, cafés and restaurant's.   Security Deposit:  £2,307  Council Tax Band:  B  ",
+     "furnished": "Part furnished",
      "station": {
-      "name": "Leyton Midland Road",
+      "name": "St James Street",
       "lines": [
        "Overground"
       ],
       "mode": "overground",
-      "walkMins": 1,
-      "distanceM": 58
+      "walkMins": 7,
+      "distanceM": 417
      },
      "tube": {
-      "name": "Leytonstone",
+      "name": "Blackhorse Road",
       "lines": [
-       "Central"
+       "Victoria",
+       "Overground"
       ],
-      "walkMins": 19
+      "walkMins": 9
      },
-     "area": "Leyton",
+     "area": "Walthamstow",
      "tier": 2,
-     "cycleMins": 41,
+     "cycleMins": 37,
      "availability": {
-      "kind": "now",
+      "kind": "unknown",
       "date": null,
-      "flag": "early",
-      "text": "Available now"
+      "flag": "unknown",
+      "text": null
      },
      "tags": [
       "Garden",
-      "Pets OK",
-      "Furnished"
+      "Part furnished"
      ]
     },
     {
-     "key": "otm:20886731",
+     "key": "otm:69401",
      "source": "onthemarket",
-     "sourceId": "20886731",
-     "url": "https://www.onthemarket.com/details/20886731/",
-     "title": "3 bedroom flat to rent",
-     "address": "Francis Road, Leyton E10",
-     "pricePcm": 1750,
-     "priceText": "£1,750",
-     "beds": 3,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.562339,
-     "lon": -0.003825,
-     "image": "https://media.onthemarket.com/properties/20886731/1666687223/image-0-480x320.png",
-     "images": [
-      "https://media.onthemarket.com/properties/20886731/1666687223/image-0-480x320.png",
-      "https://media.onthemarket.com/properties/20886731/1663211270/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20886731/1663211270/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20886731/1666687223/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20886731/1666687223/image-4-480x320.jpg"
-     ],
-     "agent": "Strettons Residential Agency - London",
-     "addedText": "Added < 14 days",
+     "sourceId": "69401",
+     "url": "https://www.onthemarket.com/agents/branch/dexters-hackney-central/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
-     "searchedStation": "Walthamstow Central",
-     "features": [
-      "First Floor Apartment",
-      "Three Bedrooms (Two Singles & One Double)"
-     ]
+     "searchedStation": "Tottenham Hale"
     },
     {
      "key": "otm:20889345",
@@ -11440,7 +11252,7 @@
       "https://media.onthemarket.com/properties/20889345/1663229743/image-4-480x320.jpg"
      ],
      "agent": "Inner City Estates - Bow",
-     "addedText": "Added < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": "now",
      "letAgreed": false,
@@ -11527,7 +11339,7 @@
       "https://media.onthemarket.com/properties/20892239/1663272641/image-4-480x320.png"
      ],
      "agent": "Elliott James - Prime Residential - Loughton",
-     "addedText": "Added < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": "now",
      "letAgreed": false,
@@ -11574,62 +11386,6 @@
      "source": "onthemarket",
      "sourceId": "54686",
      "url": "https://www.onthemarket.com/agents/branch/elliott-james-prime-residential-loughton/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Walthamstow Central"
-    },
-    {
-     "key": "otm:20906748",
-     "source": "onthemarket",
-     "sourceId": "20906748",
-     "url": "https://www.onthemarket.com/details/20906748/",
-     "title": "2 bedroom flat to rent",
-     "address": "Lea Hall Road, Leyton",
-     "pricePcm": 1700,
-     "priceText": "£1,700",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.568534,
-     "lon": -0.019658,
-     "image": "https://media.onthemarket.com/properties/20906748/1663736491/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20906748/1663736491/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20906748/1663736491/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20906748/1663736491/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20906748/1663736491/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20906748/1663736491/image-4-480x320.jpg"
-     ],
-     "agent": "Petty Son & Prestwich - Wanstead",
-     "addedText": "Added < 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Walthamstow Central",
-     "features": [
-      "Ground floor apartment",
-      "Two double bedrooms"
-     ]
-    },
-    {
-     "key": "otm:25925",
-     "source": "onthemarket",
-     "sourceId": "25925",
-     "url": "https://www.onthemarket.com/agents/branch/petty-son-and-prestwich-wanstead/",
      "title": "",
      "address": "",
      "pricePcm": null,
@@ -12140,7 +11896,7 @@
       "https://media.onthemarket.com/properties/20814582/1660514706/image-4-480x320.jpg"
      ],
      "agent": "David Daniels - Stratford",
-     "addedText": "Reduced < 7 days",
+     "addedText": "Reduced < 14 days",
      "summary": "",
      "availableText": "now",
      "letAgreed": false,
@@ -12206,7 +11962,7 @@
       "https://media.onthemarket.com/properties/20959661/1666017546/image-4-480x320.jpg"
      ],
      "agent": "Portico - Leyton",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -12230,16 +11986,16 @@
      "propertyType": "Apartment",
      "lat": 51.584198787615,
      "lon": 0.018731039026,
-     "image": "https://media.onthemarket.com/properties/20826431/1663297587/image-0-480x320.jpg",
+     "image": "https://media.onthemarket.com/properties/20826431/1661020353/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20826431/1663297587/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20826431/1662567288/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20826431/1662717272/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20826431/1662827132/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20826431/1663040734/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/20826431/1661020353/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20826431/1661020353/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20826431/1661020353/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20826431/1661020353/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20826431/1661020353/image-4-480x320.jpg"
      ],
      "agent": "haart Estate Agents - Walthamstow",
-     "addedText": "Reduced < 7 days",
+     "addedText": "Reduced < 14 days",
      "summary": "",
      "availableText": "1st August",
      "letAgreed": false,
@@ -12326,7 +12082,7 @@
       "https://media.onthemarket.com/properties/20961724/1666062027/image-4-480x320.jpg"
      ],
      "agent": "Inner City Estates - Bow",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -12390,7 +12146,7 @@
       "https://media.onthemarket.com/properties/20961734/1666062135/image-4-480x320.jpg"
      ],
      "agent": "Inner City Estates - Bow",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": "now",
      "letAgreed": false,
@@ -12454,7 +12210,7 @@
       "https://media.onthemarket.com/properties/20754468/1658470273/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
-     "addedText": "Reduced < 7 days",
+     "addedText": "Reduced < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -12614,6 +12370,29 @@
       "Two double bedroom apartment",
       "Sought-after 1930s development"
      ]
+    },
+    {
+     "key": "otm:25925",
+     "source": "onthemarket",
+     "sourceId": "25925",
+     "url": "https://www.onthemarket.com/agents/branch/petty-son-and-prestwich-wanstead/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Walthamstow Central"
     },
     {
      "key": "otm:20987381",
@@ -12816,7 +12595,7 @@
       "https://media.onthemarket.com/properties/15701158/1667948838/image-4-480x320.jpg"
      ],
      "agent": "Property Masterz - Ilford",
-     "addedText": "Added today",
+     "addedText": "Added yesterday",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -12824,6 +12603,72 @@
      "features": [
       "Garden",
       "Fridge Freezer"
+     ]
+    },
+    {
+     "key": "otm:21006497",
+     "source": "onthemarket",
+     "sourceId": "21006497",
+     "url": "https://www.onthemarket.com/details/21006497/",
+     "title": "2 bedroom maisonette to rent",
+     "address": "Blyth Road, London, E17",
+     "pricePcm": 1800,
+     "priceText": "£1,800",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Maisonette",
+     "lat": 51.57026,
+     "lon": -0.028996,
+     "image": "https://media.onthemarket.com/properties/21006497/1667985352/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/21006497/1667985352/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006497/1667985352/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006497/1667985352/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006497/1667985352/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006497/1667985352/image-4-480x320.jpg"
+     ],
+     "agent": "OpenRent - UK",
+     "addedText": "Added yesterday",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Walthamstow Central",
+     "features": [
+      "No Agent Fees",
+      "Property Reference Number: 3152229"
+     ]
+    },
+    {
+     "key": "otm:21006510",
+     "source": "onthemarket",
+     "sourceId": "21006510",
+     "url": "https://www.onthemarket.com/details/21006510/",
+     "title": "2 bedroom flat to rent",
+     "address": "Lea Bridge Road, London, E10",
+     "pricePcm": 1900,
+     "priceText": "£1,900",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.571311,
+     "lon": -0.022024,
+     "image": "https://media.onthemarket.com/properties/21006510/1667985427/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/21006510/1667985427/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006510/1667985427/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006510/1667985427/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006510/1667985427/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006510/1667985427/image-4-480x320.jpg"
+     ],
+     "agent": "OpenRent - UK",
+     "addedText": "Added yesterday",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Walthamstow Central",
+     "features": [
+      "No Agent Fees",
+      "Students Can Enquire"
      ]
     },
     {
@@ -12849,7 +12694,7 @@
       "https://media.onthemarket.com/properties/20957227/1665936731/image-4-480x320.jpg"
      ],
      "agent": "Bairstow Eves - Wanstead",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -12906,7 +12751,7 @@
       "https://media.onthemarket.com/properties/20960176/1666030048/image-4-480x320.jpg"
      ],
      "agent": "Lifestyle Property Agents - Ilford",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -13219,10 +13064,10 @@
      "propertyType": "Flat",
      "lat": 51.542744,
      "lon": 0.012634,
-     "image": "https://media.onthemarket.com/properties/20817923/1660669810/image-0-480x320.jpg",
+     "image": "https://media.onthemarket.com/properties/20817923/1662331129/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20817923/1660669810/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20817923/1660669810/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20817923/1662331129/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20817923/1662331129/image-1-480x320.jpg",
       "https://media.onthemarket.com/properties/20817923/1660669810/image-2-480x320.jpg",
       "https://media.onthemarket.com/properties/20817923/1662313665/image-3-480x320.jpg",
       "https://media.onthemarket.com/properties/20817923/1662313665/image-4-480x320.jpg"
@@ -13241,61 +13086,37 @@
      ]
     },
     {
-     "key": "otm:20886452",
+     "key": "otm:20886731",
      "source": "onthemarket",
-     "sourceId": "20886452",
-     "url": "https://www.onthemarket.com/details/20886452/",
-     "title": "2 bedroom flat to rent",
-     "address": "Gordon Road, London, E15",
-     "pricePcm": 1850,
-     "priceText": "£1,850",
-     "beds": 2,
-     "baths": 2,
+     "sourceId": "20886731",
+     "url": "https://www.onthemarket.com/details/20886731/",
+     "title": "3 bedroom flat to rent",
+     "address": "Francis Road, Leyton E10",
+     "pricePcm": 1750,
+     "priceText": "£1,750",
+     "beds": 3,
+     "baths": 1,
      "propertyType": "Flat",
-     "lat": 51.552833,
-     "lon": -0.00615,
-     "image": "https://media.onthemarket.com/properties/20886452/1663209348/image-0-480x320.png",
+     "lat": 51.562339,
+     "lon": -0.003825,
+     "image": "https://media.onthemarket.com/properties/20886731/1666687223/image-0-480x320.png",
      "images": [
-      "https://media.onthemarket.com/properties/20886452/1663209348/image-0-480x320.png",
-      "https://media.onthemarket.com/properties/20886452/1666842794/image-1-480x320.png",
-      "https://media.onthemarket.com/properties/20886452/1666842794/image-2-480x320.png",
-      "https://media.onthemarket.com/properties/20886452/1666842794/image-3-480x320.png",
-      "https://media.onthemarket.com/properties/20886452/1666842794/image-4-480x320.png"
+      "https://media.onthemarket.com/properties/20886731/1666687223/image-0-480x320.png",
+      "https://media.onthemarket.com/properties/20886731/1663211270/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20886731/1663211270/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20886731/1666687223/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20886731/1666687223/image-4-480x320.jpg"
      ],
-     "agent": "Bairstow Eves - Leytonstone",
-     "addedText": "Added < 14 days",
+     "agent": "Strettons Residential Agency - London",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Leytonstone",
      "features": [
-      "Nearest station 0.3mi.",
-      "Unfurnished",
-      "Nearest school 0.3mi."
+      "First Floor Apartment",
+      "Three Bedrooms (Two Singles & One Double)"
      ]
-    },
-    {
-     "key": "otm:73381",
-     "source": "onthemarket",
-     "sourceId": "73381",
-     "url": "https://www.onthemarket.com/agents/branch/bairstow-eves-leytonstone/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Leytonstone"
     },
     {
      "key": "otm:19552975",
@@ -13320,7 +13141,7 @@
       "https://media.onthemarket.com/properties/19552975/1664544477/image-4-480x320.jpg"
      ],
      "agent": "Manor Estate Agent - Ilford",
-     "addedText": "Added < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -13376,7 +13197,7 @@
       "https://media.onthemarket.com/properties/20889717/1663246756/image-4-480x320.jpg"
      ],
      "agent": "Petty Son & Prestwich - Wanstead",
-     "addedText": "Added < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -13535,6 +13356,62 @@
      "searchedStation": "Leytonstone"
     },
     {
+     "key": "otm:21006850",
+     "source": "onthemarket",
+     "sourceId": "21006850",
+     "url": "https://www.onthemarket.com/details/21006850/",
+     "title": "2 bedroom ground floor flat to rent",
+     "address": "Windsor Road, London E7",
+     "pricePcm": 1750,
+     "priceText": "£1,750",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Ground floor flat",
+     "lat": 51.547827,
+     "lon": 0.02927,
+     "image": "https://media.onthemarket.com/properties/21006850/1668003727/image-0-480x320.jpeg",
+     "images": [
+      "https://media.onthemarket.com/properties/21006850/1668003727/image-0-480x320.jpeg",
+      "https://media.onthemarket.com/properties/21006850/1668003727/image-1-480x320.jpeg",
+      "https://media.onthemarket.com/properties/21006850/1668003727/image-2-480x320.jpeg",
+      "https://media.onthemarket.com/properties/21006850/1668003727/image-3-480x320.jpeg",
+      "https://media.onthemarket.com/properties/21006850/1668003727/image-4-480x320.jpeg"
+     ],
+     "agent": "Swiss Estates - Docklands",
+     "addedText": "Added yesterday",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Leytonstone",
+     "features": [
+      "Nearest station 0.3mi.",
+      "Part furnished"
+     ]
+    },
+    {
+     "key": "otm:59328",
+     "source": "onthemarket",
+     "sourceId": "59328",
+     "url": "https://www.onthemarket.com/agents/branch/swiss-estates-docklands/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Leytonstone"
+    },
+    {
      "key": "otm:20964561",
      "source": "onthemarket",
      "sourceId": "20964561",
@@ -13557,7 +13434,7 @@
       "https://media.onthemarket.com/properties/20964561/1666155371/image-4-480x320.jpg"
      ],
      "agent": "Iglu - South Woodford",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -14006,29 +13883,6 @@
      ]
     },
     {
-     "key": "otm:59328",
-     "source": "onthemarket",
-     "sourceId": "59328",
-     "url": "https://www.onthemarket.com/agents/branch/swiss-estates-docklands/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Wanstead"
-    },
-    {
      "key": "otm:20986356",
      "source": "onthemarket",
      "sourceId": "20986356",
@@ -14060,29 +13914,6 @@
       "2 Bedrooms",
       "1 Bathrooms"
      ]
-    },
-    {
-     "key": "otm:72313",
-     "source": "onthemarket",
-     "sourceId": "72313",
-     "url": "https://www.onthemarket.com/agents/branch/havenway-lettings-chiswick/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Wanstead"
     },
     {
      "key": "otm:20987187",
@@ -14351,7 +14182,7 @@
       "https://media.onthemarket.com/properties/20991214/1667701723/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
-     "addedText": "Added yesterday",
+     "addedText": "Added < 7 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -14384,7 +14215,7 @@
       "https://media.onthemarket.com/properties/20980381/1666851189/image-4-480x320.jpg"
      ],
      "agent": "Alex Crown Lettings And Estate Agents - Archway",
-     "addedText": "Reduced today",
+     "addedText": "Reduced yesterday",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -14418,38 +14249,101 @@
      "searchedStation": "Wanstead"
     },
     {
-     "key": "otm:20812027",
+     "key": "otm:21006776",
      "source": "onthemarket",
-     "sourceId": "20812027",
-     "url": "https://www.onthemarket.com/details/20812027/",
-     "title": "2 bedroom maisonette to rent",
-     "address": "Chigwell Road, Woodford green",
-     "pricePcm": 1750,
-     "priceText": "£1,750",
+     "sourceId": "21006776",
+     "url": "https://www.onthemarket.com/details/21006776/",
+     "title": "2 bedroom flat to rent",
+     "address": "Glenparke Road, London, E7",
+     "pricePcm": 1950,
+     "priceText": "£1,950",
      "beds": 2,
      "baths": 1,
-     "propertyType": "Maisonette",
-     "lat": 51.600020007044,
-     "lon": 0.042489962672,
-     "image": "https://media.onthemarket.com/properties/20812027/1666887729/image-0-480x320.jpg",
+     "propertyType": "Flat",
+     "lat": 51.544965,
+     "lon": 0.028912,
+     "image": "https://media.onthemarket.com/properties/21006776/1667998422/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20812027/1666887729/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20812027/1660453733/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20812027/1663526423/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20812027/1663526423/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20812027/1663526423/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/21006776/1667998422/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006776/1667998422/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006776/1667998422/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006776/1667998422/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006776/1667998422/image-4-480x320.jpg"
      ],
-     "agent": "haart Estate Agents - Walthamstow",
-     "addedText": "Added > 14 days",
+     "agent": "OpenRent - UK",
+     "addedText": "Added yesterday",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Wanstead",
      "features": [
-      "Large Living Space",
-      "Recently Refurbished",
-      "Partly Furnished",
-      "Available Immediately"
+      "No Agent Fees",
+      "Students Can Enquire"
+     ]
+    },
+    {
+     "key": "otm:20394794",
+     "source": "onthemarket",
+     "sourceId": "20394794",
+     "url": "https://www.onthemarket.com/details/20394794/",
+     "title": "3 bedroom flat to rent",
+     "address": "Station Parade, High Road Leyton, London",
+     "pricePcm": 1900,
+     "priceText": "£1,900",
+     "beds": 3,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.5685,
+     "lon": -0.008746,
+     "image": "https://media.onthemarket.com/properties/20394794/1646559312/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20394794/1646559312/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20394794/1646559312/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20394794/1646559312/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20394794/1646559312/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20394794/1646559312/image-4-480x320.jpg"
+     ],
+     "agent": "Hammonds - Mile End",
+     "addedText": "Added > 14 days",
+     "summary": "",
+     "availableText": "now",
+     "letAgreed": false,
+     "searchedStation": "Wanstead",
+     "features": [
+      "3 Double Bedrooms",
+      "Fitted appliances",
+      "Amenities nearby",
+      "Excellent Transport Links"
+     ],
+     "description": "*VIDEO AVAILABLE ON REQUEST*  Hammonds are delighted to present this modern and airy three-bed apartment. This third-floor property, with no lift, boasts three spacious bedrooms, is well-naturally lit throughout, and comes unfurnished.  Reside here and benefit from the close proximity to Leyton Underground, plentiful local amenities, chain and independent eateries and outlets in the immediate and broader vicinity, a stunning and spacious three bed property at a highly reasonable price and good links into the city.   -Three Bedrooms  -    -Light And Airy Space  -    -Fitted Kitchen  - -Unfurnished Property With White Goods   -Five Mins To Underground Station   -Good Inner-City Transport Links  -    -Well Naturally-Lit  -   ",
+     "furnished": "Unfurnished",
+     "station": {
+      "name": "Leyton Midland Road",
+      "lines": [
+       "Overground"
+      ],
+      "mode": "overground",
+      "walkMins": 2,
+      "distanceM": 143
+     },
+     "tube": {
+      "name": "Leytonstone",
+      "lines": [
+       "Central"
+      ],
+      "walkMins": 19
+     },
+     "area": "Leyton",
+     "tier": 2,
+     "cycleMins": 41,
+     "availability": {
+      "kind": "now",
+      "date": null,
+      "flag": "early",
+      "text": "Available now"
+     },
+     "tags": [
+      "Unfurnished"
      ]
     },
     {
@@ -14903,11 +14797,11 @@
      "propertyType": "Flat",
      "lat": 51.593925818612,
      "lon": 0.021536210562,
-     "image": "https://media.onthemarket.com/properties/20812028/1660510995/image-0-480x320.jpg",
+     "image": "https://media.onthemarket.com/properties/20812028/1660738284/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20812028/1660510995/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20812028/1660738284/image-0-480x320.jpg",
       "https://media.onthemarket.com/properties/20812028/1660510995/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20812028/1660453738/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20812028/1660738284/image-2-480x320.jpg",
       "https://media.onthemarket.com/properties/20812028/1660453738/image-3-480x320.jpg",
       "https://media.onthemarket.com/properties/20812028/1660453738/image-4-480x320.jpg"
      ],
@@ -15315,7 +15209,7 @@
       "https://media.onthemarket.com/properties/20882835/1663107086/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
-     "addedText": "Added < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -15352,7 +15246,7 @@
      "summary": "",
      "availableText": null,
      "letAgreed": false,
-     "searchedStation": "Chalk Farm",
+     "searchedStation": "Camden Town",
      "features": [
       "Nearest station 0.2mi.",
       "Nearest school 0.1mi."
@@ -15379,7 +15273,7 @@
      "summary": "",
      "availableText": null,
      "letAgreed": false,
-     "searchedStation": "Chalk Farm"
+     "searchedStation": "Camden Town"
     },
     {
      "key": "otm:20458380",
@@ -15408,51 +15302,50 @@
      "summary": "",
      "availableText": null,
      "letAgreed": false,
-     "searchedStation": "Chalk Farm",
+     "searchedStation": "Camden Town",
      "features": [
       "462 sq ft floor area",
       "Nearest station 0.3mi."
      ]
     },
     {
-     "key": "otm:20718723",
+     "key": "otm:16832922",
      "source": "onthemarket",
-     "sourceId": "20718723",
-     "url": "https://www.onthemarket.com/details/20718723/",
-     "title": "2 bedroom flat to rent",
-     "address": "Finchley Road, Golders Green",
-     "pricePcm": 1950,
-     "priceText": "£1,950",
-     "beds": 2,
+     "sourceId": "16832922",
+     "url": "https://www.onthemarket.com/details/16832922/",
+     "title": "3 bedroom apartment to rent",
+     "address": "Malvern Road, Queens Park, London, NW6",
+     "pricePcm": 2000,
+     "priceText": "£2,000",
+     "beds": 3,
      "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.567001,
-     "lon": -0.194984,
-     "image": "https://media.onthemarket.com/properties/20718723/1657486672/image-0-480x320.jpg",
+     "propertyType": "Apartment",
+     "lat": 51.530278,
+     "lon": -0.19781,
+     "image": "https://media.onthemarket.com/properties/16832922/1660400258/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20718723/1657486672/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20718723/1657486672/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20718723/1657486672/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20718723/1657486672/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20718723/1657486672/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/16832922/1660400258/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/16832922/1660400258/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/16832922/1660400258/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/16832922/1660400258/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/16832922/1660400258/image-4-480x320.jpg"
      ],
-     "agent": "Houseman Properties - Mill Hill",
+     "agent": "Jonathan Arron Residential - St Johns Wood",
      "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
-     "searchedStation": "Chalk Farm",
+     "searchedStation": "Camden Town",
      "features": [
-      "Large two-bedroom apartment",
-      "First-floor apartment",
-      "Study"
+      "Bright three bedroom maisonette",
+      "Private patio"
      ]
     },
     {
-     "key": "otm:53924",
+     "key": "otm:35153",
      "source": "onthemarket",
-     "sourceId": "53924",
-     "url": "https://www.onthemarket.com/agents/branch/houseman-properties-mill-hill/",
+     "sourceId": "35153",
+     "url": "https://www.onthemarket.com/agents/branch/jonathan-arron-residential-st-johns-wood/",
      "title": "",
      "address": "",
      "pricePcm": null,
@@ -15469,7 +15362,340 @@
      "summary": "",
      "availableText": null,
      "letAgreed": false,
-     "searchedStation": "Chalk Farm"
+     "searchedStation": "Camden Town"
+    },
+    {
+     "key": "otm:20810541",
+     "source": "onthemarket",
+     "sourceId": "20810541",
+     "url": "https://www.onthemarket.com/details/20810541/",
+     "title": "2 bedroom apartment to rent",
+     "address": "Malvern Road, Queens Park, London, NW6",
+     "pricePcm": 2000,
+     "priceText": "£2,000",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Apartment",
+     "lat": 51.530278,
+     "lon": -0.19781,
+     "image": "https://media.onthemarket.com/properties/20810541/1660401769/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20810541/1660401769/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20810541/1661837280/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20810541/1661837280/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20810541/1661837280/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20810541/1661837280/image-4-480x320.jpg"
+     ],
+     "agent": "Jonathan Arron Residential - St Johns Wood",
+     "addedText": "Added > 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Camden Town",
+     "features": [
+      "Bright two bedroom apartment",
+      "Bright reception room"
+     ]
+    },
+    {
+     "key": "otm:20810551",
+     "source": "onthemarket",
+     "sourceId": "20810551",
+     "url": "https://www.onthemarket.com/details/20810551/",
+     "title": "2 bedroom apartment to rent",
+     "address": "Malvern Road, Queens Park, London, NW6",
+     "pricePcm": 2000,
+     "priceText": "£2,000",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Apartment",
+     "lat": 51.530278,
+     "lon": -0.19781,
+     "image": "https://media.onthemarket.com/properties/20810551/1660401929/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20810551/1660401929/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20810551/1661837597/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20810551/1661837619/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20810551/1661837619/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20810551/1661837619/image-4-480x320.jpg"
+     ],
+     "agent": "Jonathan Arron Residential - St Johns Wood",
+     "addedText": "Added > 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Camden Town",
+     "features": [
+      "Bright two bedroom apartment",
+      "Bright reception room"
+     ]
+    },
+    {
+     "key": "otm:20879699",
+     "source": "onthemarket",
+     "sourceId": "20879699",
+     "url": "https://www.onthemarket.com/details/20879699/",
+     "title": "2 bedroom apartment to rent",
+     "address": "Harrow Road, Maida Vale, W9 2HP",
+     "pricePcm": 1850,
+     "priceText": "£1,850",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Apartment",
+     "lat": 51.522689,
+     "lon": -0.193757,
+     "image": "https://media.onthemarket.com/properties/20879699/1662979207/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20879699/1662979207/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20879699/1662979207/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20879699/1662979207/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20879699/1662979207/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20879699/1662979207/image-4-480x320.jpg"
+     ],
+     "agent": "Foundation Estates - Paddington",
+     "addedText": "Added > 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Camden Town",
+     "features": [
+      "Two Bedroom Flat",
+      "Third Floor"
+     ]
+    },
+    {
+     "key": "otm:40995",
+     "source": "onthemarket",
+     "sourceId": "40995",
+     "url": "https://www.onthemarket.com/agents/branch/foundation-estates-paddington/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Camden Town"
+    },
+    {
+     "key": "otm:20899684",
+     "source": "onthemarket",
+     "sourceId": "20899684",
+     "url": "https://www.onthemarket.com/details/20899684/",
+     "title": "2 bedroom flat to rent",
+     "address": "Kilburn High Road, London",
+     "pricePcm": 1925,
+     "priceText": "£1,925",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.538352,
+     "lon": -0.194547,
+     "image": "https://media.onthemarket.com/properties/20899684/1666676349/image-0-480x320.png",
+     "images": [
+      "https://media.onthemarket.com/properties/20899684/1666676349/image-0-480x320.png",
+      "https://media.onthemarket.com/properties/20899684/1666676349/image-1-480x320.png",
+      "https://media.onthemarket.com/properties/20899684/1666676349/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20899684/1663527808/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20899684/1666676349/image-4-480x320.jpg"
+     ],
+     "agent": "Jorgensen Turner - Queens Park",
+     "addedText": "Added < 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Camden Town",
+     "features": [
+      "Nearest station 0.1mi.",
+      "Furnished"
+     ]
+    },
+    {
+     "key": "otm:47200",
+     "source": "onthemarket",
+     "sourceId": "47200",
+     "url": "https://www.onthemarket.com/agents/branch/jorgensen-turner-queens-park/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Camden Town"
+    },
+    {
+     "key": "otm:20912431",
+     "source": "onthemarket",
+     "sourceId": "20912431",
+     "url": "https://www.onthemarket.com/details/20912431/",
+     "title": "2 bedroom apartment to rent",
+     "address": "Willesden Lane, London, NW6",
+     "pricePcm": 1800,
+     "priceText": "£1,800",
+     "beds": 2,
+     "baths": null,
+     "propertyType": "Apartment",
+     "lat": 51.541751,
+     "lon": -0.198884,
+     "image": "https://media.onthemarket.com/properties/20912431/1664161946/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20912431/1664161946/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20912431/1664161946/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20912431/1664161946/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20912431/1664161946/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20912431/1664161946/image-4-480x320.jpg"
+     ],
+     "agent": "Homeview Estates - North West London",
+     "addedText": "Added < 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Camden Town",
+     "features": [
+      "118 sq ft floor area",
+      "Nearest station 0.3mi."
+     ]
+    },
+    {
+     "key": "otm:20948803",
+     "source": "onthemarket",
+     "sourceId": "20948803",
+     "url": "https://www.onthemarket.com/details/20948803/",
+     "title": "2 bedroom apartment to rent",
+     "address": "Priory Road, London, NW6",
+     "pricePcm": 1875,
+     "priceText": "£1,875",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Apartment",
+     "lat": 51.54339,
+     "lon": -0.188423,
+     "image": "https://media.onthemarket.com/properties/20948803/1664962161/image-0-480x320.png",
+     "images": [
+      "https://media.onthemarket.com/properties/20948803/1664962161/image-0-480x320.png",
+      "https://media.onthemarket.com/properties/20948803/1664962161/image-1-480x320.png",
+      "https://media.onthemarket.com/properties/20948803/1664962161/image-2-480x320.png",
+      "https://media.onthemarket.com/properties/20948803/1664962161/image-3-480x320.png",
+      "https://media.onthemarket.com/properties/20948803/1664962161/image-4-480x320.png"
+     ],
+     "agent": "Hello Neighbour - New Malden",
+     "addedText": "Added < 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Camden Town",
+     "features": [
+      "Natural light throughout",
+      "Fully fitted kitchen"
+     ]
+    },
+    {
+     "key": "otm:6593772",
+     "source": "onthemarket",
+     "sourceId": "6593772",
+     "url": "https://www.onthemarket.com/details/6593772/",
+     "title": "2 bedroom flat to rent",
+     "address": "Kilburn High Road, Kilburn NW6",
+     "pricePcm": 1950,
+     "priceText": "£1,950",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.5409022,
+     "lon": -0.1969785999999658,
+     "image": "https://media.onthemarket.com/properties/6593772/1657679870/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/6593772/1657679870/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/6593772/1657679870/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/6593772/1657679870/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/6593772/1657679870/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/6593772/1657679870/image-4-480x320.jpg"
+     ],
+     "agent": "Talbies - Whetstone",
+     "addedText": "Reduced < 7 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Camden Town",
+     "features": [
+      "Close to Local Shops",
+      "Close to Public Transport"
+     ]
+    },
+    {
+     "key": "otm:40385",
+     "source": "onthemarket",
+     "sourceId": "40385",
+     "url": "https://www.onthemarket.com/agents/branch/talbies-whetstone/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Camden Town"
+    },
+    {
+     "key": "otm:21006539",
+     "source": "onthemarket",
+     "sourceId": "21006539",
+     "url": "https://www.onthemarket.com/details/21006539/",
+     "title": "2 bedroom flat to rent",
+     "address": "Kilburn High Road, London, NW6",
+     "pricePcm": 1750,
+     "priceText": "£1,750",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.541746,
+     "lon": -0.197429,
+     "image": "https://media.onthemarket.com/properties/21006539/1667985519/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/21006539/1667985519/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006539/1667985519/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006539/1667985519/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006539/1667985519/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/21006539/1667985519/image-4-480x320.jpg"
+     ],
+     "agent": "OpenRent - UK",
+     "addedText": "Added yesterday",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Camden Town",
+     "features": [
+      "No Agent Fees",
+      "Students Can Enquire"
+     ]
     },
     {
      "key": "otm:20733870",
@@ -15528,184 +15754,6 @@
      "searchedStation": "Chalk Farm"
     },
     {
-     "key": "otm:16832922",
-     "source": "onthemarket",
-     "sourceId": "16832922",
-     "url": "https://www.onthemarket.com/details/16832922/",
-     "title": "3 bedroom apartment to rent",
-     "address": "Malvern Road, Queens Park, London, NW6",
-     "pricePcm": 2000,
-     "priceText": "£2,000",
-     "beds": 3,
-     "baths": 1,
-     "propertyType": "Apartment",
-     "lat": 51.530278,
-     "lon": -0.19781,
-     "image": "https://media.onthemarket.com/properties/16832922/1660400258/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/16832922/1660400258/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/16832922/1660400258/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/16832922/1660400258/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/16832922/1660400258/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/16832922/1660400258/image-4-480x320.jpg"
-     ],
-     "agent": "Jonathan Arron Residential - St Johns Wood",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Chalk Farm",
-     "features": [
-      "Bright three bedroom maisonette",
-      "Private patio"
-     ]
-    },
-    {
-     "key": "otm:35153",
-     "source": "onthemarket",
-     "sourceId": "35153",
-     "url": "https://www.onthemarket.com/agents/branch/jonathan-arron-residential-st-johns-wood/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Chalk Farm"
-    },
-    {
-     "key": "otm:20810541",
-     "source": "onthemarket",
-     "sourceId": "20810541",
-     "url": "https://www.onthemarket.com/details/20810541/",
-     "title": "2 bedroom apartment to rent",
-     "address": "Malvern Road, Queens Park, London, NW6",
-     "pricePcm": 2000,
-     "priceText": "£2,000",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Apartment",
-     "lat": 51.530278,
-     "lon": -0.19781,
-     "image": "https://media.onthemarket.com/properties/20810541/1660401769/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20810541/1660401769/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20810541/1661837280/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20810541/1661837280/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20810541/1661837280/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20810541/1661837280/image-4-480x320.jpg"
-     ],
-     "agent": "Jonathan Arron Residential - St Johns Wood",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Chalk Farm",
-     "features": [
-      "Bright two bedroom apartment",
-      "Bright reception room"
-     ]
-    },
-    {
-     "key": "otm:20810551",
-     "source": "onthemarket",
-     "sourceId": "20810551",
-     "url": "https://www.onthemarket.com/details/20810551/",
-     "title": "2 bedroom apartment to rent",
-     "address": "Malvern Road, Queens Park, London, NW6",
-     "pricePcm": 2000,
-     "priceText": "£2,000",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Apartment",
-     "lat": 51.530278,
-     "lon": -0.19781,
-     "image": "https://media.onthemarket.com/properties/20810551/1660401929/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20810551/1660401929/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20810551/1661837597/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20810551/1661837619/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20810551/1661837619/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20810551/1661837619/image-4-480x320.jpg"
-     ],
-     "agent": "Jonathan Arron Residential - St Johns Wood",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Chalk Farm",
-     "features": [
-      "Bright two bedroom apartment",
-      "Bright reception room"
-     ]
-    },
-    {
-     "key": "otm:20879699",
-     "source": "onthemarket",
-     "sourceId": "20879699",
-     "url": "https://www.onthemarket.com/details/20879699/",
-     "title": "2 bedroom apartment to rent",
-     "address": "Harrow Road, Maida Vale, W9 2HP",
-     "pricePcm": 1850,
-     "priceText": "£1,850",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Apartment",
-     "lat": 51.522689,
-     "lon": -0.193757,
-     "image": "https://media.onthemarket.com/properties/20879699/1662979207/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20879699/1662979207/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20879699/1662979207/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20879699/1662979207/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20879699/1662979207/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20879699/1662979207/image-4-480x320.jpg"
-     ],
-     "agent": "Foundation Estates - Paddington",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Chalk Farm",
-     "features": [
-      "Two Bedroom Flat",
-      "Third Floor"
-     ]
-    },
-    {
-     "key": "otm:40995",
-     "source": "onthemarket",
-     "sourceId": "40995",
-     "url": "https://www.onthemarket.com/agents/branch/foundation-estates-paddington/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Chalk Farm"
-    },
-    {
      "key": "otm:7779518",
      "source": "onthemarket",
      "sourceId": "7779518",
@@ -15728,7 +15776,7 @@
       "https://media.onthemarket.com/properties/7779518/1663295135/image-4-480x320.jpg"
      ],
      "agent": "William Nelhams & Co - Childs Hill",
-     "addedText": "Added < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -15737,217 +15785,6 @@
       "Spacious & bright duplex apartment",
       "2 double bedrooms"
      ]
-    },
-    {
-     "key": "otm:17681078",
-     "source": "onthemarket",
-     "sourceId": "17681078",
-     "url": "https://www.onthemarket.com/details/17681078/",
-     "title": "2 bedroom flat to rent",
-     "address": "Kilburn High Road, Kilburn",
-     "pricePcm": 1925,
-     "priceText": "£1,925",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.538049,
-     "lon": -0.193797,
-     "image": "https://media.onthemarket.com/properties/17681078/1663493676/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/17681078/1663493676/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/17681078/1663493676/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/17681078/1663493676/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/17681078/1663493676/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/17681078/1663493676/image-4-480x320.jpg"
-     ],
-     "agent": "Alex Crown Lettings And Estate Agents - Archway",
-     "addedText": "Added < 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Chalk Farm",
-     "features": [
-      "No lounge",
-      "Located on Kilburn High Road, NW6"
-     ]
-    },
-    {
-     "key": "otm:20899684",
-     "source": "onthemarket",
-     "sourceId": "20899684",
-     "url": "https://www.onthemarket.com/details/20899684/",
-     "title": "2 bedroom flat to rent",
-     "address": "Kilburn High Road, London",
-     "pricePcm": 1925,
-     "priceText": "£1,925",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.538352,
-     "lon": -0.194547,
-     "image": "https://media.onthemarket.com/properties/20899684/1666676349/image-0-480x320.png",
-     "images": [
-      "https://media.onthemarket.com/properties/20899684/1666676349/image-0-480x320.png",
-      "https://media.onthemarket.com/properties/20899684/1666676349/image-1-480x320.png",
-      "https://media.onthemarket.com/properties/20899684/1666676349/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20899684/1663527808/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20899684/1666676349/image-4-480x320.jpg"
-     ],
-     "agent": "Jorgensen Turner - Queens Park",
-     "addedText": "Added < 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Chalk Farm",
-     "features": [
-      "Nearest station 0.1mi.",
-      "Furnished"
-     ]
-    },
-    {
-     "key": "otm:47200",
-     "source": "onthemarket",
-     "sourceId": "47200",
-     "url": "https://www.onthemarket.com/agents/branch/jorgensen-turner-queens-park/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Chalk Farm"
-    },
-    {
-     "key": "otm:20912431",
-     "source": "onthemarket",
-     "sourceId": "20912431",
-     "url": "https://www.onthemarket.com/details/20912431/",
-     "title": "2 bedroom apartment to rent",
-     "address": "Willesden Lane, London, NW6",
-     "pricePcm": 1800,
-     "priceText": "£1,800",
-     "beds": 2,
-     "baths": null,
-     "propertyType": "Apartment",
-     "lat": 51.541751,
-     "lon": -0.198884,
-     "image": "https://media.onthemarket.com/properties/20912431/1664161946/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20912431/1664161946/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20912431/1664161946/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20912431/1664161946/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20912431/1664161946/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20912431/1664161946/image-4-480x320.jpg"
-     ],
-     "agent": "Homeview Estates - North West London",
-     "addedText": "Added < 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Chalk Farm",
-     "features": [
-      "118 sq ft floor area",
-      "Nearest station 0.3mi."
-     ]
-    },
-    {
-     "key": "otm:20948803",
-     "source": "onthemarket",
-     "sourceId": "20948803",
-     "url": "https://www.onthemarket.com/details/20948803/",
-     "title": "2 bedroom apartment to rent",
-     "address": "Priory Road, London, NW6",
-     "pricePcm": 1875,
-     "priceText": "£1,875",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Apartment",
-     "lat": 51.54339,
-     "lon": -0.188423,
-     "image": "https://media.onthemarket.com/properties/20948803/1664962161/image-0-480x320.png",
-     "images": [
-      "https://media.onthemarket.com/properties/20948803/1664962161/image-0-480x320.png",
-      "https://media.onthemarket.com/properties/20948803/1664962161/image-1-480x320.png",
-      "https://media.onthemarket.com/properties/20948803/1664962161/image-2-480x320.png",
-      "https://media.onthemarket.com/properties/20948803/1664962161/image-3-480x320.png",
-      "https://media.onthemarket.com/properties/20948803/1664962161/image-4-480x320.png"
-     ],
-     "agent": "Hello Neighbour - New Malden",
-     "addedText": "Added < 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Chalk Farm",
-     "features": [
-      "Natural light throughout",
-      "Fully fitted kitchen"
-     ]
-    },
-    {
-     "key": "otm:6593772",
-     "source": "onthemarket",
-     "sourceId": "6593772",
-     "url": "https://www.onthemarket.com/details/6593772/",
-     "title": "2 bedroom flat to rent",
-     "address": "Kilburn High Road, Kilburn NW6",
-     "pricePcm": 1950,
-     "priceText": "£1,950",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.5409022,
-     "lon": -0.1969785999999658,
-     "image": "https://media.onthemarket.com/properties/6593772/1657679870/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/6593772/1657679870/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/6593772/1657679870/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/6593772/1657679870/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/6593772/1657679870/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/6593772/1657679870/image-4-480x320.jpg"
-     ],
-     "agent": "Talbies - Whetstone",
-     "addedText": "Reduced < 7 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Chalk Farm",
-     "features": [
-      "Close to Local Shops",
-      "Close to Public Transport"
-     ]
-    },
-    {
-     "key": "otm:40385",
-     "source": "onthemarket",
-     "sourceId": "40385",
-     "url": "https://www.onthemarket.com/agents/branch/talbies-whetstone/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Chalk Farm"
     },
     {
      "key": "otm:9627521",
@@ -16028,7 +15865,7 @@
       "https://media.onthemarket.com/properties/17772730/1661012379/image-3-480x320.jpg"
      ],
      "agent": "Kinleigh Folkard & Hayward - West Hampstead Lettings",
-     "addedText": "Reduced today",
+     "addedText": "Reduced yesterday",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -16254,7 +16091,7 @@
       "https://media.onthemarket.com/properties/20781987/1659388455/image-4-480x320.png"
      ],
      "agent": "Haven Estate Agents - East Finchley",
-     "addedText": "Reduced < 7 days",
+     "addedText": "Reduced < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -16286,39 +16123,6 @@
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Highgate"
-    },
-    {
-     "key": "otm:12087644",
-     "source": "onthemarket",
-     "sourceId": "12087644",
-     "url": "https://www.onthemarket.com/details/12087644/",
-     "title": "2 bedroom flat to rent",
-     "address": "Bridge Court, Lea Bridge Road, Leyton E10 7JS",
-     "pricePcm": 1775,
-     "priceText": "£1,775",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.569752,
-     "lon": -0.025669,
-     "image": "https://media.onthemarket.com/properties/12087644/1660233276/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/12087644/1660233276/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/12087644/1660233276/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/12087644/1660233276/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/12087644/1660233276/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/12087644/1660233276/image-4-480x320.jpg"
-     ],
-     "agent": "NEON Estates - Ilford",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Hackney Central",
-     "features": [
-      "Modern Separate Kitchen",
-      "New Appliances Included"
-     ]
     },
     {
      "key": "otm:20843956",
@@ -16443,6 +16247,63 @@
      ]
     },
     {
+     "key": "otm:20886452",
+     "source": "onthemarket",
+     "sourceId": "20886452",
+     "url": "https://www.onthemarket.com/details/20886452/",
+     "title": "2 bedroom flat to rent",
+     "address": "Gordon Road, London, E15",
+     "pricePcm": 1850,
+     "priceText": "£1,850",
+     "beds": 2,
+     "baths": 2,
+     "propertyType": "Flat",
+     "lat": 51.552833,
+     "lon": -0.00615,
+     "image": "https://media.onthemarket.com/properties/20886452/1663209348/image-0-480x320.png",
+     "images": [
+      "https://media.onthemarket.com/properties/20886452/1663209348/image-0-480x320.png",
+      "https://media.onthemarket.com/properties/20886452/1666842794/image-1-480x320.png",
+      "https://media.onthemarket.com/properties/20886452/1666842794/image-2-480x320.png",
+      "https://media.onthemarket.com/properties/20886452/1666842794/image-3-480x320.png",
+      "https://media.onthemarket.com/properties/20886452/1666842794/image-4-480x320.png"
+     ],
+     "agent": "Bairstow Eves - Leytonstone",
+     "addedText": "Added > 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Hackney Central",
+     "features": [
+      "Nearest station 0.3mi.",
+      "Unfurnished",
+      "Nearest school 0.3mi."
+     ]
+    },
+    {
+     "key": "otm:73381",
+     "source": "onthemarket",
+     "sourceId": "73381",
+     "url": "https://www.onthemarket.com/agents/branch/bairstow-eves-leytonstone/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Hackney Central"
+    },
+    {
      "key": "otm:20452121",
      "source": "onthemarket",
      "sourceId": "20452121",
@@ -16509,36 +16370,36 @@
      ]
     },
     {
-     "key": "otm:20529602",
+     "key": "otm:12087644",
      "source": "onthemarket",
-     "sourceId": "20529602",
-     "url": "https://www.onthemarket.com/details/20529602/",
+     "sourceId": "12087644",
+     "url": "https://www.onthemarket.com/details/12087644/",
      "title": "2 bedroom flat to rent",
-     "address": "Templeton Court, 18 Manor Road, Leyton",
-     "pricePcm": 1750,
-     "priceText": "£1,750",
+     "address": "Bridge Court, Lea Bridge Road, Leyton E10 7JS",
+     "pricePcm": 1775,
+     "priceText": "£1,775",
      "beds": 2,
      "baths": 1,
      "propertyType": "Flat",
-     "lat": 51.568463,
-     "lon": -0.01789,
-     "image": "https://media.onthemarket.com/properties/20529602/1659853723/image-0-480x320.jpg",
+     "lat": 51.569752,
+     "lon": -0.025669,
+     "image": "https://media.onthemarket.com/properties/12087644/1660233276/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20529602/1659853723/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20529602/1659853723/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20529602/1659853723/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20529602/1659853723/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20529602/1659853723/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/12087644/1660233276/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/12087644/1660233276/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/12087644/1660233276/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/12087644/1660233276/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/12087644/1660233276/image-4-480x320.jpg"
      ],
-     "agent": "David Daniels - Stratford",
+     "agent": "NEON Estates - Ilford",
      "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Clapton",
      "features": [
-      "Two bedroom purpose built flat",
-      "Second floor"
+      "Modern Separate Kitchen",
+      "New Appliances Included"
      ]
     }
    ]
@@ -17381,7 +17242,7 @@
     "Separate Kitchen"
    ],
    "furnished": "Unfurnished",
-   "_at": "2026-12-16T18:02:51Z"
+   "_at": "2026-12-22T15:02:45Z"
   },
   "otm:20565120": {
    "description": "Welcome to this charming flat located on Morley Road in the vibrant area of Leyton, London, E10. This spacious property boasts three well-proportioned bedrooms, making it an ideal choice for families. The flat features a comfortable reception room, perfect for relaxation or entertaining guests.  The property includes a three-piece bathroom, ensuring convenience for all residents. One of the highlights of this flat is the lovely garden, providing a delightful outdoor space to enjoy fresh air and sunshine.   Situated in a good location, this flat benefits from excellent transport links, making commuting to central London and beyond a breeze. The area is well-served by local amenities, ensuring that all your daily needs are within easy reach.  The flat will soon be enhanced with new carpets and fresh paint in the bedrooms, adding a touch of modernity and comfort to your living environment. This unfurnished property offers you the opportunity to personalise the space to your taste and style. ___________________________________________________________________________________  Tenancies Signed on or after 1st June 2019 Holding deposit - 1 week's rent Security deposit - 5 week's rent (rent of £50,000 or over per annum - 6 week's rent) Unpaid rent - 3% above Bank of England base rate from Rent Due Date after 14 days in arrears. Lost keys - Cost of replacement key or other security device/lock replacement/locksmith. £15/hour (inc. VAT) for extra costs incurred in time taken to replace keys. Variation of contract - £50 (inc. VAT) per variation Change of sharer - £50 (inc. VAT) per replacement tenant Early termination - Landlord's costs in re-letting the property as well as rent due until start date of replacement tenancy. Costs to be no more than the maximum amount of rent outstanding on the tenancy.  RICS Client Money Protection Scheme R006768 The Property Ombudsman redress scheme R719  ",
@@ -19230,19 +19091,19 @@
   },
   "otm:20981464": {
    "availableText": "now",
-   "description": "Property Reference: 3148969.   Beautifully presented, newly built two-bedroom ground-floor flat, offered fully furnished and finished to an exceptionally high standard.  The property features a generous open-plan kitchen and living area with a stylish fitted kitchen, integrated appliances, two sinks and ample space for dining and relaxing.  There are two well-proportioned bedrooms and a modern, fully tiled bathroom with a full-size bath and rainfall shower.  The flat further benefits from gas heating, attractive herringbone flooring throughout, contemporary wood-panelled features and a small outdoor area.  A lovely, thoughtfully designed home offering modern and comfortable living.   Viewing highly recommended.       Summary & Exclusions:  - Rent Amount: £1,950.00 per month (£450.00 per week) - Deposit / Bond: £1,950.00 - 2 Bedrooms - 1 Bathrooms - Property comes furnished - Available to move in from 17 December 2026 - Maximum number of tenants is 5 - Students welcome to enquire - Pets considered / by arrangement - Smokers considered - Family Friendly - Bills not included - No Parking Available - No Garden Access - EPC Rating: C     If calling, please quote reference: 3148969      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
+   "description": "Property Reference: 3148969.   Beautifully presented, newly built two-bedroom ground-floor flat, offered fully furnished and finished to an exceptionally high standard.  The property features a generous open-plan kitchen and living area with a stylish fitted kitchen, integrated appliances, two sinks and ample space for dining and relaxing.  There are two well-proportioned bedrooms and a modern, fully tiled bathroom with a full-size bath and rainfall shower.  The flat further benefits from gas heating, attractive herringbone flooring throughout, contemporary wood-panelled features and a small outdoor area.  A lovely, thoughtfully designed home offering modern and comfortable living.   Viewing highly recommended.       Summary & Exclusions:  - Rent Amount: £1,950.00 per month (£450.00 per week) - Deposit / Bond: £1,950.00 - 2 Bedrooms - 1 Bathrooms - Property comes furnished - Available to move in from 22 December 2026 - Maximum number of tenants is 5 - Students welcome to enquire - Pets considered / by arrangement - Smokers considered - Family Friendly - Bills not included - No Parking Available - No Garden Access - EPC Rating: C     If calling, please quote reference: 3148969      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
    "features": [
     "No Agent Fees",
     "Students Can Enquire",
     "Property Reference Number: 3148969"
    ],
    "furnished": "Furnished",
-   "_at": "2026-12-17T19:47:40Z"
+   "_at": "2026-12-22T15:02:40Z"
   },
   "otm:20981487": {
    "description": " Axsa Property Services is pleased to present this spacious two-bedroom flat situated on the second floor, offering comfortable and modern living in a convenient location.     Property Features:      Two spacious double bedrooms   Large reception room   Private balcony   Modern fitted kitchen   Modern bathroom   Second-floor flat   Close to local shops and amenities   Convenient access to public transport     Ideal for families or working professionals.      Contact us today to arrange a viewing!    ",
    "furnished": "Unfurnished",
-   "_at": "2026-12-17T19:47:42Z"
+   "_at": "2026-12-22T15:02:41Z"
   },
   "otm:20979915": {
    "availableText": "Now",
@@ -19257,7 +19118,7 @@
     "0"
    ],
    "furnished": "Unfurnished",
-   "_at": "2026-12-17T19:47:44Z"
+   "_at": "2026-12-22T15:02:43Z"
   },
   "otm:20983317": {
    "description": "Ground-floor flat with a garden, three minutes from the train: bright 2-bed on Thorpe Road  Two-bedroom ground-floor flat, Thorpe Road, South Tottenham N15  Fancy a flat with its own garden, a Victoria line tube stop and two Overground stations all within a short walk? This ground-floor two-bed has all three, and room to stretch out.  Living room At the front of the flat, with a bay window and plenty of space (about 14'6\" x 11'4\") for a sofa, dining table and TV. There's a feature fireplace for a bit of character, and the wood-effect flooring keeps it easy to look after.  Kitchen Fresh and bright, with white gloss units, metro-tiled walls and dark worktops. It has a four-ring gas hob with oven, extractor, a sink with a pull-out tap, and space for your fridge and washing machine. A door leads straight out to the garden, handy for bins, washing or a quick breath of fresh air.  Bedrooms  Bedroom one: a good double at about 11'4\" x 9'2\", carpeted, with plenty of wall space Bedroom two: about 10' x 9'9\", with a built-in cupboard and a window looking out over the garden  Bathroom Clean white tiling, a full bath with glass shower screen and a window for natural light.  Outside A private garden of around 15ft, for morning coffees and summer evenings.  Good to know  Gas-heated with a combi boiler and radiators EPC rating C Gas safety certificate and electrical safety report both in date  Getting about  Stamford Hill (Overground): about 3 minutes' walk, with Weaver line trains to Liverpool Street South Tottenham (Overground): about 6 minutes' walk Seven Sisters (Victoria line): about 7 to 10 minutes' walk, with direct trains to Euston, King's Cross, Oxford Circus and Victoria Night Tube: the Victoria line runs overnight on Fridays and Saturdays Buses: Howard Road stop is about a minute away, with more routes at Seven Sisters station  Food, shopping and fresh air  Seven Sisters Market: a covered market with a lively food court, known as the Latin Village Groceries: Sainsbury's Local on West Green Road, about 10 minutes' walk Green Lanes: cafés, restaurants and shops just to the west Green space: Paignton Road Open Space nearby for a walk or a run Stoke Newington: about 15 to 20 minutes' walk, for more bars and cafés  Council Tax Band: B Garden details: Front Garden, Rear Garden ",
@@ -19882,7 +19743,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:94789998": {
    "firstSeen": "2026-11-01T21:19:13Z",
@@ -20309,7 +20170,7 @@
      1550
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:94553520": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20438,7 +20299,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:94588494": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20456,7 +20317,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:94044006": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20729,7 +20590,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:94732923": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20830,7 +20691,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:94378821": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21052,7 +20913,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:17128456": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21062,7 +20923,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20365794": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21091,7 +20952,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20575470": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21160,7 +21021,7 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20388898": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21170,7 +21031,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20290981": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21713,7 +21574,7 @@
      1700
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20721604": {
    "firstSeen": "2026-11-10T15:39:00Z",
@@ -21830,7 +21691,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95405691": {
    "firstSeen": "2026-11-12T16:02:30Z",
@@ -22076,7 +21937,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95621361": {
    "firstSeen": "2026-11-18T16:30:38Z",
@@ -22138,7 +21999,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95652831": {
    "firstSeen": "2026-11-19T16:37:07Z",
@@ -22181,7 +22042,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20787555": {
    "firstSeen": "2026-11-19T16:37:07Z",
@@ -22191,7 +22052,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20782780": {
    "firstSeen": "2026-11-19T16:37:07Z",
@@ -22231,7 +22092,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95696127": {
    "firstSeen": "2026-11-20T16:10:40Z",
@@ -22333,7 +22194,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20799413": {
    "firstSeen": "2026-11-22T15:20:42Z",
@@ -22347,7 +22208,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:94863036": {
    "firstSeen": "2026-11-23T19:18:56Z",
@@ -22368,7 +22229,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95453799": {
    "firstSeen": "2026-11-23T19:18:56Z",
@@ -22394,7 +22255,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95734941": {
    "firstSeen": "2026-11-23T19:18:56Z",
@@ -22426,7 +22287,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95795775": {
    "firstSeen": "2026-11-24T18:56:57Z",
@@ -22451,7 +22312,7 @@
      1650
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95844990": {
    "firstSeen": "2026-11-25T18:02:20Z",
@@ -22472,7 +22333,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95826750": {
    "firstSeen": "2026-11-25T18:02:20Z",
@@ -22497,7 +22358,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20817790": {
    "firstSeen": "2026-11-25T18:02:20Z",
@@ -22507,7 +22368,8 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-21T16:54:57Z",
+   "goneAt": "2026-12-22T15:02:45Z"
   },
   "rm:94502442": {
    "firstSeen": "2026-11-26T17:47:05Z",
@@ -22550,7 +22412,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95869506": {
    "firstSeen": "2026-11-26T17:47:05Z",
@@ -22652,7 +22514,8 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-21T16:54:57Z",
+   "goneAt": "2026-12-22T15:02:45Z"
   },
   "otm:20834132": {
    "firstSeen": "2026-11-28T16:14:35Z",
@@ -22662,7 +22525,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95816226": {
    "firstSeen": "2026-12-03T09:04:48Z",
@@ -22694,7 +22557,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:7170148": {
    "firstSeen": "2026-12-03T09:04:48Z",
@@ -22737,7 +22600,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95648094": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22769,7 +22632,7 @@
      1646
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96154164": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22794,7 +22657,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95009727": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22804,7 +22667,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:19838290": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22814,7 +22677,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20871079": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22824,7 +22687,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96168459": {
    "firstSeen": "2026-12-05T16:24:50Z",
@@ -22834,7 +22697,7 @@
      1650
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:4069733": {
    "firstSeen": "2026-12-05T16:24:50Z",
@@ -22866,7 +22729,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96198561": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22876,7 +22739,7 @@
      1999
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96214299": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22886,7 +22749,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95890623": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22896,7 +22759,8 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-21T16:54:57Z",
+   "goneAt": "2026-12-22T15:02:45Z"
   },
   "rm:96266700": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22917,7 +22781,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96198189": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22927,7 +22791,7 @@
      1700
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20880328": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22948,7 +22812,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96450846": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22958,7 +22822,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96525432": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22968,7 +22832,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96340146": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22978,7 +22842,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96434700": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22988,7 +22852,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96477924": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23018,9 +22882,13 @@
     [
      "2026-12-16T18:03:11Z",
      2000
+    ],
+    [
+     "2026-12-22T15:02:45Z",
+     1875
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96491316": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23052,7 +22920,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95892267": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23062,7 +22930,7 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96506157": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23072,7 +22940,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96291513": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23082,7 +22950,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96445026": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23092,7 +22960,7 @@
      1650
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:95533221": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23102,7 +22970,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20907932": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23112,7 +22980,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20778207": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23122,7 +22990,7 @@
      1995
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:19283993": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23132,7 +23000,7 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20961734": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -23142,7 +23010,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96538911": {
    "firstSeen": "2026-12-17T14:22:08Z",
@@ -23163,7 +23031,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:19834612": {
    "firstSeen": "2026-12-17T14:22:08Z",
@@ -23173,7 +23041,7 @@
      1675
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96562440": {
    "firstSeen": "2026-12-17T19:47:44Z",
@@ -23183,7 +23051,7 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96564072": {
    "firstSeen": "2026-12-17T19:47:44Z",
@@ -23193,7 +23061,7 @@
      1890
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20981487": {
    "firstSeen": "2026-12-17T19:47:44Z",
@@ -23203,7 +23071,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96577353": {
    "firstSeen": "2026-12-18T13:53:22Z",
@@ -23213,7 +23081,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "otm:20983317": {
    "firstSeen": "2026-12-18T13:53:22Z",
@@ -23234,7 +23102,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96629259": {
    "firstSeen": "2026-12-21T16:54:57Z",
@@ -23244,7 +23112,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   },
   "rm:96622161": {
    "firstSeen": "2026-12-21T16:54:57Z",
@@ -23254,10 +23122,10 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-21T16:54:57Z"
+   "lastSeen": "2026-12-22T15:02:45Z"
   }
  },
- "lastRun": "2026-12-21T16:54:57Z",
+ "lastRun": "2026-12-22T15:02:45Z",
  "onthemarketSlugs": {
   "Mile End": "mile-end-london"
  }
