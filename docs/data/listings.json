@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T14:53:36Z",
+ "generatedAt": "2026-12-25T14:49:56Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -57,24 +57,24 @@
  "sources": {
   "Rightmove": {
    "ok": true,
-   "found": 75,
-   "at": "2026-12-24T14:52:01Z"
+   "found": 74,
+   "at": "2026-12-25T14:47:02Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 335,
-   "at": "2026-12-24T14:53:33Z"
+   "found": 329,
+   "at": "2026-12-25T14:48:29Z"
   }
  },
  "excluded": {
-  "too far from a station": 169,
+  "too far from a station": 168,
   "excluded area": 13,
   "keyword": 2,
-  "price": 124,
-  "available after January": 5,
+  "price": 122,
+  "available after January": 4,
   "location": 1
  },
- "count": 64,
+ "count": 63,
  "listings": [
   {
    "source": "onthemarket",
@@ -95,7 +95,7 @@
     "https://media.onthemarket.com/properties/21024158/1669173500/image-3-480x320.png"
    ],
    "agent": "Palmer Estates - Edmonton",
-   "addedText": "Added yesterday",
+   "addedText": "Added < 7 days",
    "summary": "",
    "availableText": null,
    "features": [
@@ -1459,7 +1459,7 @@
      "url": "https://www.onthemarket.com/details/20898978/"
     }
    ],
-   "description": "A large two double bedroom period conversion on Haroldstone Road. This well presented property has a large reception, high ceilings, separate kitchen leading onto a private garden with access to Permit parking if required.  Central location close to Walthamstow town centre for all local shops, cafés and restaurant's.   Security Deposit:  £2,307  Council Tax Band:  B  ",
+   "description": "A large two double bedroom period conversion on Haroldstone Road. This well presented property has a large reception, high ceilings, separate kitchen leading onto a private garden with access to Permit parking if required.  Central location close to Walthamstow town centre for all local shops, cafés and restaurant's.   Security Deposit:  £2,308  Council Tax Band:  B  ",
    "firstSeen": "2026-12-16T18:03:11Z",
    "priceHistory": [
     [
@@ -1726,7 +1726,7 @@
      "url": "https://www.onthemarket.com/details/20964980/"
     }
    ],
-   "description": "Property Reference: 3100111.  Newly refurbished 2 bedroom flat with balcony, Archway, N19  *NEWLY REFURBISHED THROUGHOUT* Split-level flat in a period conversion Brand new fitted open plan kitchen / living area with gas hob and oven Glazed doors opening onto a private balcony 2 double bedrooms, one with built-in shelving Modern fully tiled bathroom with bath and shower Washing machine Wood-effect flooring and spotlights throughout Double glazing  *FANTASTIC LOCATION* 2 mins walk to Upper Holloway Station (Overground) 7 mins walk to Archway Station (Northern Line)  *AVAILABLE* Immediately  Available furnished or unfurnished at the tenant's request Video viewings available upon request   Summary & Exclusions:  - Rent Amount: £2,000.00 per month (£461.54 per week) - Deposit / Bond: £2,307.69 - 2 Bedrooms - 1 Bathrooms - Property comes furnished or unfurnished (tenant can decide) - Available to move in from 20 December 2026 - Maximum number of tenants is 2 - Students welcome to enquire - No Pets, sorry - No Smokers - Not Suitable for Families / Children - Bills not included - No Parking Available - No Garden Access - EPC Rating: Currently Being Obtained     If calling, please quote reference: 3100111      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars ",
+   "description": "Property Reference: 3100111.  Newly refurbished 2 bedroom flat with balcony, Archway, N19  *NEWLY REFURBISHED THROUGHOUT* Split-level flat in a period conversion Brand new fitted open plan kitchen / living area with gas hob and oven Glazed doors opening onto a private balcony 2 double bedrooms, one with built-in shelving Modern fully tiled bathroom with bath and shower Washing machine Wood-effect flooring and spotlights throughout Double glazing  *FANTASTIC LOCATION* 2 mins walk to Upper Holloway Station (Overground) 7 mins walk to Archway Station (Northern Line)  *AVAILABLE* Immediately  Available furnished or unfurnished at the tenant's request Video viewings available upon request   Summary & Exclusions:  - Rent Amount: £2,000.00 per month (£461.54 per week) - Deposit / Bond: £2,307.69 - 2 Bedrooms - 1 Bathrooms - Property comes furnished or unfurnished (tenant can decide) - Available to move in from 25 December 2026 - Maximum number of tenants is 2 - Students welcome to enquire - No Pets, sorry - No Smokers - Not Suitable for Families / Children - Bills not included - No Parking Available - No Garden Access - EPC Rating: Currently Being Obtained     If calling, please quote reference: 3100111      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars ",
    "firstSeen": "2026-12-16T18:03:11Z",
    "priceHistory": [
     [
@@ -2059,82 +2059,6 @@
    ]
   },
   {
-   "source": "onthemarket",
-   "url": "https://www.onthemarket.com/details/19283993/",
-   "title": "2 bedroom apartment to rent",
-   "address": "Lindley Road, Leyton, E10",
-   "priceText": "£1,950",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Apartment",
-   "lat": 51.564201,
-   "lon": -0.009562,
-   "image": "https://media.onthemarket.com/properties/19283993/1665469406/image-0-480x320.jpg",
-   "images": [
-    "https://media.onthemarket.com/properties/19283993/1665469406/image-0-480x320.jpg",
-    "https://media.onthemarket.com/properties/19283993/1665469406/image-1-480x320.jpg",
-    "https://media.onthemarket.com/properties/19283993/1665469406/image-2-480x320.jpg",
-    "https://media.onthemarket.com/properties/19283993/1665469406/image-3-480x320.jpg",
-    "https://media.onthemarket.com/properties/19283993/1665469406/image-4-480x320.jpg"
-   ],
-   "agent": "Homefinders - Hackney",
-   "addedText": "Added < 14 days",
-   "summary": "",
-   "availableText": "NOW",
-   "features": [
-    "Two-bedroom ground floor flat",
-    "Private garden"
-   ],
-   "furnished": "Part furnished",
-   "station": {
-    "name": "Leyton Midland Road",
-    "lines": [
-     "Overground"
-    ],
-    "mode": "overground",
-    "walkMins": 10,
-    "distanceM": 621
-   },
-   "tube": {
-    "name": "Leyton",
-    "lines": [
-     "Central"
-    ],
-    "walkMins": 15
-   },
-   "area": "Leyton",
-   "tier": 2,
-   "cycleMins": 39,
-   "availability": {
-    "kind": "now",
-    "date": null,
-    "flag": "early",
-    "text": "Available now"
-   },
-   "tags": [
-    "Garden",
-    "Part furnished",
-    "Separate lounge"
-   ],
-   "id": "otm:19283993",
-   "price": 1950,
-   "links": [
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/19283993/"
-    }
-   ],
-   "description": "Homefinders are delighted to present this spacious two-bedroom ground floor flat on Lindley Road in Leyton, E10.  Arranged over the ground floor for easy access, the flat features two bedrooms, a spacious reception room, a fitted kitchen and a bathroom. A private garden provides outdoor space for relaxing or entertaining, and the property is offered part furnished for added flexibility.  The location is convenient, with local shops, cafés, restaurants and takeaways 2-5 minutes' walk away, including Tesco Express (approx. 5 minutes). Bus stops are 2-3 minutes' walk away, Leyton Midland Road Station (Gospel Oak to Barking Riverside line) is approx. 8 minutes' walk, and Leyton Underground Station (Central line) is approx. 10-12 minutes' walk, with connections to Stratford and Central London. Coronation Gardens (approx. 6 minutes) and Abbotts Park (approx. 10 minutes) are close by for green space.  AVAILABLE NOW - early viewing is highly recommended.  \rHomefinders are delighted to present this spacious two-bedroom ground floor flat on Lindley Road in Leyton, E10.  Arranged over the ground floor for easy access, the flat features two bedrooms, a spacious reception room, a fitted kitchen and a bathroom. A private garden provides outdoor space for relaxing or entertaining, and the property is offered part furnished for added flexibility.  The location is convenient, with local shops, cafés, restaurants and takeaways 2-5 minutes' walk away, including Tesco Express (approx. 5 minutes)",
-   "firstSeen": "2026-12-16T18:03:11Z",
-   "priceHistory": [
-    [
-     "2026-12-16T18:03:11Z",
-     1950
-    ]
-   ]
-  },
-  {
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96198561",
    "title": "2 bedroom maisonette",
@@ -2457,11 +2381,7 @@
     "flag": "ok",
     "text": "Available 22 Dec 2026"
    },
-   "tags": [
-    "Furnished",
-    "Separate lounge"
-   ],
-   "furnished": "Furnished",
+   "tags": [],
    "id": "rm:96198189",
    "price": 1700,
    "links": [
@@ -2469,14 +2389,9 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/96198189"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20877504/"
     }
    ],
-   "description": "Welcome to this modern and spacious two-bedroom flat, ideally situated on Station Parade in the vibrant area of Leyton. With a generous 624 square feet of living space, this property offers a comfortable and inviting atmosphere, perfect for both individuals and small families.  Upon entering, you will find a well-proportioned reception room that serves as the heart of the home, providing ample space for relaxation and entertaining guests. The flat features two bright and airy bedrooms, each designed to maximise natural light and comfort. The modern bathroom is equipped with contemporary fixtures, ensuring a pleasant experience for daily routines.  The flat's modern design and layout make it an appealing choice for those seeking a stylish living space in a bustling neighbourhood. Leyton is known for its excellent transport links, local amenities, and a diverse community, making it a desirable location for city living.  This property is an excellent opportunity for anyone looking to rent a contemporary flat in a lively area. Don't miss the chance to make this lovely flat your new home.  ",
+   "description": "",
    "firstSeen": "2026-12-08T19:36:31Z",
    "priceHistory": [
     [
@@ -2496,11 +2411,11 @@
    "propertyType": "Flat",
    "lat": 51.52808,
    "lon": -0.01837,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e9dfaae0/93119172/8e9dfaae0b7065b18fae6064d00cbe2c_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b2c51dab/93119172/8b2c51dab815238c518e4a3904bf0d01_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e9dfaae0/93119172/8e9dfaae0b7065b18fae6064d00cbe2c_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b2c51dab/93119172/8b2c51dab815238c518e4a3904bf0d01_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e8d3189/93119172/63e8d3189045a39d63f32ea0c3d9c4cd_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e9dfaae0/93119172/8e9dfaae0b7065b18fae6064d00cbe2c_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/33c9993c6/93119172/33c9993c691dd4e5819a31b8e3ccb4c7_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fcf8fe343/93119172/fcf8fe34372fdac0e211c3a78f2a4978_max_476x317.jpeg"
    ],
@@ -3167,7 +3082,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2eadcf16b/96695613/2eadcf16b5e4415dd8f6bfb8acacf6dc_max_476x317.jpeg"
    ],
    "agent": "Dexters",
-   "addedText": "Reduced today",
+   "addedText": "Reduced yesterday",
    "firstVisible": "2026-12-23T15:07:20Z",
    "summary": "A double bedroom apartment in the heart of Whitechapel. This property has new wooden floors throughout, has been freshly re-painted and built in storage is both bedrooms. An ideal property for a couple or professional sharers.",
    "availableText": null,
@@ -4146,7 +4061,7 @@
      "url": "https://www.onthemarket.com/details/20799310/"
     }
    ],
-   "description": "Property Reference: 3120866.  Two Double  Bedroom  large Flat, spacious reception room( 20' by 16'), long Corridor, Kitchen and Bathroom, Ground Floor  drive away   Summary & Exclusions:  - Rent Amount: £1,900.00 per month (£438.46 per week) - Deposit / Bond: £2,192.30 - 2 Bedrooms - 1 Bathrooms - Property comes furnished or unfurnished (tenant can decide) - Available to move in from 20 December 2026 - Maximum number of tenants is 2 - No Students - No Pets, sorry - Smokers considered - Family Friendly - Bills not included - No Parking Available - Property has garden access - EPC Rating: E     If calling, please quote reference: 3120866      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
+   "description": "Property Reference: 3120866.  Two Double  Bedroom  large Flat, spacious reception room( 20' by 16'), long Corridor, Kitchen and Bathroom, Ground Floor  drive away   Summary & Exclusions:  - Rent Amount: £1,900.00 per month (£438.46 per week) - Deposit / Bond: £2,192.30 - 2 Bedrooms - 1 Bathrooms - Property comes furnished or unfurnished (tenant can decide) - Available to move in from 25 December 2026 - Maximum number of tenants is 2 - No Students - No Pets, sorry - Smokers considered - Family Friendly - Bills not included - No Parking Available - Property has garden access - EPC Rating: E     If calling, please quote reference: 3120866      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
    "firstSeen": "2026-11-22T15:20:42Z",
    "priceHistory": [
     [
@@ -4237,7 +4152,7 @@
      "url": "https://www.onthemarket.com/details/20799413/"
     }
    ],
-   "description": "Property Reference: 3120912.  We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location.  Available to move in from 04 December 2026, this property benefits from available parking, and garden access. Property is offered unfurnished.  Viewing highly recommended. Contact OpenRent today for more details or to arrange a viewing!    Summary   Rent £1,900.00 per month (£438.46 per week) Deposit / Bond is £2,192.30  Maximum number of tenants is 4   Summary & Exclusions:  - Rent Amount: £1,900.00 per month (£438.46 per week) - Deposit / Bond: £2,192.30 - 2 Bedrooms - 1 Bathrooms - Property comes unfurnished - Available to move in from 20 December 2026 - Maximum number of tenants is 4 - No Students - Pets considered / by arrangement - No Smokers - Family Friendly - Bills not included - Property has parking - Property has garden access - EPC Rating: D     If calling, please quote reference: 3120912      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent",
+   "description": "Property Reference: 3120912.  We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location.  Available to move in from 04 December 2026, this property benefits from available parking, and garden access. Property is offered unfurnished.  Viewing highly recommended. Contact OpenRent today for more details or to arrange a viewing!    Summary   Rent £1,900.00 per month (£438.46 per week) Deposit / Bond is £2,192.30  Maximum number of tenants is 4   Summary & Exclusions:  - Rent Amount: £1,900.00 per month (£438.46 per week) - Deposit / Bond: £2,192.30 - 2 Bedrooms - 1 Bathrooms - Property comes unfurnished - Available to move in from 25 December 2026 - Maximum number of tenants is 4 - No Students - Pets considered / by arrangement - No Smokers - Family Friendly - Bills not included - Property has parking - Property has garden access - EPC Rating: D     If calling, please quote reference: 3120912      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent",
    "firstSeen": "2026-11-22T15:20:42Z",
    "priceHistory": [
     [
@@ -4757,7 +4672,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/820ed3648/94572270/820ed3648470c5d07a35a4f52f069dd7_max_476x317.jpeg"
    ],
    "agent": "Letly",
-   "addedText": "Reduced yesterday",
+   "addedText": "Reduced on 23/12/2026",
    "firstVisible": "2026-10-21T15:57:03Z",
    "summary": "A two-bedroom first-floor flat on Stonebridge Road in South Tottenham, offered furnished with 490 sq ft of space. It sits in a three-storey brick block with communal gardens, a couple of minutes' walk from both Seven Sisters and South Tottenham stations. The reception room is bright and neutral,...",
    "availableText": "2026-10-21T00:00:00Z",
@@ -5078,7 +4993,6 @@
    "tags": [
     "Unfurnished"
    ],
-   "furnished": "Unfurnished",
    "id": "rm:93473631",
    "price": 1900,
    "links": [
@@ -5086,14 +5000,9 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/93473631"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20394794/"
     }
    ],
-   "description": "*VIDEO AVAILABLE ON REQUEST*  Hammonds are delighted to present this modern and airy three-bed apartment. This third-floor property, with no lift, boasts three spacious bedrooms, is well-naturally lit throughout, and comes unfurnished.  Reside here and benefit from the close proximity to Leyton Underground, plentiful local amenities, chain and independent eateries and outlets in the immediate and broader vicinity, a stunning and spacious three bed property at a highly reasonable price and good links into the city.   -Three Bedrooms  -    -Light And Airy Space  -    -Fitted Kitchen  - -Unfurnished Property With White Goods   -Five Mins To Underground Station   -Good Inner-City Transport Links  -    -Well Naturally-Lit  -   ",
+   "description": "",
    "firstSeen": "2026-11-01T22:28:38Z",
    "priceHistory": [
     [
@@ -5127,7 +5036,7 @@
     "https://media.onthemarket.com/properties/17128456/1665219433/image-4-480x320.jpg"
    ],
    "agent": "Joe Raymond Estates - Mill Hill",
-   "addedText": "Added < 14 days",
+   "addedText": "Added > 14 days",
    "summary": "",
    "availableText": "now",
    "features": [
@@ -5202,7 +5111,7 @@
     "https://media.onthemarket.com/properties/17128455/1665219441/image-4-480x320.jpg"
    ],
    "agent": "Joe Raymond Estates - Mill Hill",
-   "addedText": "Added < 14 days",
+   "addedText": "Added > 14 days",
    "summary": "",
    "availableText": "now",
    "features": [
