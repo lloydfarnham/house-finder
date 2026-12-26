@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T14:49:56Z",
+ "generatedAt": "2026-12-26T14:12:22Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -57,25 +57,99 @@
  "sources": {
   "Rightmove": {
    "ok": true,
-   "found": 74,
-   "at": "2026-12-25T14:47:02Z"
+   "found": 75,
+   "at": "2026-12-26T14:10:41Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 329,
-   "at": "2026-12-25T14:48:29Z"
+   "found": 335,
+   "at": "2026-12-26T14:12:10Z"
   }
  },
  "excluded": {
-  "too far from a station": 168,
-  "excluded area": 13,
+  "too far from a station": 167,
+  "excluded area": 14,
   "keyword": 2,
-  "price": 122,
+  "price": 123,
   "available after January": 4,
   "location": 1
  },
- "count": 63,
+ "count": 66,
  "listings": [
+  {
+   "source": "onthemarket",
+   "url": "https://www.onthemarket.com/details/21028748/",
+   "title": "2 bedroom flat to rent",
+   "address": "High Road, London, N22",
+   "priceText": "£1,600",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Flat",
+   "lat": 51.601032,
+   "lon": -0.111533,
+   "image": "https://media.onthemarket.com/properties/21028748/1669439410/image-0-480x320.jpg",
+   "images": [
+    "https://media.onthemarket.com/properties/21028748/1669439410/image-0-480x320.jpg",
+    "https://media.onthemarket.com/properties/21028748/1669439410/image-1-480x320.jpg",
+    "https://media.onthemarket.com/properties/21028748/1669439410/image-2-480x320.jpg",
+    "https://media.onthemarket.com/properties/21028748/1669439410/image-3-480x320.jpg",
+    "https://media.onthemarket.com/properties/21028748/1669439410/image-4-480x320.jpg"
+   ],
+   "agent": "OpenRent - UK",
+   "addedText": "Added yesterday",
+   "summary": "",
+   "availableText": "now",
+   "features": [
+    "No Agent Fees",
+    "Students Can Enquire"
+   ],
+   "furnished": "Unfurnished",
+   "station": {
+    "name": "Wood Green",
+    "lines": [
+     "Piccadilly"
+    ],
+    "mode": "tube",
+    "walkMins": 7,
+    "distanceM": 413
+   },
+   "tube": {
+    "name": "Wood Green",
+    "lines": [
+     "Piccadilly"
+    ],
+    "walkMins": 7
+   },
+   "area": "Wood Green",
+   "tier": 2,
+   "cycleMins": 34,
+   "availability": {
+    "kind": "now",
+    "date": null,
+    "flag": "early",
+    "text": "Available now"
+   },
+   "tags": [
+    "Unfurnished"
+   ],
+   "id": "otm:21028748",
+   "price": 1600,
+   "links": [
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/21028748/"
+    }
+   ],
+   "description": "Property Reference: 3155058.   2 Bed Flat, High Road, N22   We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location.  Available to move in from 26 December 2026. Property is offered unfurnished.  Viewing highly recommended. Contact OpenRent today for more details or to arrange a viewing!    Summary   Rent £1,600.00 per month (£369.23 per week) Deposit / Bond is £1,846.15  Maximum number of tenants is 4  Students welcome to enquire No Pets, sorry No Smokers Family Friendly  Bills not included EPC Rating: C     If calling, please quote reference: 3155058      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
+   "firstSeen": "2026-12-26T14:12:22Z",
+   "priceHistory": [
+    [
+     "2026-12-26T14:12:22Z",
+     1600
+    ]
+   ]
+  },
   {
    "source": "onthemarket",
    "url": "https://www.onthemarket.com/details/21024158/",
@@ -1912,11 +1986,11 @@
    "propertyType": "Flat",
    "lat": 51.57329,
    "lon": -0.00631,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f80732d1d/95533221/f80732d1d3fbe0e4037b0751f580c666_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ce16f883f/95533221/ce16f883fc14d356bfa8c89190e82537_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f80732d1d/95533221/f80732d1d3fbe0e4037b0751f580c666_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ce16f883f/95533221/ce16f883fc14d356bfa8c89190e82537_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/edd36c796/95533221/edd36c796fb2f83e93a79bae32e9e970_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b45da0a40/95533221/b45da0a40211ee40e76120093b1c9c79_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e8273e33b/95533221/e8273e33bcf085de07f79e1c34414599_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/af5b8cedc/95533221/af5b8cedcf4a782230374dbe7da2901f_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/93046e526/95533221/93046e52695aa4363439ae941e21acbc_max_476x317.jpeg"
@@ -3082,7 +3156,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2eadcf16b/96695613/2eadcf16b5e4415dd8f6bfb8acacf6dc_max_476x317.jpeg"
    ],
    "agent": "Dexters",
-   "addedText": "Reduced yesterday",
+   "addedText": "Reduced on 24/12/2026",
    "firstVisible": "2026-12-23T15:07:20Z",
    "summary": "A double bedroom apartment in the heart of Whitechapel. This property has new wooden floors throughout, has been freshly re-painted and built in storage is both bedrooms. An ideal property for a couple or professional sharers.",
    "availableText": null,
@@ -3434,6 +3508,101 @@
   },
   {
    "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96777303",
+   "title": "2 bedroom apartment",
+   "address": "Barry Blandford Way, E3",
+   "priceText": "£2,000 pcm",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Apartment",
+   "lat": 51.52069,
+   "lon": -0.01697,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b6a9abea3/96777303/b6a9abea30b7510f4be50a06898b94b1_max_476x317.jpeg",
+   "images": [
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b6a9abea3/96777303/b6a9abea30b7510f4be50a06898b94b1_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b5bf85af0/96777303/b5bf85af0676f0899016704f252118c5_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/930c22d4d/96777303/930c22d4d82c26bbad4fa81a949ec944_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a9ad66586/96777303/a9ad66586fcbbabbd1e7d56260651e53_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/eadb8543a/96777303/eadb8543a59b33700170c0ea1aa3a90a_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/95b4c09ef/96777303/95b4c09ef86a9a99df0915ba83c4dea5_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c8a0f0cc8/96777303/c8a0f0cc8d0e3287cda1dc513bdf808c_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b3a2900ea/96777303/b3a2900eadc8adae7af73256a1152045_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8d46f460a/96777303/8d46f460a54731dd515ded977df93b53_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ff15c7cd1/96777303/ff15c7cd11c30104825b0c248e35f8c1_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/556ad7a0b/96777303/556ad7a0b22e79ae340f395c25ea8778_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c1478491/96777303/7c1478491cc1c521a8e2597165ed285e_max_476x317.jpeg"
+   ],
+   "agent": "Hamptons",
+   "addedText": "Reduced on 24/11/2026",
+   "firstVisible": "2026-12-26T09:15:45Z",
+   "summary": "Modern and well proportioned two bedroom apartment in Bromley-by-Bow, located within easy reach of Devons Road DLR station and Bromley-by-Bow underground station for both the District line and the Hammersmith & City line.",
+   "availableText": "2027-01-07T00:00:00Z",
+   "features": [
+    "Modern Apartment",
+    "Second Floor",
+    "Two Bedrooms",
+    "Open Plan",
+    "Balcony",
+    "Superb Location",
+    "Council Tax Band D"
+   ],
+   "station": {
+    "name": "Bromley-by-Bow",
+    "lines": [
+     "District",
+     "H&C"
+    ],
+    "mode": "tube",
+    "walkMins": 9,
+    "distanceM": 576
+   },
+   "tube": {
+    "name": "Bromley-by-Bow",
+    "lines": [
+     "District",
+     "H&C"
+    ],
+    "walkMins": 9
+   },
+   "area": "Bow",
+   "tier": 1,
+   "cycleMins": 34,
+   "availability": {
+    "kind": "date",
+    "date": "2027-01-07",
+    "flag": "ok",
+    "text": "Available 7 Jan 2027"
+   },
+   "tags": [
+    "Balcony",
+    "Part furnished"
+   ],
+   "furnished": "Part furnished",
+   "id": "rm:95005338",
+   "price": 2000,
+   "links": [
+    {
+     "source": "rightmove",
+     "label": "Rightmove",
+     "url": "https://www.rightmove.co.uk/properties/96777303"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20695734/"
+    }
+   ],
+   "description": "LONG LET. Situated in a modern building, this 2 bed apartment offers easy access to the lush Brock Place Gardens and Limehouse Cut. Stylish open plan living leads onto a private balcony with picturesque suburban views.\r The Cubix Building is centrally located near green spaces such as Langdon Park, Three Mills Park and The Olympic Park. It is also a short distance from Devons Road (DLR), Langdon Park (DLR) and Bromley-by-Bow tube stations.\r Please use the reference CHPK0302227 when contacting Foxtons.",
+   "firstSeen": "2026-11-24T18:56:57Z",
+   "priceHistory": [
+    [
+     "2026-11-24T18:56:57Z",
+     2000
+    ]
+   ]
+  },
+  {
+   "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/95378280",
    "title": "2 bedroom apartment",
    "address": "Violet Road, Bow, London, E3",
@@ -3498,9 +3667,9 @@
    },
    "tags": [
     "Balcony",
-    "Part furnished"
+    "Unfurnished"
    ],
-   "furnished": "Part furnished",
+   "furnished": "Unfurnished",
    "id": "rm:95005338",
    "price": 2000,
    "links": [
@@ -3512,10 +3681,10 @@
     {
      "source": "onthemarket",
      "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20695734/"
+     "url": "https://www.onthemarket.com/details/10662599/"
     }
    ],
-   "description": "LONG LET. Situated in a modern building, this 2 bed apartment offers easy access to the lush Brock Place Gardens and Limehouse Cut. Stylish open plan living leads onto a private balcony with picturesque suburban views.\r The Cubix Building is centrally located near green spaces such as Langdon Park, Three Mills Park and The Olympic Park. It is also a short distance from Devons Road (DLR), Langdon Park (DLR) and Bromley-by-Bow tube stations.\r Please use the reference CHPK0302227 when contacting Foxtons.",
+   "description": "No Deposit Option Available For Tenants.   A contemporary two bedroom apartment ideally located just moments from Devons Road DLR.  Spanning approximately 692 square feet, the property features two generously sized double bedrooms, a stylish bathroom with Jack and Jill access and a bright open-plan living area enhanced by floor-to-ceiling windows.   The living space opens onto a full-length private balcony, perfect for outdoor relaxation or entertaining. Conveniently positioned, the apartment is just an approximate three-minute walk from Devons Road DLR and around ten minutes from Bromley-by-Bow Underground Station, offering excellent transport links across London.  All known suppliers for mobile phone and broadband services are available in this area. Information regarding broadband options and phone signal can be obtained from the Ofcom broadband and mobile coverage checker. Please contact us for further details.  It is not permitted for a tenant to register a company to the property or operate a business trade or profession from the property. ",
    "firstSeen": "2026-11-24T18:56:57Z",
    "priceHistory": [
     [
@@ -3535,11 +3704,11 @@
    "propertyType": "Flat",
    "lat": 51.52061,
    "lon": -0.01798,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/570de14b7/95142261/570de14b7bf2bcde3d8ba5bc9d01d5e8_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e152ba6bf/95142261/e152ba6bf7189c9eefee069db56dacf6_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/570de14b7/95142261/570de14b7bf2bcde3d8ba5bc9d01d5e8_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e152ba6bf/95142261/e152ba6bf7189c9eefee069db56dacf6_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6d677b559/95142261/6d677b559bf16b96ec9f1a22c554ae0d_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/570de14b7/95142261/570de14b7bf2bcde3d8ba5bc9d01d5e8_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/51e4aa094/95142261/51e4aa09447ab4253343cef7251e2d97_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0cdc11116/95142261/0cdc111167da749689d57673f28541ff_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/de9554339/95142261/de9554339c639c22216a1e33666ac05e_max_476x317.jpeg",
@@ -3594,10 +3763,11 @@
    },
    "tags": [
     "Balcony",
+    "Furnished",
     "Garden",
-    "Unfurnished"
+    "Separate lounge"
    ],
-   "furnished": "Unfurnished",
+   "furnished": "Furnished",
    "id": "rm:95005338",
    "price": 2000,
    "links": [
@@ -3609,10 +3779,10 @@
     {
      "source": "onthemarket",
      "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/10662599/"
+     "url": "https://www.onthemarket.com/details/20670127/"
     }
    ],
-   "description": "No Deposit Option Available For Tenants.   A contemporary two bedroom apartment ideally located just moments from Devons Road DLR.  Spanning approximately 692 square feet, the property features two generously sized double bedrooms, a stylish bathroom with Jack and Jill access and a bright open-plan living area enhanced by floor-to-ceiling windows.   The living space opens onto a full-length private balcony, perfect for outdoor relaxation or entertaining. Conveniently positioned, the apartment is just an approximate three-minute walk from Devons Road DLR and around ten minutes from Bromley-by-Bow Underground Station, offering excellent transport links across London.  All known suppliers for mobile phone and broadband services are available in this area. Information regarding broadband options and phone signal can be obtained from the Ofcom broadband and mobile coverage checker. Please contact us for further details.  It is not permitted for a tenant to register a company to the property or operate a business trade or profession from the property. ",
+   "description": "This modern and well proportioned two bedroom apartment is situated in Bromley-by-Bow.   The property is situated on the second floor, is bright and airy and boasts reception room with wooden flooring and balcony, open plan fully integrated kitchen, principal bedroom with built in wardrobe, a second double bedroom and a separate bathroom with shower over bath.   The development is located within easy reach of Devons Road DLR station (approx. 0.2 miles), offering access to Canary Wharf and the City. Bromley-by-Bow underground station is approx. 0.5 miles away and offers access to Liverpool Street, Moorgate, Euston Square and Baker Street via the Hammersmith & City line and Tower Hill, Cannon Street, Blackfriars, Westminster and Victoria via the District line. To check broadband and mobile phone coverage please visit Ofcom here ",
    "firstSeen": "2026-11-24T18:56:57Z",
    "priceHistory": [
     [
@@ -4493,11 +4663,11 @@
    "propertyType": "Flat",
    "lat": 51.53199,
    "lon": -0.10774,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79f32f451/94049262/79f32f45185941806e40debd1af95426_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79f32f451/94049262/79f32f45185941806e40debd1af95426_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f1026115c/94049262/f1026115c714ccd583e56d931970edd5_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79f32f451/94049262/79f32f45185941806e40debd1af95426_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5278b1334/94049262/5278b133493c6e0ad2af4f62624e3a98_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d37fb83be/94049262/d37fb83bee84c58181424809a140eb3e_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/75cd5414f/94049262/75cd5414fad74430965595d36947a0fc_max_476x317.jpeg",
@@ -4993,6 +5163,7 @@
    "tags": [
     "Unfurnished"
    ],
+   "furnished": "Unfurnished",
    "id": "rm:93473631",
    "price": 1900,
    "links": [
@@ -5000,9 +5171,14 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/93473631"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20394794/"
     }
    ],
-   "description": "",
+   "description": "*VIDEO AVAILABLE ON REQUEST*  Hammonds are delighted to present this modern and airy three-bed apartment. This third-floor property, with no lift, boasts three spacious bedrooms, is well-naturally lit throughout, and comes unfurnished.  Reside here and benefit from the close proximity to Leyton Underground, plentiful local amenities, chain and independent eateries and outlets in the immediate and broader vicinity, a stunning and spacious three bed property at a highly reasonable price and good links into the city.   -Three Bedrooms  -    -Light And Airy Space  -    -Fitted Kitchen  - -Unfurnished Property With White Goods   -Five Mins To Underground Station   -Good Inner-City Transport Links  -    -Well Naturally-Lit  -   ",
    "firstSeen": "2026-11-01T22:28:38Z",
    "priceHistory": [
     [
@@ -5475,6 +5651,95 @@
     ]
    ],
    "reducedFrom": 1850
+  },
+  {
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96759201",
+   "title": "2 bedroom flat",
+   "address": "High Street Wanstead, London, E11",
+   "priceText": "£1,750 pcm",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Flat",
+   "lat": 51.579845,
+   "lon": 0.024105,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/76c99ce71/96759201/76c99ce716ced851ccf3bd8575b93796_max_476x317.jpeg",
+   "images": [
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/76c99ce71/96759201/76c99ce716ced851ccf3bd8575b93796_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/278e9c1cc/96759201/278e9c1cceb44a2abe7dd45b2454ec55_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/68a04dbf5/96759201/68a04dbf546de3a68a5c22ebf409d3e8_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b660de4ca/96759201/b660de4ca8ffc53ee5d2d889bb081350_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/19d9c9cff/96759201/19d9c9cff9b1e784529ad5aa96c6b75d_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ecd18dfae/96759201/ecd18dfae4139e8f819945a4b99818da_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f7ea5e1f5/96759201/f7ea5e1f5b987ac8fa8a079ef8106304_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f8de484d4/96759201/f8de484d484be59c45f8543835550014_max_476x317.jpeg"
+   ],
+   "agent": "OpenRent",
+   "addedText": "Reduced on 06/11/2026",
+   "firstVisible": "2026-12-26T04:01:57Z",
+   "summary": "Recently redecorated and newly carpeted throughout, this larger than average second floor flat is available to rent now. Conveniently located on the quieter end of the vibrant High Street within... ** Property Reference: 3068763 **",
+   "availableText": "2026-11-29T00:00:00Z",
+   "features": [
+    "No Agent Fees",
+    "Property Reference Number: 3068763"
+   ],
+   "station": {
+    "name": "Snaresbrook",
+    "lines": [
+     "Central"
+    ],
+    "mode": "tube",
+    "walkMins": 3,
+    "distanceM": 203
+   },
+   "tube": {
+    "name": "Snaresbrook",
+    "lines": [
+     "Central"
+    ],
+    "walkMins": 3
+   },
+   "area": "Wanstead",
+   "tier": 2,
+   "cycleMins": 51,
+   "availability": {
+    "kind": "date",
+    "date": "2026-11-29",
+    "flag": "early",
+    "text": "Available 29 Nov 2026"
+   },
+   "tags": [
+    "Garden",
+    "Unfurnished"
+   ],
+   "furnished": "Unfurnished",
+   "id": "rm:94418868",
+   "price": 1750,
+   "links": [
+    {
+     "source": "rightmove",
+     "label": "Rightmove",
+     "url": "https://www.rightmove.co.uk/properties/96759201"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20514619/"
+    }
+   ],
+   "description": "Property Reference: 3068763.  Recently redecorated and newly carpeted throughout, this larger than average second floor flat is available to rent now.   Conveniently located on the quieter end of the vibrant High Street within walking distance  of both Wanstead and Snaresbrook  Central Line Stations. Surrounded by an excellent selection of shops, restaurants and bars, parks and open spaces.   Property comprises two generously sized double bedrooms, bright and airy living room, separate modern kitchen with a range of wall and base units with worktops over, one bowl stainless steel sink unit with drainer, integrated oven with hob and extractor hood overhead, washing machine and free standing fridge/freezer, bathroom fitted with a three piece suite consisting of bath with mixer taps/shower attachment and folding glass screen, vanity unit with wash hand basin and WC.  Further benefits include entry phone system, double glazing, GCH.  Ideally suited to a professional couple.  Council Tax Band B EPC Rating C Resident Parking Permit available from Redbridge Council   Summary & Exclusions:  - Rent Amount: £1,750.00 per month (£403.85 per week) - Deposit / Bond: £1,750.00 - 2 Bedrooms - 1 Bathrooms - Property comes unfurnished - Available to move in from 26 December 2026 - Maximum number of tenants is 2 - No Students - No Pets, sorry - No Smokers - Family Friendly - Bills not included - No Parking Available - No Garden Access - EPC Rating: C     If calling, please quote reference: 306",
+   "firstSeen": "2026-11-01T21:19:13Z",
+   "priceHistory": [
+    [
+     "2026-11-01T21:19:13Z",
+     1795
+    ],
+    [
+     "2026-11-06T15:05:10Z",
+     1750
+    ]
+   ],
+   "reducedFrom": 1795
   }
  ]
 }
