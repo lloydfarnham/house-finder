@@ -1,7 +1,7 @@
 {
  "lastResults": {
   "rightmove": {
-   "at": "2026-12-26T14:10:41Z",
+   "at": "2026-12-26T18:52:59Z",
    "items": [
     {
      "key": "rm:96226404",
@@ -2515,6 +2515,84 @@
      "searchedStation": "Leyton"
     },
     {
+     "key": "rm:96791097",
+     "source": "rightmove",
+     "sourceId": "96791097",
+     "url": "https://www.rightmove.co.uk/properties/96791097",
+     "title": "2 bedroom flat",
+     "address": "Huxley Road, Leyton, London",
+     "pricePcm": 1900,
+     "priceText": "£1,900 pcm",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.561176,
+     "lon": -0.007877,
+     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0ecb0c50b/96791097/0ecb0c50be7d4638af8bf375cf325dd2_max_476x317.jpeg",
+     "images": [
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0ecb0c50b/96791097/0ecb0c50be7d4638af8bf375cf325dd2_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/86e926424/96791097/86e9264242e9cf0ec008ace85b58824b_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b4ea1ec8c/96791097/b4ea1ec8cd1ecfa1cf397481d90356fc_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a4692fa79/96791097/a4692fa79d893a6134a5a5c88892704a_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bd1a44920/96791097/bd1a44920614887beea013481940d8a8_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/30de94a0d/96791097/30de94a0d506c57281c9931635b185bf_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a5cd6061f/96791097/a5cd6061f099a99b58afe57fe9a42507_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c1d5f64dd/96791097/c1d5f64dd4cf1bb8dd3cd923275bd821_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2accfc91b/96791097/2accfc91b40731edb535e8954ed5f639_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/634e584e8/96791097/634e584e82ad30ebfc5e01b7932b2f61_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/eedc10245/96791097/eedc10245522606417625e71a17a3218_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7b39eb85e/96791097/7b39eb85ebba2405b8471f0e7e4f4fab_max_476x317.jpeg"
+     ],
+     "agent": "Settle",
+     "addedText": "Added today",
+     "firstVisible": "2026-12-26T15:25:56Z",
+     "summary": "A Well Presented and Conveniently Located First Floor Flat with Private Garden. The spacious living room welcomes you with generously proportioned space with neutral tones that create a serene ambiance. Large bay windows flood the space with natural light, creating a warm and inviting atmosph...",
+     "availableText": "2027-02-05T00:00:00Z",
+     "features": [
+      "Charming First Floor Flat",
+      "Abraham Style Flat",
+      "Unfurnished",
+      "Private Garden",
+      "Leyton Village Borders",
+      "Leytonstone Station: 1 Mile",
+      "Leyton Midland Station: 0.8 Miles",
+      "EPC Rating: C",
+      "Council Tax Band: B",
+      "610 Sq Ft - 56.7 Sq M"
+     ],
+     "letAgreed": false,
+     "searchedStation": "Leyton",
+     "station": {
+      "name": "Leyton",
+      "lines": [
+       "Central"
+      ],
+      "mode": "tube",
+      "walkMins": 9,
+      "distanceM": 539
+     },
+     "tube": {
+      "name": "Leyton",
+      "lines": [
+       "Central"
+      ],
+      "walkMins": 9
+     },
+     "area": "Leyton",
+     "tier": 2,
+     "cycleMins": 39,
+     "availability": {
+      "kind": "date",
+      "date": "2027-02-05",
+      "flag": "late",
+      "text": "Available 5 Feb 2027"
+     },
+     "tags": [
+      "Garden",
+      "Unfurnished"
+     ]
+    },
+    {
      "key": "rm:96168069",
      "source": "rightmove",
      "sourceId": "96168069",
@@ -3951,6 +4029,47 @@
      ]
     },
     {
+     "key": "rm:96790917",
+     "source": "rightmove",
+     "sourceId": "96790917",
+     "url": "https://www.rightmove.co.uk/properties/96790917",
+     "title": "2 bedroom flat",
+     "address": "Walthamstow, Walthamstow, London, E17",
+     "pricePcm": 2000,
+     "priceText": "£2,000 pcm",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.5741,
+     "lon": -0.031475,
+     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/15202076a/96790917/15202076af2ada6da204bab17ade5080_max_476x317.jpeg",
+     "images": [
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/15202076a/96790917/15202076af2ada6da204bab17ade5080_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d59172bd6/96790917/d59172bd65547237ed44ecf6b60b2f19_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a02fe748c/96790917/a02fe748c83d924b2f5fc75ee50157bf_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e66b0448e/96790917/e66b0448e6ae19f062d8811f1c16968c_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c18913a96/96790917/c18913a96444521586c01f20200b917b_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9a820f9f3/96790917/9a820f9f3d692e9555a6af68df3248a5_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4f6eefd1c/96790917/4f6eefd1c47972c934334fb63f0eb8db_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4fe110e8c/96790917/4fe110e8c885ddb6a1d950e1cfe659ed_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e92ece2a4/96790917/e92ece2a4376c7de6d4fa87d90dc48be_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3f2a59847/96790917/3f2a59847bf46e027068e11cc5eceed0_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/56a1b5a3e/96790917/56a1b5a3e2e01dc8240113a5fcf6df5b_max_476x317.jpeg"
+     ],
+     "agent": "OpenRent",
+     "addedText": "Added on 01/11/2026",
+     "firstVisible": "2026-12-26T15:02:05Z",
+     "summary": "Bright and beautiful 2-Bedroom Apartment in Walthamstow Discover a recently refurbished two double bedroom apartment on the first floor of a charming mock Tudor style block. Nestled in a tranqui... ** Property Reference: 2714634 **",
+     "availableText": "2026-11-01T00:00:00Z",
+     "features": [
+      "No Agent Fees",
+      "Students Can Enquire",
+      "Property Reference Number: 2714634"
+     ],
+     "letAgreed": false,
+     "searchedStation": "St James Street"
+    },
+    {
      "key": "rm:96274605",
      "source": "rightmove",
      "sourceId": "96274605",
@@ -4478,11 +4597,11 @@
      "propertyType": "Flat",
      "lat": 51.56963,
      "lon": -0.01325,
-     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/611ec0818/96445026/611ec0818b83f681ce9f4e08eea2ad5e_max_476x317.jpeg",
+     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba25f15ac/96445026/ba25f15ac80e9706fc6e59c0a1dd7460_max_476x317.jpeg",
      "images": [
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/611ec0818/96445026/611ec0818b83f681ce9f4e08eea2ad5e_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba25f15ac/96445026/ba25f15ac80e9706fc6e59c0a1dd7460_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f4ab03883/96445026/f4ab0388301dc88797c945e4c8de0f02_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/611ec0818/96445026/611ec0818b83f681ce9f4e08eea2ad5e_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a5c9657cf/96445026/a5c9657cf2a8626ce7cf9d498fefbb74_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/de4bfa8b0/96445026/de4bfa8b0febbdfc1b5626999fc41e9f_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bbe60a53d/96445026/bbe60a53d11e8fabf0f5d4eb9ed2e610_max_476x317.jpeg",
@@ -4684,7 +4803,7 @@
    ]
   },
   "onthemarket": {
-   "at": "2026-12-26T14:12:10Z",
+   "at": "2026-12-26T18:54:33Z",
    "items": [
     {
      "key": "otm:20330731",
@@ -9613,45 +9732,45 @@
      ]
     },
     {
-     "key": "otm:20298439",
+     "key": "otm:20864084",
      "source": "onthemarket",
-     "sourceId": "20298439",
-     "url": "https://www.onthemarket.com/details/20298439/",
-     "title": "2 bedroom flat to rent",
-     "address": "Pilgrims Close, Palmers Green , London . N13",
-     "pricePcm": 1625,
-     "priceText": "£1,625",
-     "beds": 2,
+     "sourceId": "20864084",
+     "url": "https://www.onthemarket.com/details/20864084/",
+     "title": "3 bedroom flat to rent",
+     "address": "Willingdon Road, London",
+     "pricePcm": 1850,
+     "priceText": "£1,850",
+     "beds": 3,
      "baths": 1,
      "propertyType": "Flat",
-     "lat": 51.618271,
-     "lon": -0.111218,
-     "image": "https://media.onthemarket.com/properties/20298439/1659304675/image-0-480x320.jpg",
+     "lat": 51.594856,
+     "lon": -0.096759,
+     "image": "https://media.onthemarket.com/properties/20864084/1662316356/image-0-480x320.png",
      "images": [
-      "https://media.onthemarket.com/properties/20298439/1659304675/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20298439/1659304675/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20298439/1659304675/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20298439/1659304675/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20298439/1642915781/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/20864084/1662316356/image-0-480x320.png",
+      "https://media.onthemarket.com/properties/20864084/1662316356/image-1-480x320.png",
+      "https://media.onthemarket.com/properties/20864084/1662316356/image-2-480x320.png",
+      "https://media.onthemarket.com/properties/20864084/1662316356/image-3-480x320.png",
+      "https://media.onthemarket.com/properties/20864084/1662316356/image-4-480x320.png"
      ],
-     "agent": "Bennett Walden - Palmers Green",
+     "agent": "Havilands - Winchmore Hill",
      "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Wood Green",
      "features": [
-      "2 nd floor flat",
-      "2 bedrooms",
-      "Spacious garage",
-      "Fitted kitchen"
+      "Three Bedroom, First Floor Flat To Let",
+      "Available Immediately and Offered Unfurnished",
+      "Shared Garden",
+      "Excellent Transport Links; Close to Turnpike Lane Underground (Piccadilly Line)"
      ]
     },
     {
-     "key": "otm:47387",
+     "key": "otm:47306",
      "source": "onthemarket",
-     "sourceId": "47387",
-     "url": "https://www.onthemarket.com/agents/branch/bennett-walden-palmers-green/",
+     "sourceId": "47306",
+     "url": "https://www.onthemarket.com/agents/branch/havilands-winchmore-hill/",
      "title": "",
      "address": "",
      "pricePcm": null,
@@ -10517,7 +10636,7 @@
       "https://media.onthemarket.com/properties/20641903/1655111950/image-0-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
-     "addedText": "Reduced > 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -10976,11 +11095,11 @@
      "propertyType": "Flat",
      "lat": 51.569634,
      "lon": -0.013207,
-     "image": "https://media.onthemarket.com/properties/20952903/1665632395/image-0-480x320.jpg",
+     "image": "https://media.onthemarket.com/properties/20952903/1666762703/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20952903/1665632395/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20952903/1665632395/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20952903/1665632395/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20952903/1666762703/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20952903/1666762703/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20952903/1666762703/image-2-480x320.jpg",
       "https://media.onthemarket.com/properties/20952903/1665632395/image-3-480x320.jpg",
       "https://media.onthemarket.com/properties/20952903/1665632395/image-4-480x320.jpg"
      ],
@@ -12296,41 +12415,41 @@
      "searchedStation": "Walthamstow Central"
     },
     {
-     "key": "otm:20394794",
+     "key": "otm:20877504",
      "source": "onthemarket",
-     "sourceId": "20394794",
-     "url": "https://www.onthemarket.com/details/20394794/",
-     "title": "3 bedroom flat to rent",
-     "address": "Station Parade, High Road Leyton, London",
-     "pricePcm": 1900,
-     "priceText": "£1,900",
-     "beds": 3,
+     "sourceId": "20877504",
+     "url": "https://www.onthemarket.com/details/20877504/",
+     "title": "2 bedroom flat to rent",
+     "address": "Station Parade, High Road Leyton",
+     "pricePcm": 1700,
+     "priceText": "£1,700",
+     "beds": 2,
      "baths": 1,
      "propertyType": "Flat",
      "lat": 51.5685,
      "lon": -0.008746,
-     "image": "https://media.onthemarket.com/properties/20394794/1646559312/image-0-480x320.jpg",
+     "image": "https://media.onthemarket.com/properties/20877504/1662929208/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20394794/1646559312/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20394794/1646559312/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20394794/1646559312/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20394794/1646559312/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20394794/1646559312/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/20877504/1662929208/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20877504/1662929208/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20877504/1662929208/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20877504/1662929208/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20877504/1662929208/image-4-480x320.jpg"
      ],
      "agent": "Hammonds - Mile End",
      "addedText": "Added > 14 days",
      "summary": "",
-     "availableText": "now",
+     "availableText": null,
      "letAgreed": false,
      "searchedStation": "Walthamstow Central",
      "features": [
-      "3 Double Bedrooms",
-      "Fitted appliances",
-      "Amenities nearby",
-      "Excellent Transport Links"
+      "One min to the Leyton Midland Station",
+      "<10 Leyton Central Line",
+      "Ample space",
+      "Nice view"
      ],
-     "description": "*VIDEO AVAILABLE ON REQUEST*  Hammonds are delighted to present this modern and airy three-bed apartment. This third-floor property, with no lift, boasts three spacious bedrooms, is well-naturally lit throughout, and comes unfurnished.  Reside here and benefit from the close proximity to Leyton Underground, plentiful local amenities, chain and independent eateries and outlets in the immediate and broader vicinity, a stunning and spacious three bed property at a highly reasonable price and good links into the city.   -Three Bedrooms  -    -Light And Airy Space  -    -Fitted Kitchen  - -Unfurnished Property With White Goods   -Five Mins To Underground Station   -Good Inner-City Transport Links  -    -Well Naturally-Lit  -   ",
-     "furnished": "Unfurnished",
+     "description": "Welcome to this modern and spacious two-bedroom flat, ideally situated on Station Parade in the vibrant area of Leyton. With a generous 624 square feet of living space, this property offers a comfortable and inviting atmosphere, perfect for both individuals and small families.  Upon entering, you will find a well-proportioned reception room that serves as the heart of the home, providing ample space for relaxation and entertaining guests. The flat features two bright and airy bedrooms, each designed to maximise natural light and comfort. The modern bathroom is equipped with contemporary fixtures, ensuring a pleasant experience for daily routines.  The flat's modern design and layout make it an appealing choice for those seeking a stylish living space in a bustling neighbourhood. Leyton is known for its excellent transport links, local amenities, and a diverse community, making it a desirable location for city living.  This property is an excellent opportunity for anyone looking to rent a contemporary flat in a lively area. Don't miss the chance to make this lovely flat your new home.  ",
+     "furnished": "Furnished",
      "station": {
       "name": "Leyton Midland Road",
       "lines": [
@@ -12351,13 +12470,14 @@
      "tier": 2,
      "cycleMins": 41,
      "availability": {
-      "kind": "now",
+      "kind": "unknown",
       "date": null,
-      "flag": "early",
-      "text": "Available now"
+      "flag": "unknown",
+      "text": null
      },
      "tags": [
-      "Unfurnished"
+      "Separate lounge",
+      "Furnished"
      ]
     },
     {
@@ -13872,41 +13992,6 @@
      "features": [
       "Nearest station 0.3mi.",
       "Unfurnished"
-     ]
-    },
-    {
-     "key": "otm:4265723",
-     "source": "onthemarket",
-     "sourceId": "4265723",
-     "url": "https://www.onthemarket.com/details/4265723/",
-     "title": "2 bedroom flat to rent",
-     "address": "Albany Road, London",
-     "pricePcm": 1700,
-     "priceText": "£1,700",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.55061485,
-     "lon": 0.0436905,
-     "image": "https://media.onthemarket.com/properties/4265723/1666887749/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/4265723/1666887749/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/4265723/1666887749/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/4265723/1663530963/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/4265723/1663530963/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/4265723/1663530963/image-4-480x320.jpg"
-     ],
-     "agent": "haart Estate Agents - Stratford",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Wanstead",
-     "features": [
-      "Private terraced area",
-      "Separate modern kitchen",
-      "Spacious modern bathroom",
-      "Great location"
      ]
     },
     {
@@ -18471,7 +18556,7 @@
     "<5 mins to Leyton Overground"
    ],
    "furnished": "Furnished",
-   "_at": "2026-12-20T18:24:31Z"
+   "_at": "2026-12-26T18:54:35Z"
   },
   "otm:20889345": {
    "availableText": "now",
@@ -18805,7 +18890,7 @@
   "otm:20981487": {
    "description": " Axsa Property Services is pleased to present this spacious two-bedroom flat situated on the second floor, offering comfortable and modern living in a convenient location.     Property Features:      Two spacious double bedrooms   Large reception room   Private balcony   Modern fitted kitchen   Modern bathroom   Second-floor flat   Close to local shops and amenities   Convenient access to public transport     Ideal for families or working professionals.      Contact us today to arrange a viewing!    ",
    "furnished": "Unfurnished",
-   "_at": "2026-12-22T15:02:41Z"
+   "_at": "2026-12-26T18:54:33Z"
   },
   "otm:20979915": {
    "availableText": "Now",
@@ -18820,7 +18905,7 @@
     "0"
    ],
    "furnished": "Unfurnished",
-   "_at": "2026-12-22T15:02:43Z"
+   "_at": "2026-12-26T18:54:37Z"
   },
   "otm:20983317": {
    "description": "Ground-floor flat with a garden, three minutes from the train: bright 2-bed on Thorpe Road  Two-bedroom ground-floor flat, Thorpe Road, South Tottenham N15  Fancy a flat with its own garden, a Victoria line tube stop and two Overground stations all within a short walk? This ground-floor two-bed has all three, and room to stretch out.  Living room At the front of the flat, with a bay window and plenty of space (about 14'6\" x 11'4\") for a sofa, dining table and TV. There's a feature fireplace for a bit of character, and the wood-effect flooring keeps it easy to look after.  Kitchen Fresh and bright, with white gloss units, metro-tiled walls and dark worktops. It has a four-ring gas hob with oven, extractor, a sink with a pull-out tap, and space for your fridge and washing machine. A door leads straight out to the garden, handy for bins, washing or a quick breath of fresh air.  Bedrooms  Bedroom one: a good double at about 11'4\" x 9'2\", carpeted, with plenty of wall space Bedroom two: about 10' x 9'9\", with a built-in cupboard and a window looking out over the garden  Bathroom Clean white tiling, a full bath with glass shower screen and a window for natural light.  Outside A private garden of around 15ft, for morning coffees and summer evenings.  Good to know  Gas-heated with a combi boiler and radiators EPC rating C Gas safety certificate and electrical safety report both in date  Getting about  Stamford Hill (Overground): about 3 minutes' walk, with Weaver line trains to Liverpool Street South Tottenham (Overground): about 6 minutes' walk Seven Sisters (Victoria line): about 7 to 10 minutes' walk, with direct trains to Euston, King's Cross, Oxford Circus and Victoria Night Tube: the Victoria line runs overnight on Fridays and Saturdays Buses: Howard Road stop is about a minute away, with more routes at Seven Sisters station  Food, shopping and fresh air  Seven Sisters Market: a covered market with a lively food court, known as the Latin Village Groceries: Sainsbury's Local on West Green Road, about 10 minutes' walk Green Lanes: cafés, restaurants and shops just to the west Green space: Paignton Road Open Space nearby for a walk or a run Stoke Newington: about 15 to 20 minutes' walk, for more bars and cafés  Council Tax Band: B Garden details: Front Garden, Rear Garden ",
@@ -19487,7 +19572,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:94789998": {
    "firstSeen": "2026-11-01T21:19:13Z",
@@ -19550,7 +19635,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:93937143": {
    "firstSeen": "2026-11-01T21:19:13Z",
@@ -19917,7 +20002,7 @@
      1500
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:94553520": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20046,7 +20131,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:94588494": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20338,7 +20423,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:94732923": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20439,7 +20524,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:94378821": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20661,7 +20746,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:17128456": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20671,7 +20756,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20365794": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20700,7 +20785,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20575470": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20769,7 +20854,7 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20388898": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20779,7 +20864,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20290981": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21440,7 +21525,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95405691": {
    "firstSeen": "2026-11-12T16:02:30Z",
@@ -21686,7 +21771,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95621361": {
    "firstSeen": "2026-11-18T16:30:38Z",
@@ -21748,7 +21833,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95652831": {
    "firstSeen": "2026-11-19T16:37:07Z",
@@ -21791,7 +21876,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20787555": {
    "firstSeen": "2026-11-19T16:37:07Z",
@@ -21801,7 +21886,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20782780": {
    "firstSeen": "2026-11-19T16:37:07Z",
@@ -21841,7 +21926,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95696127": {
    "firstSeen": "2026-11-20T16:10:40Z",
@@ -21943,7 +22028,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20799413": {
    "firstSeen": "2026-11-22T15:20:42Z",
@@ -21957,7 +22042,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:94863036": {
    "firstSeen": "2026-11-23T19:18:56Z",
@@ -21978,7 +22063,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95453799": {
    "firstSeen": "2026-11-23T19:18:56Z",
@@ -22004,7 +22089,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95734941": {
    "firstSeen": "2026-11-23T19:18:56Z",
@@ -22036,7 +22121,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95795775": {
    "firstSeen": "2026-11-24T18:56:57Z",
@@ -22061,7 +22146,7 @@
      1650
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95844990": {
    "firstSeen": "2026-11-25T18:02:20Z",
@@ -22082,7 +22167,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95826750": {
    "firstSeen": "2026-11-25T18:02:20Z",
@@ -22107,7 +22192,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20817790": {
    "firstSeen": "2026-11-25T18:02:20Z",
@@ -22128,7 +22213,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:94961985": {
    "firstSeen": "2026-11-26T17:47:05Z",
@@ -22160,7 +22245,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95869506": {
    "firstSeen": "2026-11-26T17:47:05Z",
@@ -22273,7 +22358,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95816226": {
    "firstSeen": "2026-12-03T09:04:48Z",
@@ -22305,7 +22390,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:7170148": {
    "firstSeen": "2026-12-03T09:04:48Z",
@@ -22348,7 +22433,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95648094": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22380,7 +22465,7 @@
      1646
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96154164": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22405,7 +22490,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95009727": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22415,7 +22500,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:19838290": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22425,7 +22510,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20871079": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22435,7 +22520,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96168459": {
    "firstSeen": "2026-12-05T16:24:50Z",
@@ -22489,7 +22574,7 @@
      1999
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96214299": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22499,7 +22584,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95890623": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22531,7 +22616,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96198189": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22541,7 +22626,7 @@
      1700
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20880328": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22562,7 +22647,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96450846": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22572,7 +22657,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96525432": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22582,7 +22667,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96340146": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22592,7 +22677,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96434700": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22602,7 +22687,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96477924": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22638,7 +22723,7 @@
      1875
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96491316": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22670,7 +22755,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95892267": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22680,7 +22765,7 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96506157": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22690,7 +22775,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96291513": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22700,7 +22785,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96445026": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22710,7 +22795,7 @@
      1650
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:95533221": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22720,7 +22805,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20907932": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22730,7 +22815,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20778207": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22784,7 +22869,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:19834612": {
    "firstSeen": "2026-12-17T14:22:08Z",
@@ -22794,7 +22879,7 @@
      1675
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96562440": {
    "firstSeen": "2026-12-17T19:47:44Z",
@@ -22815,7 +22900,7 @@
      1890
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20981487": {
    "firstSeen": "2026-12-17T19:47:44Z",
@@ -22825,7 +22910,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96577353": {
    "firstSeen": "2026-12-18T13:53:22Z",
@@ -22835,7 +22920,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:20983317": {
    "firstSeen": "2026-12-18T13:53:22Z",
@@ -22856,7 +22941,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96629259": {
    "firstSeen": "2026-12-21T16:54:57Z",
@@ -22866,7 +22951,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96622161": {
    "firstSeen": "2026-12-21T16:54:57Z",
@@ -22876,7 +22961,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "rm:96669030": {
    "firstSeen": "2026-12-23T14:55:24Z",
@@ -22886,7 +22971,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:21024158": {
    "firstSeen": "2026-12-24T14:53:36Z",
@@ -22896,7 +22981,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   },
   "otm:21028748": {
    "firstSeen": "2026-12-26T14:12:22Z",
@@ -22906,10 +22991,10 @@
      1600
     ]
    ],
-   "lastSeen": "2026-12-26T14:12:22Z"
+   "lastSeen": "2026-12-26T18:54:37Z"
   }
  },
- "lastRun": "2026-12-26T14:12:22Z",
+ "lastRun": "2026-12-26T18:54:37Z",
  "onthemarketSlugs": {
   "Mile End": "mile-end-london"
  }

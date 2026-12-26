@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T14:12:22Z",
+ "generatedAt": "2026-12-26T18:54:37Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -57,13 +57,13 @@
  "sources": {
   "Rightmove": {
    "ok": true,
-   "found": 75,
-   "at": "2026-12-26T14:10:41Z"
+   "found": 77,
+   "at": "2026-12-26T18:52:59Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 335,
-   "at": "2026-12-26T14:12:10Z"
+   "found": 334,
+   "at": "2026-12-26T18:54:33Z"
   }
  },
  "excluded": {
@@ -71,7 +71,7 @@
   "excluded area": 14,
   "keyword": 2,
   "price": 123,
-  "available after January": 4,
+  "available after January": 5,
   "location": 1
  },
  "count": 66,
@@ -1898,11 +1898,11 @@
    "propertyType": "Flat",
    "lat": 51.56963,
    "lon": -0.01325,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/611ec0818/96445026/611ec0818b83f681ce9f4e08eea2ad5e_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba25f15ac/96445026/ba25f15ac80e9706fc6e59c0a1dd7460_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/611ec0818/96445026/611ec0818b83f681ce9f4e08eea2ad5e_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba25f15ac/96445026/ba25f15ac80e9706fc6e59c0a1dd7460_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f4ab03883/96445026/f4ab0388301dc88797c945e4c8de0f02_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/611ec0818/96445026/611ec0818b83f681ce9f4e08eea2ad5e_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a5c9657cf/96445026/a5c9657cf2a8626ce7cf9d498fefbb74_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/de4bfa8b0/96445026/de4bfa8b0febbdfc1b5626999fc41e9f_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bbe60a53d/96445026/bbe60a53d11e8fabf0f5d4eb9ed2e610_max_476x317.jpeg",
@@ -2455,7 +2455,11 @@
     "flag": "ok",
     "text": "Available 22 Dec 2026"
    },
-   "tags": [],
+   "tags": [
+    "Furnished",
+    "Separate lounge"
+   ],
+   "furnished": "Furnished",
    "id": "rm:96198189",
    "price": 1700,
    "links": [
@@ -2463,9 +2467,14 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/96198189"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20877504/"
     }
    ],
-   "description": "",
+   "description": "Welcome to this modern and spacious two-bedroom flat, ideally situated on Station Parade in the vibrant area of Leyton. With a generous 624 square feet of living space, this property offers a comfortable and inviting atmosphere, perfect for both individuals and small families.  Upon entering, you will find a well-proportioned reception room that serves as the heart of the home, providing ample space for relaxation and entertaining guests. The flat features two bright and airy bedrooms, each designed to maximise natural light and comfort. The modern bathroom is equipped with contemporary fixtures, ensuring a pleasant experience for daily routines.  The flat's modern design and layout make it an appealing choice for those seeking a stylish living space in a bustling neighbourhood. Leyton is known for its excellent transport links, local amenities, and a diverse community, making it a desirable location for city living.  This property is an excellent opportunity for anyone looking to rent a contemporary flat in a lively area. Don't miss the chance to make this lovely flat your new home.  ",
    "firstSeen": "2026-12-08T19:36:31Z",
    "priceHistory": [
     [
@@ -5163,7 +5172,6 @@
    "tags": [
     "Unfurnished"
    ],
-   "furnished": "Unfurnished",
    "id": "rm:93473631",
    "price": 1900,
    "links": [
@@ -5171,14 +5179,9 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/93473631"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20394794/"
     }
    ],
-   "description": "*VIDEO AVAILABLE ON REQUEST*  Hammonds are delighted to present this modern and airy three-bed apartment. This third-floor property, with no lift, boasts three spacious bedrooms, is well-naturally lit throughout, and comes unfurnished.  Reside here and benefit from the close proximity to Leyton Underground, plentiful local amenities, chain and independent eateries and outlets in the immediate and broader vicinity, a stunning and spacious three bed property at a highly reasonable price and good links into the city.   -Three Bedrooms  -    -Light And Airy Space  -    -Fitted Kitchen  - -Unfurnished Property With White Goods   -Five Mins To Underground Station   -Good Inner-City Transport Links  -    -Well Naturally-Lit  -   ",
+   "description": "",
    "firstSeen": "2026-11-01T22:28:38Z",
    "priceHistory": [
     [
