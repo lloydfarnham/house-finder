@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:34:56Z",
+ "generatedAt": "2026-12-27T19:46:13Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -58,12 +58,12 @@
   "Rightmove": {
    "ok": true,
    "found": 77,
-   "at": "2026-12-27T14:33:20Z"
+   "at": "2026-12-27T19:44:42Z"
   },
   "OnTheMarket": {
    "ok": true,
    "found": 332,
-   "at": "2026-12-27T14:34:56Z"
+   "at": "2026-12-27T19:46:10Z"
   }
  },
  "excluded": {
