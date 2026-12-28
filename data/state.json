@@ -1,7 +1,7 @@
 {
  "lastResults": {
   "rightmove": {
-   "at": "2026-12-27T19:44:42Z",
+   "at": "2026-12-28T17:46:02Z",
    "items": [
     {
      "key": "rm:96226404",
@@ -277,11 +277,11 @@
      "propertyType": "Flat",
      "lat": 51.52808,
      "lon": -0.01837,
-     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b2c51dab/93119172/8b2c51dab815238c518e4a3904bf0d01_max_476x317.jpeg",
+     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e8d3189/93119172/63e8d3189045a39d63f32ea0c3d9c4cd_max_476x317.jpeg",
      "images": [
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b2c51dab/93119172/8b2c51dab815238c518e4a3904bf0d01_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e8d3189/93119172/63e8d3189045a39d63f32ea0c3d9c4cd_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e9dfaae0/93119172/8e9dfaae0b7065b18fae6064d00cbe2c_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b2c51dab/93119172/8b2c51dab815238c518e4a3904bf0d01_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/33c9993c6/93119172/33c9993c691dd4e5819a31b8e3ccb4c7_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fcf8fe343/93119172/fcf8fe34372fdac0e211c3a78f2a4978_max_476x317.jpeg"
      ],
@@ -755,11 +755,11 @@
      "propertyType": "Flat",
      "lat": 51.53199,
      "lon": -0.10774,
-     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
+     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f1026115c/94049262/f1026115c714ccd583e56d931970edd5_max_476x317.jpeg",
      "images": [
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f1026115c/94049262/f1026115c714ccd583e56d931970edd5_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79f32f451/94049262/79f32f45185941806e40debd1af95426_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5278b1334/94049262/5278b133493c6e0ad2af4f62624e3a98_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d37fb83be/94049262/d37fb83bee84c58181424809a140eb3e_max_476x317.jpeg",
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/75cd5414f/94049262/75cd5414fad74430965595d36947a0fc_max_476x317.jpeg",
@@ -2544,7 +2544,7 @@
       "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7b39eb85e/96791097/7b39eb85ebba2405b8471f0e7e4f4fab_max_476x317.jpeg"
      ],
      "agent": "Settle",
-     "addedText": "Added yesterday",
+     "addedText": "Added on 26/12/2026",
      "firstVisible": "2026-12-26T15:25:56Z",
      "summary": "A Well Presented and Conveniently Located First Floor Flat with Private Garden. The spacious living room welcomes you with generously proportioned space with neutral tones that create a serene ambiance. Large bay windows flood the space with natural light, creating a warm and inviting atmosph...",
      "availableText": "2027-02-05T00:00:00Z",
@@ -3296,72 +3296,6 @@
      ]
     },
     {
-     "key": "rm:96290319",
-     "source": "rightmove",
-     "sourceId": "96290319",
-     "url": "https://www.rightmove.co.uk/properties/96290319",
-     "title": "2 bedroom flat",
-     "address": "Hermitage Court, London, E18",
-     "pricePcm": 1900,
-     "priceText": "£1,900 pcm",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.585068,
-     "lon": 0.02227,
-     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3c55edecc/96290319/3c55edecc81b50f31ea21e1b3bd3826c_max_476x317.jpeg",
-     "images": [
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3c55edecc/96290319/3c55edecc81b50f31ea21e1b3bd3826c_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8a77ab1f9/96290319/8a77ab1f9c4a50ded460b8d8ee665332_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7351f42df/96290319/7351f42dfbd2ec7eda2ec1465ee07c71_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fc13b4f07/96290319/fc13b4f07dae8d917b82f8e548c242ea_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bbb468255/96290319/bbb46825565c91d180e19c23ea6b5f16_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8f7ed9d0b/96290319/8f7ed9d0b3f9d449374d1a8736a95ff9_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ccf88d733/96290319/ccf88d73388aee0cab65c3a016d1d63f_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4364d29fb/96290319/4364d29fb04e4ec7a81bcc82c61ae6e7_max_476x317.jpeg",
-      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/93117c964/96290319/93117c9649fdbb8c76861cebbbd720a2_max_476x317.jpeg"
-     ],
-     "agent": "OpenRent",
-     "addedText": "Added on 09/12/2026",
-     "firstVisible": "2026-12-09T11:10:08Z",
-     "summary": "We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location. Available to move in from 04 December 2026, this property benefits from available parking, and garden access.... ** Property Reference: 3120912 **",
-     "availableText": "2026-12-04T00:00:00Z",
-     "features": [
-      "No Agent Fees",
-      "Property Reference Number: 3120912"
-     ],
-     "letAgreed": false,
-     "searchedStation": "Snaresbrook",
-     "station": {
-      "name": "Snaresbrook",
-      "lines": [
-       "Central"
-      ],
-      "mode": "tube",
-      "walkMins": 8,
-      "distanceM": 477
-     },
-     "tube": {
-      "name": "Snaresbrook",
-      "lines": [
-       "Central"
-      ],
-      "walkMins": 8
-     },
-     "area": "Wanstead",
-     "tier": 2,
-     "cycleMins": 52,
-     "availability": {
-      "kind": "date",
-      "date": "2026-12-04",
-      "flag": "early",
-      "text": "Available 4 Dec 2026"
-     },
-     "tags": [
-      "Garden"
-     ]
-    },
-    {
      "key": "rm:96444249",
      "source": "rightmove",
      "sourceId": "96444249",
@@ -3629,6 +3563,116 @@
       "Bathroom with Jacuzzi bath",
       "Communal parking",
       "Close to Epping Forest and station"
+     ],
+     "letAgreed": false,
+     "searchedStation": "Snaresbrook"
+    },
+    {
+     "key": "rm:96290319",
+     "source": "rightmove",
+     "sourceId": "96290319",
+     "url": "https://www.rightmove.co.uk/properties/96290319",
+     "title": "2 bedroom flat",
+     "address": "Hermitage Court, London, E18",
+     "pricePcm": 1800,
+     "priceText": "£1,800 pcm",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.585068,
+     "lon": 0.02227,
+     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3c55edecc/96290319/3c55edecc81b50f31ea21e1b3bd3826c_max_476x317.jpeg",
+     "images": [
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3c55edecc/96290319/3c55edecc81b50f31ea21e1b3bd3826c_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8a77ab1f9/96290319/8a77ab1f9c4a50ded460b8d8ee665332_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7351f42df/96290319/7351f42dfbd2ec7eda2ec1465ee07c71_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fc13b4f07/96290319/fc13b4f07dae8d917b82f8e548c242ea_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bbb468255/96290319/bbb46825565c91d180e19c23ea6b5f16_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8f7ed9d0b/96290319/8f7ed9d0b3f9d449374d1a8736a95ff9_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ccf88d733/96290319/ccf88d73388aee0cab65c3a016d1d63f_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4364d29fb/96290319/4364d29fb04e4ec7a81bcc82c61ae6e7_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/93117c964/96290319/93117c9649fdbb8c76861cebbbd720a2_max_476x317.jpeg"
+     ],
+     "agent": "OpenRent",
+     "addedText": "Reduced today",
+     "firstVisible": "2026-12-09T11:10:08Z",
+     "summary": "We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location. Available to move in from 03 January 2027, this property benefits from available parking, and garden access.... ** Property Reference: 3120912 **",
+     "availableText": "2027-01-03T00:00:00Z",
+     "features": [
+      "No Agent Fees",
+      "Property Reference Number: 3120912"
+     ],
+     "letAgreed": false,
+     "searchedStation": "Snaresbrook",
+     "station": {
+      "name": "Snaresbrook",
+      "lines": [
+       "Central"
+      ],
+      "mode": "tube",
+      "walkMins": 8,
+      "distanceM": 477
+     },
+     "tube": {
+      "name": "Snaresbrook",
+      "lines": [
+       "Central"
+      ],
+      "walkMins": 8
+     },
+     "area": "Wanstead",
+     "tier": 2,
+     "cycleMins": 52,
+     "availability": {
+      "kind": "date",
+      "date": "2027-01-03",
+      "flag": "ok",
+      "text": "Available 3 Jan 2027"
+     },
+     "tags": [
+      "Garden"
+     ]
+    },
+    {
+     "key": "rm:96805164",
+     "source": "rightmove",
+     "sourceId": "96805164",
+     "url": "https://www.rightmove.co.uk/properties/96805164",
+     "title": "2 bedroom flat",
+     "address": "South Woodford",
+     "pricePcm": 2000,
+     "priceText": "£2,000 pcm",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.586944,
+     "lon": 0.022424,
+     "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5dacc16d9/96805164/5dacc16d9c744b64ed1f2321db7b37aa_max_476x317.jpeg",
+     "images": [
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5dacc16d9/96805164/5dacc16d9c744b64ed1f2321db7b37aa_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e62e7571b/96805164/e62e7571bc0bec6e13999593e1ab821f_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/390331d6e/96805164/390331d6e4823ad8a717fdb94372d3fb_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/91d23c930/96805164/91d23c930580c85e9ad8ee2ac2d94297_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fc9dd7705/96805164/fc9dd7705d2509ca02514d6054fe469c_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/852d74f11/96805164/852d74f11b8845193f249a2245d8d465_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ce78f25c4/96805164/ce78f25c4722a53c6ee99a69b1e91235_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/986e35711/96805164/986e35711c59a0d097b5a31d955e8df7_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/953eec42c/96805164/953eec42c9ded6b8075b3b8fba81ebf1_max_476x317.jpeg",
+      "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3cc654386/96805164/3cc654386c5f9accc19285157165c659_max_476x317.jpeg"
+     ],
+     "agent": "Peter Andrews",
+     "addedText": "Added today",
+     "firstVisible": "2026-12-28T10:41:52Z",
+     "summary": "TWO BEDROOM UNFURNISHED apartment situated in a prestigious development conveniently located for local shops and transport facilities. 21ft LOUNGE, MODERN FITTED KITCHEN & SHOWER ROOM. Lift to all floors. Communal grounds and parking. AVAILABLE IMMEDIATELY!",
+     "availableText": null,
+     "features": [
+      "PRESTIGIOUS DEVELOPMENT",
+      "2 BEDROOMS",
+      "FITTED KITCHEN",
+      "21FT LOUNGE",
+      "EXCELLENT LOCATION",
+      "COMMUNAL PARKING",
+      "LIFT TO ALL FLOORS"
      ],
      "letAgreed": false,
      "searchedStation": "Snaresbrook"
@@ -4803,7 +4847,7 @@
    ]
   },
   "onthemarket": {
-   "at": "2026-12-27T19:46:10Z",
+   "at": "2026-12-28T17:47:39Z",
    "items": [
     {
      "key": "otm:20330731",
@@ -4819,11 +4863,11 @@
      "propertyType": "Flat",
      "lat": 51.528165,
      "lon": -0.018315,
-     "image": "https://media.onthemarket.com/properties/20330731/1645102682/image-0-480x320.jpg",
+     "image": "https://media.onthemarket.com/properties/20330731/1645849406/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20330731/1645102682/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20330731/1645102682/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20330731/1645102682/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20330731/1645849406/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20330731/1645849406/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20330731/1645849406/image-2-480x320.jpg",
       "https://media.onthemarket.com/properties/20330731/1644122117/image-3-480x320.jpg",
       "https://media.onthemarket.com/properties/20330731/1644122117/image-4-480x320.jpg"
      ],
@@ -6715,7 +6759,7 @@
       "https://media.onthemarket.com/properties/20994194/1667916658/image-4-480x320.jpg"
      ],
      "agent": "Birchills - Leytonstone",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -6828,7 +6872,7 @@
       "https://media.onthemarket.com/properties/21039555/1669567137/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
-     "addedText": "Added yesterday",
+     "addedText": "Added < 7 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -7020,10 +7064,10 @@
      "searchedStation": "Bromley-by-Bow"
     },
     {
-     "key": "otm:21023937",
+     "key": "otm:21044151",
      "source": "onthemarket",
-     "sourceId": "21023937",
-     "url": "https://www.onthemarket.com/details/21023937/",
+     "sourceId": "21044151",
+     "url": "https://www.onthemarket.com/details/21044151/",
      "title": "2 bedroom apartment to rent",
      "address": "Ingal Road, London, E13",
      "pricePcm": 1850,
@@ -7033,16 +7077,16 @@
      "propertyType": "Apartment",
      "lat": 51.520048,
      "lon": 0.019835,
-     "image": "https://media.onthemarket.com/properties/21023937/1669160169/image-0-480x320.jpg",
+     "image": "https://media.onthemarket.com/properties/21044151/1669769084/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/21023937/1669160169/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/21023937/1669160169/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/21023937/1669190697/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/21023937/1669190697/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/21023937/1669190697/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/21044151/1669769084/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/21044151/1669769084/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/21044151/1669769084/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/21044151/1669769084/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/21044151/1669769084/image-4-480x320.jpg"
      ],
      "agent": "Claremont Estates - Aldgate",
-     "addedText": "Added < 7 days",
+     "addedText": "Added today",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -7145,11 +7189,11 @@
      "propertyType": "Flat",
      "lat": 51.532058,
      "lon": -0.107583,
-     "image": "https://media.onthemarket.com/properties/20498563/1650418126/image-0-480x320.jpg",
+     "image": "https://media.onthemarket.com/properties/20498563/1650418136/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20498563/1650418126/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20498563/1650418126/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20498563/1650418126/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20498563/1650418136/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20498563/1650418136/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20498563/1650418136/image-2-480x320.jpg",
       "https://media.onthemarket.com/properties/20498563/1650418136/image-3-480x320.jpg",
       "https://media.onthemarket.com/properties/20498563/1650418136/image-4-480x320.jpg"
      ],
@@ -7381,7 +7425,7 @@
       "https://media.onthemarket.com/properties/20950456/1665346724/image-4-480x320.jpeg"
      ],
      "agent": "Anthea Lettings - Highbury",
-     "addedText": "Added < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -7502,7 +7546,7 @@
       "https://media.onthemarket.com/properties/21003882/1667935438/image-4-480x320.jpeg"
      ],
      "agent": "Homebear - Islington",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -7856,6 +7900,72 @@
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Highbury & Islington"
+    },
+    {
+     "key": "otm:21043319",
+     "source": "onthemarket",
+     "sourceId": "21043319",
+     "url": "https://www.onthemarket.com/details/21043319/",
+     "title": "2 bedroom flat to rent",
+     "address": "Green Lanes, London, N4",
+     "pricePcm": 1950,
+     "priceText": "£1,950",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.579741,
+     "lon": -0.099469,
+     "image": "https://media.onthemarket.com/properties/21043319/1669705980/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/21043319/1669705980/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/21043319/1669705980/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/21043319/1669705980/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/21043319/1669705980/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/21043319/1669705980/image-4-480x320.jpg"
+     ],
+     "agent": "OpenRent - UK",
+     "addedText": "Added today",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Highbury & Islington",
+     "features": [
+      "No Agent Fees",
+      "Property Reference Number: 3156228"
+     ]
+    },
+    {
+     "key": "otm:21043353",
+     "source": "onthemarket",
+     "sourceId": "21043353",
+     "url": "https://www.onthemarket.com/details/21043353/",
+     "title": "2 bedroom flat to rent",
+     "address": "Hornsey, London, N8",
+     "pricePcm": 1600,
+     "priceText": "£1,600",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.577386,
+     "lon": -0.111229,
+     "image": "https://media.onthemarket.com/properties/21043353/1669725142/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/21043353/1669725142/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/21043353/1669725142/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/21043353/1669725142/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/21043353/1669725142/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/21043353/1669725142/image-4-480x320.jpg"
+     ],
+     "agent": "OpenRent - UK",
+     "addedText": "Added today",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Highbury & Islington",
+     "features": [
+      "No Agent Fees",
+      "Students Can Enquire"
+     ]
     },
     {
      "key": "otm:18061043",
@@ -8329,7 +8439,7 @@
       "https://media.onthemarket.com/properties/20951792/1665445326/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
-     "addedText": "Added < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": "now",
      "letAgreed": false,
@@ -8425,174 +8535,6 @@
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Manor House"
-    },
-    {
-     "key": "otm:7472453",
-     "source": "onthemarket",
-     "sourceId": "7472453",
-     "url": "https://www.onthemarket.com/details/7472453/",
-     "title": "2 bedroom apartment to rent",
-     "address": "Warwick Road, London, N11",
-     "pricePcm": 1825,
-     "priceText": "£1,825",
-     "beds": 2,
-     "baths": null,
-     "propertyType": "Apartment",
-     "lat": 51.611022,
-     "lon": -0.125869,
-     "image": "https://media.onthemarket.com/properties/7472453/1663488138/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/7472453/1663488138/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/7472453/1667476744/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/7472453/1667476744/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/7472453/1667476744/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/7472453/1667476744/image-4-480x320.jpg"
-     ],
-     "agent": "Ellis & Co  - Bounds Green",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Wood Green",
-     "features": [
-      "753 sq ft floor area",
-      "Nearest station 0.3mi."
-     ]
-    },
-    {
-     "key": "otm:48810",
-     "source": "onthemarket",
-     "sourceId": "48810",
-     "url": "https://www.onthemarket.com/agents/branch/ellis-and-co-bounds-green/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Wood Green"
-    },
-    {
-     "key": "otm:18277016",
-     "source": "onthemarket",
-     "sourceId": "18277016",
-     "url": "https://www.onthemarket.com/details/18277016/",
-     "title": "2 bedroom flat to rent",
-     "address": "Clarence Road, Wood Green, N22",
-     "pricePcm": 1700,
-     "priceText": "£1,700",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.604954517263,
-     "lon": -0.119418567102,
-     "image": "https://media.onthemarket.com/properties/18277016/1663529150/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/18277016/1663529150/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/18277016/1663529150/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/18277016/1663529150/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/18277016/1663529150/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/18277016/1663529150/image-4-480x320.jpg"
-     ],
-     "agent": "Keller Williams Plus - Essex",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Wood Green",
-     "features": [
-      "Recently refurbished",
-      "Bright south-facing bay windows"
-     ]
-    },
-    {
-     "key": "otm:55105",
-     "source": "onthemarket",
-     "sourceId": "55105",
-     "url": "https://www.onthemarket.com/agents/branch/keller-williams-plus-essex/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Wood Green"
-    },
-    {
-     "key": "otm:13660633",
-     "source": "onthemarket",
-     "sourceId": "13660633",
-     "url": "https://www.onthemarket.com/details/13660633/",
-     "title": "2 bedroom house to rent",
-     "address": "Courtman Road, London",
-     "pricePcm": 1950,
-     "priceText": "£1,950",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "House",
-     "lat": 51.603526,
-     "lon": -0.090058,
-     "image": "https://media.onthemarket.com/properties/13660633/1663699269/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/13660633/1663699269/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/13660633/1663699269/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/13660633/1663699269/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/13660633/1663699269/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/13660633/1663699269/image-4-480x320.jpg"
-     ],
-     "agent": "Masons Property Services - Edmonton",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Wood Green",
-     "features": [
-      "House",
-      "Conservatory"
-     ]
-    },
-    {
-     "key": "otm:47913",
-     "source": "onthemarket",
-     "sourceId": "47913",
-     "url": "https://www.onthemarket.com/agents/branch/masons-property-services-edmonton/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Wood Green"
     },
     {
      "key": "otm:20758343",
@@ -8738,6 +8680,29 @@
      ]
     },
     {
+     "key": "otm:48810",
+     "source": "onthemarket",
+     "sourceId": "48810",
+     "url": "https://www.onthemarket.com/agents/branch/ellis-and-co-bounds-green/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Wood Green"
+    },
+    {
      "key": "otm:20949375",
      "source": "onthemarket",
      "sourceId": "20949375",
@@ -8793,7 +8758,7 @@
       "https://media.onthemarket.com/properties/20836116/1661362063/image-4-480x320.jpg"
      ],
      "agent": "Martyn Gerrard - Muswell Hill",
-     "addedText": "Reduced < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -9315,6 +9280,29 @@
      ]
     },
     {
+     "key": "otm:55105",
+     "source": "onthemarket",
+     "sourceId": "55105",
+     "url": "https://www.onthemarket.com/agents/branch/keller-williams-plus-essex/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Wood Green"
+    },
+    {
      "key": "otm:20819280",
      "source": "onthemarket",
      "sourceId": "20819280",
@@ -9426,7 +9414,7 @@
       "https://media.onthemarket.com/properties/20994214/1667917262/image-4-480x320.png"
      ],
      "agent": "RE/MAX Star - Ilford",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": "now",
      "letAgreed": false,
@@ -9513,7 +9501,7 @@
       "https://media.onthemarket.com/properties/21005030/1667952789/image-4-480x320.jpg"
      ],
      "agent": "Mays Management - Stamford Hill",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -9569,7 +9557,7 @@
       "https://media.onthemarket.com/properties/21005784/1667971733/image-4-480x320.png"
      ],
      "agent": "Mays Management - Stamford Hill",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -9730,6 +9718,149 @@
      "tags": [
       "Unfurnished"
      ]
+    },
+    {
+     "key": "otm:16828745",
+     "source": "onthemarket",
+     "sourceId": "16828745",
+     "url": "https://www.onthemarket.com/details/16828745/",
+     "title": "2 bedroom flat to rent",
+     "address": "Ewart Grove, London N22",
+     "pricePcm": 2000,
+     "priceText": "£2,000",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.600636,
+     "lon": -0.108156,
+     "image": "https://media.onthemarket.com/properties/16828745/1669755933/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/16828745/1669755933/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/16828745/1669755933/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/16828745/1669755933/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/16828745/1669755933/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/16828745/1669755933/image-4-480x320.jpg"
+     ],
+     "agent": "Platinum Estates - London",
+     "addedText": "Added today",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Wood Green",
+     "features": [
+      "592 sq ft floor area",
+      "Nearest station 0.2mi."
+     ],
+     "description": "Platinum Estates are pleased to present this 2 bedroom purpose built first floor flat in Wood Green, N22. The property comprises of a fitted kitchen, spacious reception room, two bedrooms and a bathroom. Close to Wood Green tube station and shopping centre.",
+     "station": {
+      "name": "Wood Green",
+      "lines": [
+       "Piccadilly"
+      ],
+      "mode": "tube",
+      "walkMins": 6,
+      "distanceM": 365
+     },
+     "tube": {
+      "name": "Wood Green",
+      "lines": [
+       "Piccadilly"
+      ],
+      "walkMins": 6
+     },
+     "area": "Wood Green",
+     "tier": 2,
+     "cycleMins": 34,
+     "availability": {
+      "kind": "unknown",
+      "date": null,
+      "flag": "unknown",
+      "text": null
+     },
+     "tags": [
+      "Separate lounge"
+     ]
+    },
+    {
+     "key": "otm:36797",
+     "source": "onthemarket",
+     "sourceId": "36797",
+     "url": "https://www.onthemarket.com/agents/branch/platinum-estates-london/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Wood Green"
+    },
+    {
+     "key": "otm:20350093",
+     "source": "onthemarket",
+     "sourceId": "20350093",
+     "url": "https://www.onthemarket.com/details/20350093/",
+     "title": "2 bedroom house to rent",
+     "address": "Wilbury Way, London, N18",
+     "pricePcm": 1900,
+     "priceText": "£1,900",
+     "beds": 2,
+     "baths": 2,
+     "propertyType": "House",
+     "lat": 51.61168,
+     "lon": -0.078811,
+     "image": "https://media.onthemarket.com/properties/20350093/1657480984/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20350093/1657480984/image-4-480x320.jpg"
+     ],
+     "agent": "Knights Residential - Edmonton",
+     "addedText": "Added > 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Wood Green",
+     "features": [
+      "Two bedrooms",
+      "Front reception room",
+      "Fitted kitchen",
+      "Private rear garden"
+     ]
+    },
+    {
+     "key": "otm:46732",
+     "source": "onthemarket",
+     "sourceId": "46732",
+     "url": "https://www.onthemarket.com/agents/branch/knights-residential-edmonton/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Wood Green"
     },
     {
      "key": "otm:20738117",
@@ -10000,7 +10131,7 @@
       "https://media.onthemarket.com/properties/20992940/1667871135/image-4-480x320.jpg"
      ],
      "agent": "Hunters - Tottenham",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": "now",
      "letAgreed": false,
@@ -10934,40 +11065,6 @@
      "searchedStation": "Tottenham Hale"
     },
     {
-     "key": "otm:20642281",
-     "source": "onthemarket",
-     "sourceId": "20642281",
-     "url": "https://www.onthemarket.com/details/20642281/",
-     "title": "3 bedroom flat to rent",
-     "address": "London, E10",
-     "pricePcm": 1850,
-     "priceText": "£1,850",
-     "beds": 3,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.574075,
-     "lon": 0.001158,
-     "image": "https://media.onthemarket.com/properties/20642281/1655117418/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20642281/1655117418/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20642281/1655117418/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20642281/1655117418/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20642281/1663138938/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20642281/1655117418/image-4-480x320.jpg"
-     ],
-     "agent": "Birchills - Leytonstone",
-     "addedText": "Reduced < 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Walthamstow Central",
-     "features": [
-      "First Floor Flat",
-      "3 Bedrooms",
-      "Study"
-     ]
-    },
-    {
      "key": "otm:20951396",
      "source": "onthemarket",
      "sourceId": "20951396",
@@ -10990,7 +11087,7 @@
       "https://media.onthemarket.com/properties/20951396/1665399990/image-4-480x320.jpg"
      ],
      "agent": "Portico - Leyton",
-     "addedText": "Added < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -11046,7 +11143,7 @@
       "https://media.onthemarket.com/properties/20952903/1665632395/image-4-480x320.jpg"
      ],
      "agent": "Foxtons - Walthamstow",
-     "addedText": "Added < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -11129,7 +11226,7 @@
       "https://media.onthemarket.com/properties/20766384/1661007045/image-4-480x320.jpg"
      ],
      "agent": "Foxtons - Walthamstow",
-     "addedText": "Reduced < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -11192,7 +11289,7 @@
       "https://media.onthemarket.com/properties/20953350/1665743129/image-4-480x320.jpg"
      ],
      "agent": "Churchill Estates - North Chingford",
-     "addedText": "Added < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -11248,7 +11345,7 @@
       "https://media.onthemarket.com/properties/11903970/1665687982/image-4-480x320.jpg"
      ],
      "agent": "Spencer Munson Property Services - South Woodford",
-     "addedText": "Added < 14 days",
+     "addedText": "Added > 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -12026,7 +12123,7 @@
       "https://media.onthemarket.com/properties/15701158/1667948838/image-4-480x320.jpg"
      ],
      "agent": "Property Masterz - Ilford",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -12059,7 +12156,7 @@
       "https://media.onthemarket.com/properties/21006497/1667985352/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -12092,7 +12189,7 @@
       "https://media.onthemarket.com/properties/21006510/1667985427/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -12301,43 +12398,108 @@
      "searchedStation": "Walthamstow Central"
     },
     {
-     "key": "otm:20812329",
+     "key": "otm:20799413",
      "source": "onthemarket",
-     "sourceId": "20812329",
-     "url": "https://www.onthemarket.com/details/20812329/",
+     "sourceId": "20799413",
+     "url": "https://www.onthemarket.com/details/20799413/",
      "title": "2 bedroom flat to rent",
-     "address": "Higham Hill Road, London",
+     "address": "Hermitage Court, London, E18",
+     "pricePcm": 1800,
+     "priceText": "£1,800",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.585069,
+     "lon": 0.022296,
+     "image": "https://media.onthemarket.com/properties/20799413/1660061783/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20799413/1660061783/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20799413/1662571740/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20799413/1662571740/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20799413/1662571740/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20799413/1662571740/image-4-480x320.jpg"
+     ],
+     "agent": "OpenRent - UK",
+     "addedText": "Reduced today",
+     "summary": "",
+     "availableText": "now",
+     "letAgreed": false,
+     "searchedStation": "Walthamstow Central",
+     "features": [
+      "No Agent Fees",
+      "Property Reference Number: 3120912"
+     ],
+     "description": "Property Reference: 3120912.  We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location.  Available to move in from 04 December 2026, this property benefits from available parking, and garden access. Property is offered unfurnished.  Viewing highly recommended. Contact OpenRent today for more details or to arrange a viewing!    Summary   Rent £1,900.00 per month (£438.46 per week) Deposit / Bond is £2,192.30  Maximum number of tenants is 4   Summary & Exclusions:  - Rent Amount: £1,900.00 per month (£438.46 per week) - Deposit / Bond: £2,192.30 - 2 Bedrooms - 1 Bathrooms - Property comes unfurnished - Available to move in from 25 December 2026 - Maximum number of tenants is 4 - No Students - Pets considered / by arrangement - No Smokers - Family Friendly - Bills not included - Property has parking - Property has garden access - EPC Rating: D     If calling, please quote reference: 3120912      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
+     "furnished": "Unfurnished",
+     "station": {
+      "name": "Snaresbrook",
+      "lines": [
+       "Central"
+      ],
+      "mode": "tube",
+      "walkMins": 8,
+      "distanceM": 477
+     },
+     "tube": {
+      "name": "Snaresbrook",
+      "lines": [
+       "Central"
+      ],
+      "walkMins": 8
+     },
+     "area": "Wanstead",
+     "tier": 2,
+     "cycleMins": 52,
+     "availability": {
+      "kind": "now",
+      "date": null,
+      "flag": "early",
+      "text": "Available now"
+     },
+     "tags": [
+      "Garden",
+      "Pets OK",
+      "Unfurnished"
+     ]
+    },
+    {
+     "key": "otm:21043841",
+     "source": "onthemarket",
+     "sourceId": "21043841",
+     "url": "https://www.onthemarket.com/details/21043841/",
+     "title": "2 bedroom flat to rent",
+     "address": "South Woodford",
      "pricePcm": 2000,
      "priceText": "£2,000",
      "beds": 2,
      "baths": 1,
      "propertyType": "Flat",
-     "lat": 51.59793,
-     "lon": -0.035871,
-     "image": "https://media.onthemarket.com/properties/20812329/1660457033/image-0-480x320.jpg",
+     "lat": 51.586944,
+     "lon": 0.022424,
+     "image": "https://media.onthemarket.com/properties/21043841/1669765848/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/20812329/1660457033/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20812329/1660457033/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20812329/1660457033/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20812329/1660457033/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20812329/1660457033/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/21043841/1669765848/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/21043841/1669765848/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/21043841/1669765848/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/21043841/1669765848/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/21043841/1669765848/image-4-480x320.jpg"
      ],
-     "agent": "Kings Group - Walthamstow",
-     "addedText": "Reduced < 7 days",
+     "agent": "Peter Andrews Residential Sales & Lettings - South Woodford",
+     "addedText": "Added today",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Walthamstow Central",
      "features": [
-      "754 sq ft floor area",
-      "Nearest station 0.8mi."
+      "Prestigious development",
+      "2 bedrooms"
      ]
     },
     {
-     "key": "otm:44263",
+     "key": "otm:47683",
      "source": "onthemarket",
-     "sourceId": "44263",
-     "url": "https://www.onthemarket.com/agents/branch/kings-group-walthamstow/",
+     "sourceId": "47683",
+     "url": "https://www.onthemarket.com/agents/branch/peter-andrews-residential-sales-and-lettings-south-woodford/",
      "title": "",
      "address": "",
      "pricePcm": null,
@@ -12355,6 +12517,72 @@
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Walthamstow Central"
+    },
+    {
+     "key": "otm:20877504",
+     "source": "onthemarket",
+     "sourceId": "20877504",
+     "url": "https://www.onthemarket.com/details/20877504/",
+     "title": "2 bedroom flat to rent",
+     "address": "Station Parade, High Road Leyton",
+     "pricePcm": 1700,
+     "priceText": "£1,700",
+     "beds": 2,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.5685,
+     "lon": -0.008746,
+     "image": "https://media.onthemarket.com/properties/20877504/1662929208/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20877504/1662929208/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20877504/1662929208/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20877504/1662929208/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20877504/1662929208/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20877504/1662929208/image-4-480x320.jpg"
+     ],
+     "agent": "Hammonds - Mile End",
+     "addedText": "Added > 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Walthamstow Central",
+     "features": [
+      "One min to the Leyton Midland Station",
+      "<10 Leyton Central Line",
+      "Ample space",
+      "Nice view"
+     ],
+     "description": "Welcome to this modern and spacious two-bedroom flat, ideally situated on Station Parade in the vibrant area of Leyton. With a generous 624 square feet of living space, this property offers a comfortable and inviting atmosphere, perfect for both individuals and small families.  Upon entering, you will find a well-proportioned reception room that serves as the heart of the home, providing ample space for relaxation and entertaining guests. The flat features two bright and airy bedrooms, each designed to maximise natural light and comfort. The modern bathroom is equipped with contemporary fixtures, ensuring a pleasant experience for daily routines.  The flat's modern design and layout make it an appealing choice for those seeking a stylish living space in a bustling neighbourhood. Leyton is known for its excellent transport links, local amenities, and a diverse community, making it a desirable location for city living.  This property is an excellent opportunity for anyone looking to rent a contemporary flat in a lively area. Don't miss the chance to make this lovely flat your new home.  ",
+     "furnished": "Furnished",
+     "station": {
+      "name": "Leyton Midland Road",
+      "lines": [
+       "Overground"
+      ],
+      "mode": "overground",
+      "walkMins": 2,
+      "distanceM": 143
+     },
+     "tube": {
+      "name": "Leytonstone",
+      "lines": [
+       "Central"
+      ],
+      "walkMins": 19
+     },
+     "area": "Leyton",
+     "tier": 2,
+     "cycleMins": 41,
+     "availability": {
+      "kind": "unknown",
+      "date": null,
+      "flag": "unknown",
+      "text": null
+     },
+     "tags": [
+      "Separate lounge",
+      "Furnished"
+     ]
     },
     {
      "key": "otm:20957227",
@@ -12882,6 +13110,71 @@
      "searchedStation": "Leyton"
     },
     {
+     "key": "otm:20394794",
+     "source": "onthemarket",
+     "sourceId": "20394794",
+     "url": "https://www.onthemarket.com/details/20394794/",
+     "title": "3 bedroom flat to rent",
+     "address": "Station Parade, High Road Leyton, London",
+     "pricePcm": 1900,
+     "priceText": "£1,900",
+     "beds": 3,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.5685,
+     "lon": -0.008746,
+     "image": "https://media.onthemarket.com/properties/20394794/1646559312/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20394794/1646559312/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20394794/1646559312/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20394794/1646559312/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20394794/1646559312/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20394794/1646559312/image-4-480x320.jpg"
+     ],
+     "agent": "Hammonds - Mile End",
+     "addedText": "Added > 14 days",
+     "summary": "",
+     "availableText": "now",
+     "letAgreed": false,
+     "searchedStation": "Leyton",
+     "features": [
+      "3 Double Bedrooms",
+      "Fitted appliances",
+      "Amenities nearby",
+      "Excellent Transport Links"
+     ],
+     "description": "*VIDEO AVAILABLE ON REQUEST*  Hammonds are delighted to present this modern and airy three-bed apartment. This third-floor property, with no lift, boasts three spacious bedrooms, is well-naturally lit throughout, and comes unfurnished.  Reside here and benefit from the close proximity to Leyton Underground, plentiful local amenities, chain and independent eateries and outlets in the immediate and broader vicinity, a stunning and spacious three bed property at a highly reasonable price and good links into the city.   -Three Bedrooms  -    -Light And Airy Space  -    -Fitted Kitchen  - -Unfurnished Property With White Goods   -Five Mins To Underground Station   -Good Inner-City Transport Links  -    -Well Naturally-Lit  -   ",
+     "furnished": "Unfurnished",
+     "station": {
+      "name": "Leyton Midland Road",
+      "lines": [
+       "Overground"
+      ],
+      "mode": "overground",
+      "walkMins": 2,
+      "distanceM": 143
+     },
+     "tube": {
+      "name": "Leytonstone",
+      "lines": [
+       "Central"
+      ],
+      "walkMins": 19
+     },
+     "area": "Leyton",
+     "tier": 2,
+     "cycleMins": 41,
+     "availability": {
+      "kind": "now",
+      "date": null,
+      "flag": "early",
+      "text": "Available now"
+     },
+     "tags": [
+      "Unfurnished"
+     ]
+    },
+    {
      "key": "otm:20889717",
      "source": "onthemarket",
      "sourceId": "20889717",
@@ -12949,62 +13242,6 @@
      ]
     },
     {
-     "key": "otm:20719087",
-     "source": "onthemarket",
-     "sourceId": "20719087",
-     "url": "https://www.onthemarket.com/details/20719087/",
-     "title": "2 bedroom flat to rent",
-     "address": "London E7",
-     "pricePcm": 1750,
-     "priceText": "£1,750",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.5472836,
-     "lon": 0.0253386,
-     "image": "https://media.onthemarket.com/properties/20719087/1666874767/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20719087/1666874767/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20719087/1662823610/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20719087/1662823610/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20719087/1662823610/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20719087/1657491093/image-4-480x320.jpg"
-     ],
-     "agent": "Skylord Estates - Ilford",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Leytonstone",
-     "features": [
-      "484 sq ft floor area",
-      "Nearest station 0.2mi."
-     ]
-    },
-    {
-     "key": "otm:45990",
-     "source": "onthemarket",
-     "sourceId": "45990",
-     "url": "https://www.onthemarket.com/agents/branch/skylord-estates-ilford/",
-     "title": "",
-     "address": "",
-     "pricePcm": null,
-     "priceText": "",
-     "beds": null,
-     "baths": null,
-     "propertyType": "",
-     "lat": null,
-     "lon": null,
-     "image": null,
-     "images": [],
-     "agent": "",
-     "addedText": "",
-     "summary": "",
-     "availableText": null,
-     "letAgreed": false,
-     "searchedStation": "Leytonstone"
-    },
-    {
      "key": "otm:20901844",
      "source": "onthemarket",
      "sourceId": "20901844",
@@ -13063,6 +13300,40 @@
      "searchedStation": "Leytonstone"
     },
     {
+     "key": "otm:20642281",
+     "source": "onthemarket",
+     "sourceId": "20642281",
+     "url": "https://www.onthemarket.com/details/20642281/",
+     "title": "3 bedroom flat to rent",
+     "address": "London, E10",
+     "pricePcm": 1850,
+     "priceText": "£1,850",
+     "beds": 3,
+     "baths": 1,
+     "propertyType": "Flat",
+     "lat": 51.574075,
+     "lon": 0.001158,
+     "image": "https://media.onthemarket.com/properties/20642281/1655117418/image-0-480x320.jpg",
+     "images": [
+      "https://media.onthemarket.com/properties/20642281/1655117418/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20642281/1655117418/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20642281/1655117418/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20642281/1663138938/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20642281/1655117418/image-4-480x320.jpg"
+     ],
+     "agent": "Birchills - Leytonstone",
+     "addedText": "Added > 14 days",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Leytonstone",
+     "features": [
+      "First Floor Flat",
+      "3 Bedrooms",
+      "Study"
+     ]
+    },
+    {
      "key": "otm:21006850",
      "source": "onthemarket",
      "sourceId": "21006850",
@@ -13085,7 +13356,7 @@
       "https://media.onthemarket.com/properties/21006850/1668003727/image-4-480x320.jpeg"
      ],
      "agent": "Swiss Estates - Docklands",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -13429,6 +13700,29 @@
      ]
     },
     {
+     "key": "otm:45990",
+     "source": "onthemarket",
+     "sourceId": "45990",
+     "url": "https://www.onthemarket.com/agents/branch/skylord-estates-ilford/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Wanstead"
+    },
+    {
      "key": "otm:20991150",
      "source": "onthemarket",
      "sourceId": "20991150",
@@ -13517,7 +13811,7 @@
       "https://media.onthemarket.com/properties/20964561/1668409197/image-4-480x320.jpg"
      ],
      "agent": "Iglu - South Woodford",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -13573,7 +13867,7 @@
       "https://media.onthemarket.com/properties/20980381/1666851189/image-4-480x320.jpg"
      ],
      "agent": "Alex Crown Lettings And Estate Agents - Archway",
-     "addedText": "Reduced < 7 days",
+     "addedText": "Reduced < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -13629,7 +13923,7 @@
       "https://media.onthemarket.com/properties/21006776/1667998422/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -13871,39 +14165,62 @@
      ]
     },
     {
-     "key": "otm:4265723",
+     "key": "otm:20967606",
      "source": "onthemarket",
-     "sourceId": "4265723",
-     "url": "https://www.onthemarket.com/details/4265723/",
+     "sourceId": "20967606",
+     "url": "https://www.onthemarket.com/details/20967606/",
      "title": "2 bedroom flat to rent",
-     "address": "Albany Road, London",
-     "pricePcm": 1700,
-     "priceText": "£1,700",
+     "address": "Gordon Road, London, E18",
+     "pricePcm": 1800,
+     "priceText": "£1,800",
      "beds": 2,
      "baths": 1,
      "propertyType": "Flat",
-     "lat": 51.55061485,
-     "lon": 0.0436905,
-     "image": "https://media.onthemarket.com/properties/4265723/1666887749/image-0-480x320.jpg",
+     "lat": 51.5978124,
+     "lon": 0.0347459,
+     "image": "https://media.onthemarket.com/properties/20967606/1666275128/image-0-480x320.jpg",
      "images": [
-      "https://media.onthemarket.com/properties/4265723/1666887749/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/4265723/1666887749/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/4265723/1663530963/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/4265723/1663530963/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/4265723/1663530963/image-4-480x320.jpg"
+      "https://media.onthemarket.com/properties/20967606/1666275128/image-0-480x320.jpg",
+      "https://media.onthemarket.com/properties/20967606/1666275128/image-1-480x320.jpg",
+      "https://media.onthemarket.com/properties/20967606/1666275128/image-2-480x320.jpg",
+      "https://media.onthemarket.com/properties/20967606/1666275128/image-3-480x320.jpg",
+      "https://media.onthemarket.com/properties/20967606/1666275128/image-4-480x320.jpg"
      ],
-     "agent": "haart Estate Agents - Stratford",
-     "addedText": "Added > 14 days",
+     "agent": "Abode - Woodford Green",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
      "searchedStation": "Wanstead",
      "features": [
-      "Private terraced area",
-      "Separate modern kitchen",
-      "Spacious modern bathroom",
-      "Great location"
+      "First Floor",
+      "Two Bedroom",
+      "Double Glazing",
+      "Balcony"
      ]
+    },
+    {
+     "key": "otm:25967",
+     "source": "onthemarket",
+     "sourceId": "25967",
+     "url": "https://www.onthemarket.com/agents/branch/abode-woodford-green/",
+     "title": "",
+     "address": "",
+     "pricePcm": null,
+     "priceText": "",
+     "beds": null,
+     "baths": null,
+     "propertyType": "",
+     "lat": null,
+     "lon": null,
+     "image": null,
+     "images": [],
+     "agent": "",
+     "addedText": "",
+     "summary": "",
+     "availableText": null,
+     "letAgreed": false,
+     "searchedStation": "Wanstead"
     },
     {
      "key": "otm:12714122",
@@ -14330,71 +14647,6 @@
       "Garden",
       "Separate lounge",
       "Furnished"
-     ]
-    },
-    {
-     "key": "otm:20799413",
-     "source": "onthemarket",
-     "sourceId": "20799413",
-     "url": "https://www.onthemarket.com/details/20799413/",
-     "title": "2 bedroom flat to rent",
-     "address": "Hermitage Court, London, E18",
-     "pricePcm": 1900,
-     "priceText": "£1,900",
-     "beds": 2,
-     "baths": 1,
-     "propertyType": "Flat",
-     "lat": 51.585069,
-     "lon": 0.022296,
-     "image": "https://media.onthemarket.com/properties/20799413/1660061783/image-0-480x320.jpg",
-     "images": [
-      "https://media.onthemarket.com/properties/20799413/1660061783/image-0-480x320.jpg",
-      "https://media.onthemarket.com/properties/20799413/1662571740/image-1-480x320.jpg",
-      "https://media.onthemarket.com/properties/20799413/1662571740/image-2-480x320.jpg",
-      "https://media.onthemarket.com/properties/20799413/1662571740/image-3-480x320.jpg",
-      "https://media.onthemarket.com/properties/20799413/1662571740/image-4-480x320.jpg"
-     ],
-     "agent": "OpenRent - UK",
-     "addedText": "Added > 14 days",
-     "summary": "",
-     "availableText": "now",
-     "letAgreed": false,
-     "searchedStation": "Snaresbrook",
-     "features": [
-      "No Agent Fees",
-      "Property Reference Number: 3120912"
-     ],
-     "description": "Property Reference: 3120912.  We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location.  Available to move in from 04 December 2026, this property benefits from available parking, and garden access. Property is offered unfurnished.  Viewing highly recommended. Contact OpenRent today for more details or to arrange a viewing!    Summary   Rent £1,900.00 per month (£438.46 per week) Deposit / Bond is £2,192.30  Maximum number of tenants is 4   Summary & Exclusions:  - Rent Amount: £1,900.00 per month (£438.46 per week) - Deposit / Bond: £2,192.30 - 2 Bedrooms - 1 Bathrooms - Property comes unfurnished - Available to move in from 25 December 2026 - Maximum number of tenants is 4 - No Students - Pets considered / by arrangement - No Smokers - Family Friendly - Bills not included - Property has parking - Property has garden access - EPC Rating: D     If calling, please quote reference: 3120912      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have moved in. With OpenRent there are no administration fees to pay.    ",
-     "furnished": "Unfurnished",
-     "station": {
-      "name": "Snaresbrook",
-      "lines": [
-       "Central"
-      ],
-      "mode": "tube",
-      "walkMins": 8,
-      "distanceM": 477
-     },
-     "tube": {
-      "name": "Snaresbrook",
-      "lines": [
-       "Central"
-      ],
-      "walkMins": 8
-     },
-     "area": "Wanstead",
-     "tier": 2,
-     "cycleMins": 52,
-     "availability": {
-      "kind": "now",
-      "date": null,
-      "flag": "early",
-      "text": "Available now"
-     },
-     "tags": [
-      "Garden",
-      "Pets OK",
-      "Unfurnished"
      ]
     },
     {
@@ -15242,7 +15494,7 @@
       "https://media.onthemarket.com/properties/21006539/1667985519/image-4-480x320.jpg"
      ],
      "agent": "OpenRent - UK",
-     "addedText": "Added < 7 days",
+     "addedText": "Added < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -15533,7 +15785,7 @@
       "https://media.onthemarket.com/properties/17772730/1661012379/image-3-480x320.jpg"
      ],
      "agent": "Kinleigh Folkard & Hayward - West Hampstead Lettings",
-     "addedText": "Reduced < 7 days",
+     "addedText": "Reduced < 14 days",
      "summary": "",
      "availableText": null,
      "letAgreed": false,
@@ -15852,7 +16104,7 @@
      "summary": "",
      "availableText": null,
      "letAgreed": false,
-     "searchedStation": "Stoke Newington",
+     "searchedStation": "Clapton",
      "features": [
       "No Agent Fees",
       "Students Can Enquire"
@@ -16941,7 +17193,7 @@
     "Separate Kitchen"
    ],
    "furnished": "Unfurnished",
-   "_at": "2026-12-22T15:02:45Z"
+   "_at": "2026-12-28T17:47:44Z"
   },
   "otm:20565120": {
    "description": "Welcome to this charming flat located on Morley Road in the vibrant area of Leyton, London, E10. This spacious property boasts three well-proportioned bedrooms, making it an ideal choice for families. The flat features a comfortable reception room, perfect for relaxation or entertaining guests.  The property includes a three-piece bathroom, ensuring convenience for all residents. One of the highlights of this flat is the lovely garden, providing a delightful outdoor space to enjoy fresh air and sunshine.   Situated in a good location, this flat benefits from excellent transport links, making commuting to central London and beyond a breeze. The area is well-served by local amenities, ensuring that all your daily needs are within easy reach.  The flat will soon be enhanced with new carpets and fresh paint in the bedrooms, adding a touch of modernity and comfort to your living environment. This unfurnished property offers you the opportunity to personalise the space to your taste and style. ___________________________________________________________________________________  Tenancies Signed on or after 1st June 2019 Holding deposit - 1 week's rent Security deposit - 5 week's rent (rent of £50,000 or over per annum - 6 week's rent) Unpaid rent - 3% above Bank of England base rate from Rent Due Date after 14 days in arrears. Lost keys - Cost of replacement key or other security device/lock replacement/locksmith. £15/hour (inc. VAT) for extra costs incurred in time taken to replace keys. Variation of contract - £50 (inc. VAT) per variation Change of sharer - £50 (inc. VAT) per replacement tenant Early termination - Landlord's costs in re-letting the property as well as rent due until start date of replacement tenancy. Costs to be no more than the maximum amount of rent outstanding on the tenancy.  RICS Client Money Protection Scheme R006768 The Property Ombudsman redress scheme R719  ",
@@ -18040,7 +18292,7 @@
     "Secure Fob Entry"
    ],
    "furnished": "Furnished",
-   "_at": "2026-12-24T14:53:33Z"
+   "_at": "2026-12-28T17:47:39Z"
   },
   "otm:20659751": {
    "availableText": "now",
@@ -18887,12 +19139,12 @@
    "_at": "2026-12-27T19:46:13Z"
   },
   "rm:96695613": {
-   "_at": "2026-12-24T14:53:33Z"
+   "_at": "2026-12-28T17:47:39Z"
   },
   "otm:21024158": {
    "description": " Palmer Estates are very pleased to bring this very spacious two-bedroom flat to the market for rent on a sole agency basis, with a spacious lounge, separate kitchen/diner, and ample storage. Available end of Jan 2027!  Located within walking distance of the amenities of Seven Sisters Station. It is also close to the popular open green spaces of Downhills Park.  Security Deposit: £2100 ",
    "furnished": "Part furnished",
-   "_at": "2026-12-24T14:53:36Z"
+   "_at": "2026-12-28T17:47:43Z"
   },
   "otm:21028748": {
    "availableText": "now",
@@ -18904,6 +19156,10 @@
    ],
    "furnished": "Unfurnished",
    "_at": "2026-12-26T14:12:17Z"
+  },
+  "otm:16828745": {
+   "description": "Platinum Estates are pleased to present this 2 bedroom purpose built first floor flat in Wood Green, N22. The property comprises of a fitted kitchen, spacious reception room, two bedrooms and a bathroom. Close to Wood Green tube station and shopping centre.",
+   "_at": "2026-12-28T17:47:41Z"
   }
  },
  "aliases": {
@@ -19327,7 +19583,8 @@
   "otm:21024158": "otm:21024158",
   "rm:96777303": "rm:95005338",
   "rm:96759201": "rm:94418868",
-  "otm:21028748": "otm:21028748"
+  "otm:21028748": "otm:21028748",
+  "otm:16828745": "otm:16828745"
  },
  "groups": {
   "rm:94910721": {
@@ -19483,7 +19740,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:94789998": {
    "firstSeen": "2026-11-01T21:19:13Z",
@@ -19546,7 +19803,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:93937143": {
    "firstSeen": "2026-11-01T21:19:13Z",
@@ -19913,7 +20170,7 @@
      1500
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:94553520": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20042,7 +20299,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:94588494": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20334,7 +20591,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:94732923": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20435,7 +20692,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:94378821": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20657,7 +20914,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:17128456": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20667,7 +20924,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20365794": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20696,7 +20953,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20575470": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20765,7 +21022,7 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20388898": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -20775,7 +21032,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20290981": {
    "firstSeen": "2026-11-01T22:28:38Z",
@@ -21436,7 +21693,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95405691": {
    "firstSeen": "2026-11-12T16:02:30Z",
@@ -21682,7 +21939,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95621361": {
    "firstSeen": "2026-11-18T16:30:38Z",
@@ -21744,7 +22001,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95652831": {
    "firstSeen": "2026-11-19T16:37:07Z",
@@ -21787,7 +22044,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20787555": {
    "firstSeen": "2026-11-19T16:37:07Z",
@@ -21797,7 +22054,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20782780": {
    "firstSeen": "2026-11-19T16:37:07Z",
@@ -21837,7 +22094,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95696127": {
    "firstSeen": "2026-11-20T16:10:40Z",
@@ -21939,7 +22196,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20799413": {
    "firstSeen": "2026-11-22T15:20:42Z",
@@ -21951,9 +22208,13 @@
     [
      "2026-12-05T16:24:50Z",
      1900
+    ],
+    [
+     "2026-12-28T17:47:44Z",
+     1800
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:94863036": {
    "firstSeen": "2026-11-23T19:18:56Z",
@@ -21974,7 +22235,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95453799": {
    "firstSeen": "2026-11-23T19:18:56Z",
@@ -22000,7 +22261,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95734941": {
    "firstSeen": "2026-11-23T19:18:56Z",
@@ -22032,7 +22293,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95795775": {
    "firstSeen": "2026-11-24T18:56:57Z",
@@ -22057,7 +22318,7 @@
      1650
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95844990": {
    "firstSeen": "2026-11-25T18:02:20Z",
@@ -22078,7 +22339,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95826750": {
    "firstSeen": "2026-11-25T18:02:20Z",
@@ -22103,7 +22364,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20817790": {
    "firstSeen": "2026-11-25T18:02:20Z",
@@ -22124,7 +22385,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:94961985": {
    "firstSeen": "2026-11-26T17:47:05Z",
@@ -22156,7 +22417,7 @@
      1750
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95869506": {
    "firstSeen": "2026-11-26T17:47:05Z",
@@ -22269,7 +22530,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95816226": {
    "firstSeen": "2026-12-03T09:04:48Z",
@@ -22301,7 +22562,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:7170148": {
    "firstSeen": "2026-12-03T09:04:48Z",
@@ -22344,7 +22605,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95648094": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22376,7 +22637,7 @@
      1646
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96154164": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22401,7 +22662,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95009727": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22411,7 +22672,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:19838290": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22421,7 +22682,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20871079": {
    "firstSeen": "2026-12-04T15:58:40Z",
@@ -22431,7 +22692,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96168459": {
    "firstSeen": "2026-12-05T16:24:50Z",
@@ -22485,7 +22746,7 @@
      1999
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96214299": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22495,7 +22756,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95890623": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22527,7 +22788,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96198189": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22537,7 +22798,7 @@
      1700
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20880328": {
    "firstSeen": "2026-12-08T19:36:31Z",
@@ -22558,7 +22819,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96450846": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22568,7 +22829,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96525432": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22578,7 +22839,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96340146": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22588,7 +22849,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96434700": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22598,7 +22859,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96477924": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22634,7 +22895,7 @@
      1875
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96491316": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22666,7 +22927,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95892267": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22676,7 +22937,7 @@
      1950
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96506157": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22686,7 +22947,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96291513": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22696,7 +22957,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96445026": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22706,7 +22967,7 @@
      1650
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:95533221": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22716,7 +22977,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20907932": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22726,7 +22987,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20778207": {
    "firstSeen": "2026-12-16T18:03:11Z",
@@ -22780,7 +23041,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:19834612": {
    "firstSeen": "2026-12-17T14:22:08Z",
@@ -22790,7 +23051,7 @@
      1675
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96562440": {
    "firstSeen": "2026-12-17T19:47:44Z",
@@ -22811,7 +23072,7 @@
      1890
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20981487": {
    "firstSeen": "2026-12-17T19:47:44Z",
@@ -22821,7 +23082,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96577353": {
    "firstSeen": "2026-12-18T13:53:22Z",
@@ -22831,7 +23092,7 @@
      1850
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:20983317": {
    "firstSeen": "2026-12-18T13:53:22Z",
@@ -22852,7 +23113,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96629259": {
    "firstSeen": "2026-12-21T16:54:57Z",
@@ -22862,7 +23123,7 @@
      2000
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96622161": {
    "firstSeen": "2026-12-21T16:54:57Z",
@@ -22872,7 +23133,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "rm:96669030": {
    "firstSeen": "2026-12-23T14:55:24Z",
@@ -22882,7 +23143,7 @@
      1800
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:21024158": {
    "firstSeen": "2026-12-24T14:53:36Z",
@@ -22892,7 +23153,7 @@
      1900
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
   },
   "otm:21028748": {
    "firstSeen": "2026-12-26T14:12:22Z",
@@ -22902,10 +23163,20 @@
      1600
     ]
    ],
-   "lastSeen": "2026-12-27T19:46:13Z"
+   "lastSeen": "2026-12-28T17:47:44Z"
+  },
+  "otm:16828745": {
+   "firstSeen": "2026-12-28T17:47:44Z",
+   "priceHistory": [
+    [
+     "2026-12-28T17:47:44Z",
+     2000
+    ]
+   ],
+   "lastSeen": "2026-12-28T17:47:44Z"
   }
  },
- "lastRun": "2026-12-27T19:46:13Z",
+ "lastRun": "2026-12-28T17:47:44Z",
  "onthemarketSlugs": {
   "Mile End": "mile-end-london"
  }

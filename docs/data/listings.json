@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:46:13Z",
+ "generatedAt": "2026-12-28T17:47:44Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -57,25 +57,98 @@
  "sources": {
   "Rightmove": {
    "ok": true,
-   "found": 77,
-   "at": "2026-12-27T19:44:42Z"
+   "found": 78,
+   "at": "2026-12-28T17:46:02Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 332,
-   "at": "2026-12-27T19:46:10Z"
+   "found": 336,
+   "at": "2026-12-28T17:47:39Z"
   }
  },
  "excluded": {
-  "too far from a station": 167,
-  "excluded area": 14,
+  "too far from a station": 168,
+  "excluded area": 13,
   "keyword": 2,
-  "price": 122,
+  "price": 124,
   "available after January": 5,
   "location": 1
  },
- "count": 66,
+ "count": 67,
  "listings": [
+  {
+   "source": "onthemarket",
+   "url": "https://www.onthemarket.com/details/16828745/",
+   "title": "2 bedroom flat to rent",
+   "address": "Ewart Grove, London N22",
+   "priceText": "£2,000",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Flat",
+   "lat": 51.600636,
+   "lon": -0.108156,
+   "image": "https://media.onthemarket.com/properties/16828745/1669755933/image-0-480x320.jpg",
+   "images": [
+    "https://media.onthemarket.com/properties/16828745/1669755933/image-0-480x320.jpg",
+    "https://media.onthemarket.com/properties/16828745/1669755933/image-1-480x320.jpg",
+    "https://media.onthemarket.com/properties/16828745/1669755933/image-2-480x320.jpg",
+    "https://media.onthemarket.com/properties/16828745/1669755933/image-3-480x320.jpg",
+    "https://media.onthemarket.com/properties/16828745/1669755933/image-4-480x320.jpg"
+   ],
+   "agent": "Platinum Estates - London",
+   "addedText": "Added today",
+   "summary": "",
+   "availableText": null,
+   "features": [
+    "592 sq ft floor area",
+    "Nearest station 0.2mi."
+   ],
+   "station": {
+    "name": "Wood Green",
+    "lines": [
+     "Piccadilly"
+    ],
+    "mode": "tube",
+    "walkMins": 6,
+    "distanceM": 365
+   },
+   "tube": {
+    "name": "Wood Green",
+    "lines": [
+     "Piccadilly"
+    ],
+    "walkMins": 6
+   },
+   "area": "Wood Green",
+   "tier": 2,
+   "cycleMins": 34,
+   "availability": {
+    "kind": "unknown",
+    "date": null,
+    "flag": "unknown",
+    "text": null
+   },
+   "tags": [
+    "Separate lounge"
+   ],
+   "id": "otm:16828745",
+   "price": 2000,
+   "links": [
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/16828745/"
+    }
+   ],
+   "description": "Platinum Estates are pleased to present this 2 bedroom purpose built first floor flat in Wood Green, N22. The property comprises of a fitted kitchen, spacious reception room, two bedrooms and a bathroom. Close to Wood Green tube station and shopping centre.",
+   "firstSeen": "2026-12-28T17:47:44Z",
+   "priceHistory": [
+    [
+     "2026-12-28T17:47:44Z",
+     2000
+    ]
+   ]
+  },
   {
    "source": "onthemarket",
    "url": "https://www.onthemarket.com/details/21028748/",
@@ -2455,7 +2528,11 @@
     "flag": "ok",
     "text": "Available 22 Dec 2026"
    },
-   "tags": [],
+   "tags": [
+    "Furnished",
+    "Separate lounge"
+   ],
+   "furnished": "Furnished",
    "id": "rm:96198189",
    "price": 1700,
    "links": [
@@ -2463,9 +2540,14 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/96198189"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20877504/"
     }
    ],
-   "description": "",
+   "description": "Welcome to this modern and spacious two-bedroom flat, ideally situated on Station Parade in the vibrant area of Leyton. With a generous 624 square feet of living space, this property offers a comfortable and inviting atmosphere, perfect for both individuals and small families.  Upon entering, you will find a well-proportioned reception room that serves as the heart of the home, providing ample space for relaxation and entertaining guests. The flat features two bright and airy bedrooms, each designed to maximise natural light and comfort. The modern bathroom is equipped with contemporary fixtures, ensuring a pleasant experience for daily routines.  The flat's modern design and layout make it an appealing choice for those seeking a stylish living space in a bustling neighbourhood. Leyton is known for its excellent transport links, local amenities, and a diverse community, making it a desirable location for city living.  This property is an excellent opportunity for anyone looking to rent a contemporary flat in a lively area. Don't miss the chance to make this lovely flat your new home.  ",
    "firstSeen": "2026-12-08T19:36:31Z",
    "priceHistory": [
     [
@@ -2485,11 +2567,11 @@
    "propertyType": "Flat",
    "lat": 51.52808,
    "lon": -0.01837,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b2c51dab/93119172/8b2c51dab815238c518e4a3904bf0d01_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e8d3189/93119172/63e8d3189045a39d63f32ea0c3d9c4cd_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b2c51dab/93119172/8b2c51dab815238c518e4a3904bf0d01_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e8d3189/93119172/63e8d3189045a39d63f32ea0c3d9c4cd_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e9dfaae0/93119172/8e9dfaae0b7065b18fae6064d00cbe2c_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b2c51dab/93119172/8b2c51dab815238c518e4a3904bf0d01_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/33c9993c6/93119172/33c9993c691dd4e5819a31b8e3ccb4c7_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fcf8fe343/93119172/fcf8fe34372fdac0e211c3a78f2a4978_max_476x317.jpeg"
    ],
@@ -4250,7 +4332,7 @@
    "url": "https://www.rightmove.co.uk/properties/96290319",
    "title": "2 bedroom flat",
    "address": "Hermitage Court, London, E18",
-   "priceText": "£1,900 pcm",
+   "priceText": "£1,800 pcm",
    "beds": 2,
    "baths": 1,
    "propertyType": "Flat",
@@ -4269,10 +4351,10 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/93117c964/96290319/93117c9649fdbb8c76861cebbbd720a2_max_476x317.jpeg"
    ],
    "agent": "OpenRent",
-   "addedText": "Added on 09/12/2026",
+   "addedText": "Reduced today",
    "firstVisible": "2026-12-09T11:10:08Z",
-   "summary": "We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location. Available to move in from 04 December 2026, this property benefits from available parking, and garden access.... ** Property Reference: 3120912 **",
-   "availableText": "2026-12-04T00:00:00Z",
+   "summary": "We are proud to offer this delightful 2 bedroom, 1 bathroom flat in a great location. Available to move in from 03 January 2027, this property benefits from available parking, and garden access.... ** Property Reference: 3120912 **",
+   "availableText": "2027-01-03T00:00:00Z",
    "features": [
     "No Agent Fees",
     "Property Reference Number: 3120912"
@@ -4298,9 +4380,9 @@
    "cycleMins": 52,
    "availability": {
     "kind": "date",
-    "date": "2026-12-04",
-    "flag": "early",
-    "text": "Available 4 Dec 2026"
+    "date": "2027-01-03",
+    "flag": "ok",
+    "text": "Available 3 Jan 2027"
    },
    "tags": [
     "Garden",
@@ -4309,7 +4391,7 @@
    ],
    "furnished": "Unfurnished",
    "id": "otm:20799413",
-   "price": 1900,
+   "price": 1800,
    "links": [
     {
      "source": "rightmove",
@@ -4332,6 +4414,10 @@
     [
      "2026-12-05T16:24:50Z",
      1900
+    ],
+    [
+     "2026-12-28T17:47:44Z",
+     1800
     ]
    ],
    "reducedFrom": 1950
@@ -4663,11 +4749,11 @@
    "propertyType": "Flat",
    "lat": 51.53199,
    "lon": -0.10774,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f1026115c/94049262/f1026115c714ccd583e56d931970edd5_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f1026115c/94049262/f1026115c714ccd583e56d931970edd5_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79f32f451/94049262/79f32f45185941806e40debd1af95426_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5278b1334/94049262/5278b133493c6e0ad2af4f62624e3a98_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d37fb83be/94049262/d37fb83bee84c58181424809a140eb3e_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/75cd5414f/94049262/75cd5414fad74430965595d36947a0fc_max_476x317.jpeg",
@@ -5163,6 +5249,7 @@
    "tags": [
     "Unfurnished"
    ],
+   "furnished": "Unfurnished",
    "id": "rm:93473631",
    "price": 1900,
    "links": [
@@ -5170,9 +5257,14 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/93473631"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20394794/"
     }
    ],
-   "description": "",
+   "description": "*VIDEO AVAILABLE ON REQUEST*  Hammonds are delighted to present this modern and airy three-bed apartment. This third-floor property, with no lift, boasts three spacious bedrooms, is well-naturally lit throughout, and comes unfurnished.  Reside here and benefit from the close proximity to Leyton Underground, plentiful local amenities, chain and independent eateries and outlets in the immediate and broader vicinity, a stunning and spacious three bed property at a highly reasonable price and good links into the city.   -Three Bedrooms  -    -Light And Airy Space  -    -Fitted Kitchen  - -Unfurnished Property With White Goods   -Five Mins To Underground Station   -Good Inner-City Transport Links  -    -Well Naturally-Lit  -   ",
    "firstSeen": "2026-11-01T22:28:38Z",
    "priceHistory": [
     [
