@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T15:07:30Z",
+ "generatedAt": "2026-12-31T15:20:17Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -58,24 +58,185 @@
   "Rightmove": {
    "ok": true,
    "found": 79,
-   "at": "2026-12-30T15:05:41Z"
+   "at": "2026-12-31T15:18:31Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 314,
-   "at": "2026-12-30T15:07:11Z"
+   "found": 312,
+   "at": "2026-12-31T15:20:11Z"
   }
  },
  "excluded": {
-  "too far from a station": 153,
+  "too far from a station": 155,
   "excluded area": 12,
-  "price": 118,
+  "price": 116,
   "keyword": 1,
   "available after January": 6,
   "location": 1
  },
- "count": 69,
+ "count": 67,
  "listings": [
+  {
+   "source": "rightmove",
+   "url": "https://www.rightmove.co.uk/properties/96855609",
+   "title": "2 bedroom terraced house",
+   "address": "Farmer Road, London, E10",
+   "priceText": "£2,000 pcm",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Terraced",
+   "lat": 51.56896,
+   "lon": -0.012138,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f9f592cc9/96855609/f9f592cc9039ccf2ad5a04bf824f9680_max_476x317.jpeg",
+   "images": [
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f9f592cc9/96855609/f9f592cc9039ccf2ad5a04bf824f9680_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4d47c1246/96855609/4d47c12468004b1af94416cd3dc66d90_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f4830748d/96855609/f4830748d24e5de14813e654d4ed3c84_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/89b41bab6/96855609/89b41bab68d7882d9795d4dda672f466_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dbb999573/96855609/dbb99957346071cdeea455f68d84a360_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ef92649f0/96855609/ef92649f021d77b28d9529a7e544e313_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2f7f4c01b/96855609/2f7f4c01b96cb4fd5ec289b7ed99d39a_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6eac82422/96855609/6eac824222ff5d824f807b8368dce7af_max_476x317.jpeg"
+   ],
+   "agent": "OpenRent",
+   "addedText": "Added yesterday",
+   "firstVisible": "2026-12-30T16:09:01Z",
+   "summary": "We are proud to offer this delightful 2 bedroom, 1 bathroom terraced house in a great location. Available to move in from 20 January 2027. Property is offered unfurnished. Viewing highly recomme... ** Property Reference: 3158365 **",
+   "availableText": "2027-01-20T00:00:00Z",
+   "features": [
+    "No Agent Fees",
+    "Students Can Enquire",
+    "Property Reference Number: 3158365"
+   ],
+   "station": {
+    "name": "Leyton Midland Road",
+    "lines": [
+     "Overground"
+    ],
+    "mode": "overground",
+    "walkMins": 5,
+    "distanceM": 298
+   },
+   "tube": {
+    "name": "Leytonstone",
+    "lines": [
+     "Central"
+    ],
+    "walkMins": 23
+   },
+   "area": "Leyton",
+   "tier": 2,
+   "cycleMins": 40,
+   "availability": {
+    "kind": "date",
+    "date": "2027-01-20",
+    "flag": "ok",
+    "text": "Available 20 Jan 2027"
+   },
+   "tags": [
+    "Garden",
+    "Pets OK",
+    "Unfurnished"
+   ],
+   "furnished": "Unfurnished",
+   "id": "rm:96855609",
+   "price": 2000,
+   "links": [
+    {
+     "source": "rightmove",
+     "label": "Rightmove",
+     "url": "https://www.rightmove.co.uk/properties/96855609"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/21049838/"
+    }
+   ],
+   "description": "Property Reference: 3158365.  We are proud to offer this delightful 2 bedroom, 1 bathroom terraced house in a great location.  Available to move in from 20 January 2027. Property is offered unfurnished.  Viewing highly recommended. Contact OpenRent today for more details or to arrange a viewing!    Summary   Rent £2,000.00 per month (£461.54 per week) Deposit / Bond is £2,000.00  Maximum number of tenants is 2   Summary & Exclusions:  - Rent Amount: £2,000.00 per month (£461.54 per week) - Deposit / Bond: £2,000.00 - 2 Bedrooms - 1 Bathrooms - Property comes unfurnished - Available to move in from 20 January 2027 - Maximum number of tenants is 2 - Students welcome to enquire - Pets considered / by arrangement - Smokers considered - Family Friendly - Bills not included - No Parking Available - No Garden Access - EPC Rating: D     If calling, please quote reference: 3158365      Fees:  You will  not  be charged any admin fees.    * Contact today to book a viewing and have the landlord show you round! *  Request Details form responded to 24/7, with phone bookings available 9am-9pm, 7 days a week.      OpenRent endeavours to make all property particulars as accurate and reliable as possible, however if you require any further clarification or information please contact us.  When applying for a tenancy using the Rent Now process, you will be required to pay one month's rent and any deposit before moving in.  This will be paid to OpenRent and released to the landlord once you have ",
+   "firstSeen": "2026-12-31T15:20:17Z",
+   "priceHistory": [
+    [
+     "2026-12-31T15:20:17Z",
+     2000
+    ]
+   ]
+  },
+  {
+   "source": "onthemarket",
+   "url": "https://www.onthemarket.com/details/21049612/",
+   "title": "2 bedroom flat to rent",
+   "address": "Broad Lane, London N15",
+   "priceText": "£1,900",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Flat",
+   "lat": 51.58448,
+   "lon": -0.066505,
+   "image": "https://media.onthemarket.com/properties/21049612/1670040650/image-0-480x320.png",
+   "images": [
+    "https://media.onthemarket.com/properties/21049612/1670040650/image-0-480x320.png",
+    "https://media.onthemarket.com/properties/21049612/1670040650/image-1-480x320.png",
+    "https://media.onthemarket.com/properties/21049612/1670040650/image-2-480x320.png",
+    "https://media.onthemarket.com/properties/21049612/1670040650/image-3-480x320.jpg",
+    "https://media.onthemarket.com/properties/21049612/1670040650/image-4-480x320.jpg"
+   ],
+   "agent": "Palmer Estates - Edmonton",
+   "addedText": "Added yesterday",
+   "summary": "",
+   "availableText": null,
+   "features": [
+    "Nearest station 0.3mi.",
+    "Part furnished"
+   ],
+   "furnished": "Part furnished",
+   "station": {
+    "name": "Seven Sisters",
+    "lines": [
+     "Victoria"
+    ],
+    "mode": "tube",
+    "walkMins": 10,
+    "distanceM": 633
+   },
+   "tube": {
+    "name": "Seven Sisters",
+    "lines": [
+     "Victoria"
+    ],
+    "walkMins": 10
+   },
+   "area": "Seven Sisters / Tottenham",
+   "tier": 2,
+   "cycleMins": 32,
+   "availability": {
+    "kind": "unknown",
+    "date": null,
+    "flag": "unknown",
+    "text": null
+   },
+   "tags": [
+    "Part furnished",
+    "Separate lounge"
+   ],
+   "id": "otm:21049612",
+   "price": 1900,
+   "links": [
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/21049612/"
+    }
+   ],
+   "description": " Situated in a convenient, well-connected location on Broad Lane, Tottenham, N15, this spacious 2-bedroom flat offers versatile living accommodation and is available for immediate occupation.  Positioned above the Tesco and accessed independently from the rear, the property benefits from recent improvements, including upgrades to both the kitchen and bathroom, creating a fresh and welcoming living environment.  The accommodation comprises large rooms, well-proportioned bedrooms, a reception room, a recently upgraded fitted kitchen and bathroom facilities.  The property's convenient location offers easy access to a variety of local shopping facilities, supermarkets, eateries, and everyday amenities, alongside public transport connections that provide access across London.  Offering generous accommodation and a convenient location, this property presents an excellent rental opportunity for those seeking space and accessibility. ",
+   "firstSeen": "2026-12-31T15:20:17Z",
+   "priceHistory": [
+    [
+     "2026-12-31T15:20:17Z",
+     1900
+    ]
+   ]
+  },
   {
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96849819",
@@ -99,7 +260,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/672f4e623/96849819/672f4e6238192c45074786a7a015d334_max_476x317.jpeg"
    ],
    "agent": "Knights Residential",
-   "addedText": "Added today",
+   "addedText": "Added yesterday",
    "firstVisible": "2026-12-30T12:06:44Z",
    "summary": "NEW! Knights are delighted to offer to let this two double bedroom flat located within close proximity to Tottenham Hale tube station. The first floor conversion flat boasts laminated flooring, fitted kitchen, bathroom suite, separate lounge/diner, gas central heating, double glazing and is avail...",
    "availableText": "2027-01-04T00:00:00Z",
@@ -183,7 +344,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/30e122596/96850080/30e1225965d2a9331cb9da43b4ae0178_max_476x317.jpeg"
    ],
    "agent": "Knights Residential",
-   "addedText": "Added today",
+   "addedText": "Added yesterday",
    "firstVisible": "2026-12-30T12:16:19Z",
    "summary": "NEW! Knights are delighted to let this two bedroom flat located within a purpose built development and close to transport links. The second floor flat boasts a fitted kitchen, separate lounge/dining area, private balcony, double bedrooms, gas central heating, part laminated flooring, unfurnished ...",
    "availableText": "2027-01-04T00:00:00Z",
@@ -273,7 +434,7 @@
     "https://media.onthemarket.com/properties/21048694/1670022068/image-4-480x320.jpg"
    ],
    "agent": "OpenRent - UK",
-   "addedText": "Added today",
+   "addedText": "Added yesterday",
    "summary": "",
    "availableText": "immediately",
    "features": [
@@ -357,7 +518,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/91281b9c8/96812100/91281b9c850b4eb3037d6b8d38ce492e_max_476x317.jpeg"
    ],
    "agent": "Let UK Home",
-   "addedText": "Added yesterday",
+   "addedText": "Added on 29/12/2026",
    "firstVisible": "2026-12-29T06:53:49Z",
    "summary": "Let UK Home are excited to offer a contemporary apartment within the new Violet Road development in Bow, E3. The property features a bright open-plan living and dining area, a modern fitted kitchen with integrated appliances, stylish bathrooms and well-proportioned bedrooms. V...",
    "availableText": "2027-01-15T00:00:00Z",
@@ -1133,7 +1294,7 @@
     "https://media.onthemarket.com/properties/20981487/1666862218/image-4-480x320.jpeg"
    ],
    "agent": "Axsa Property Services - London",
-   "addedText": "Added < 14 days",
+   "addedText": "Added > 14 days",
    "summary": "",
    "availableText": null,
    "features": [
@@ -1274,80 +1435,6 @@
     [
      "2026-12-17T14:22:08Z",
      2000
-    ]
-   ]
-  },
-  {
-   "source": "onthemarket",
-   "url": "https://www.onthemarket.com/details/19834612/",
-   "title": "2 bedroom flat to rent",
-   "address": "High Road Leyton, London E10",
-   "priceText": "£1,675",
-   "beds": 2,
-   "baths": 2,
-   "propertyType": "Flat",
-   "lat": 51.571247,
-   "lon": -0.008144,
-   "image": "https://media.onthemarket.com/properties/19834612/1666634785/image-0-480x320.jpg",
-   "images": [
-    "https://media.onthemarket.com/properties/19834612/1666634785/image-0-480x320.jpg",
-    "https://media.onthemarket.com/properties/19834612/1666634785/image-1-480x320.jpg",
-    "https://media.onthemarket.com/properties/19834612/1666634785/image-2-480x320.jpg",
-    "https://media.onthemarket.com/properties/19834612/1666634785/image-3-480x320.jpg",
-    "https://media.onthemarket.com/properties/19834612/1666634785/image-4-480x320.jpg"
-   ],
-   "agent": "Kaseer Properties - Edmonton",
-   "addedText": "Added < 14 days",
-   "summary": "",
-   "availableText": null,
-   "features": [
-    "484 sq ft floor area",
-    "Nearest station 0.1mi."
-   ],
-   "furnished": "Part furnished",
-   "station": {
-    "name": "Leyton Midland Road",
-    "lines": [
-     "Overground"
-    ],
-    "mode": "overground",
-    "walkMins": 3,
-    "distanceM": 172
-   },
-   "tube": {
-    "name": "Leytonstone",
-    "lines": [
-     "Central"
-    ],
-    "walkMins": 19
-   },
-   "area": "Leyton",
-   "tier": 2,
-   "cycleMins": 41,
-   "availability": {
-    "kind": "unknown",
-    "date": null,
-    "flag": "unknown",
-    "text": null
-   },
-   "tags": [
-    "Part furnished"
-   ],
-   "id": "otm:19834612",
-   "price": 1675,
-   "links": [
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/19834612/"
-    }
-   ],
-   "description": " Spacious 2 Bedroom, 2 Bathroom Flat to Rent - High Road Leyton, London E10 6JP     Located on Leyton High Road in the heart of E10, this bright and well-presented two-bedroom, two-bathroom flat offers generous living space in a highly convenient East London location. Ideal for professionals, couples, small families, or sharers, the property combines modern interiors with excellent access to transport links, green spaces, and a wide range of everyday amenities.     The flat features two well-proportioned double bedrooms, providing comfortable accommodation with plenty of natural light. The principal bedroom benefits from its own en-suite bathroom, while a second modern family bathroom serves the rest of the home, making the layout especially practical for shared living.     At the heart of the property is a spacious open-plan kitchen and living area, designed to create a sociable and functional space for relaxing, dining, and entertaining. The kitchen offers a modern fitted finish with ample storage and workspace, while the reception area enjoys a bright and airy feel.     Positioned on High Road Leyton, the flat is surrounded by a great selection of local shops, supermarkets, cafes, takeaways, and everyday essentials, all within easy reach. Residents can enjoy the popular independent spots around Francis Road, as well as convenient access to larger retail options nearby.     The property is also well placed for transport. Leyton Underground Station is close by, offering Cent",
-   "firstSeen": "2026-12-17T14:22:08Z",
-   "priceHistory": [
-    [
-     "2026-12-17T14:22:08Z",
-     1675
     ]
    ]
   },
@@ -1716,91 +1803,6 @@
     [
      "2026-12-16T18:03:11Z",
      1900
-    ]
-   ]
-  },
-  {
-   "source": "rightmove",
-   "url": "https://www.rightmove.co.uk/properties/96434700",
-   "title": "2 bedroom flat",
-   "address": "Fairview Road, London, N15",
-   "priceText": "£1,800 pcm",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Flat",
-   "lat": 51.578,
-   "lon": -0.069348,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/028ab9920/96434700/028ab9920bdcfa6277b137cb652d0647_max_476x317.jpeg",
-   "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/028ab9920/96434700/028ab9920bdcfa6277b137cb652d0647_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/803dae64e/96434700/803dae64edf7934e33d1000dd92139f9_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fadb91d7b/96434700/fadb91d7b8f0564f4f6754bfefcce35c_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a7e1f5d04/96434700/a7e1f5d0483393e1ab12a0fd6a3eda70_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b108e578d/96434700/b108e578dcbfac4948a3d64209f2655a_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b0f96c660/96434700/b0f96c66071b8ecbac8d4d6f73976342_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b871fb0d1/96434700/b871fb0d1bfe0c6129ed6c59da3f91e8_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0e5dffd7d/96434700/0e5dffd7d81fedad88060b013e9cf9fd_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1c65a977c/96434700/1c65a977c2629f656eb7af84550160a3_max_476x317.jpeg"
-   ],
-   "agent": "OpenRent",
-   "addedText": "Added on 14/12/2026",
-   "firstVisible": "2026-12-14T11:09:38Z",
-   "summary": "Beautifully Renovated Two-Bedroom Property – £1,800 PCM – Available NowSituated in a quiet residential area, this recently renovated two-bedroom property is located on the first floor and offers h... ** Property Reference: 3141071 **",
-   "availableText": "2026-12-12T00:00:00Z",
-   "features": [
-    "No Agent Fees",
-    "Property Reference Number: 3141071"
-   ],
-   "station": {
-    "name": "Seven Sisters",
-    "lines": [
-     "Victoria"
-    ],
-    "mode": "tube",
-    "walkMins": 10,
-    "distanceM": 604
-   },
-   "tube": {
-    "name": "Seven Sisters",
-    "lines": [
-     "Victoria"
-    ],
-    "walkMins": 10
-   },
-   "area": "Seven Sisters / Tottenham",
-   "tier": 2,
-   "cycleMins": 30,
-   "availability": {
-    "kind": "date",
-    "date": "2026-12-12",
-    "flag": "ok",
-    "text": "Available 12 Dec 2026"
-   },
-   "tags": [
-    "Garden",
-    "Unfurnished"
-   ],
-   "furnished": "Unfurnished",
-   "id": "rm:96434700",
-   "price": 1800,
-   "links": [
-    {
-     "source": "rightmove",
-     "label": "Rightmove",
-     "url": "https://www.rightmove.co.uk/properties/96434700"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20951792/"
-    }
-   ],
-   "description": "Property Reference: 3141071.   Beautifully Renovated Two-Bedroom Property - £1,800 PCM - Available Now  Situated in a quiet residential area, this recently renovated two-bedroom property is located on the first floor and offers high-quality accommodation throughout.  The property features a spacious living area with an open-plan kitchen, creating a bright and welcoming space ideal for relaxing, entertaining or working from home.  The accommodation comprises:   Two well-proportioned bedrooms.  Spacious open-plan kitchen and living area.  Modern kitchen with white goods included.  Separate private bathroom with washbasin and WC.  Gas central heating.  Double-glazed windows.  Combi boiler.   The property is offered unfurnished, with white goods included, and is available for immediate occupation.  Excellent Transport Links  Ideally located within easy reach of several transport links, making commuting across London convenient:   South Tottenham Overground - under 10 minutes.  Seven Sisters Underground - under 20 minutes.  Tottenham Hale Underground - under 30 minutes.   There are also several local bus routes, shops and everyday amenities within walking distance.  Ideal Location for Professionals and Families  Whether you are a working professional, someone working from home, a couple or a family looking for comfortable, high-standard accommodation, this property offers an excellent combination of space, convenience and location.  With excellent transport connections to Central,",
-   "firstSeen": "2026-12-16T18:03:11Z",
-   "priceHistory": [
-    [
-     "2026-12-16T18:03:11Z",
-     1800
     ]
    ]
   },
@@ -2837,11 +2839,11 @@
    "propertyType": "Flat",
    "lat": 51.52808,
    "lon": -0.01837,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e8d3189/93119172/63e8d3189045a39d63f32ea0c3d9c4cd_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e9dfaae0/93119172/8e9dfaae0b7065b18fae6064d00cbe2c_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e8d3189/93119172/63e8d3189045a39d63f32ea0c3d9c4cd_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e9dfaae0/93119172/8e9dfaae0b7065b18fae6064d00cbe2c_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b2c51dab/93119172/8b2c51dab815238c518e4a3904bf0d01_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e8d3189/93119172/63e8d3189045a39d63f32ea0c3d9c4cd_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/33c9993c6/93119172/33c9993c691dd4e5819a31b8e3ccb4c7_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fcf8fe343/93119172/fcf8fe34372fdac0e211c3a78f2a4978_max_476x317.jpeg"
    ],
@@ -3356,7 +3358,12 @@
    "firstVisible": "2026-12-02T10:32:11Z",
    "summary": "A beautifully newly refurbished two-bedroom property, situated in Leyton. The property offers a spacious bay-fronted reception room with high ceilings, a modern open-plan kitchen, two well-proportioned bedrooms and a stylish shower room. Located just a 5-minute walk from Leyton Midland Road Over...",
    "availableText": "2026-12-02T00:00:00Z",
-   "features": [],
+   "features": [
+    "A well presented 2 bedroom period conversion",
+    "Arranged over the first floor with ground floor entrance",
+    "Bay fronted reception room with high ceilings",
+    "Open plan kitchen with contemporary fixtures"
+   ],
    "station": {
     "name": "Leyton Midland Road",
     "lines": [
@@ -3383,8 +3390,10 @@
     "text": "Available 2 Dec 2026"
    },
    "tags": [
-    "Separate lounge"
+    "Separate lounge",
+    "Unfurnished"
    ],
+   "furnished": "Unfurnished",
    "id": "rm:96060036",
    "price": 2000,
    "links": [
@@ -3392,9 +3401,14 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/96060036"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20766384/"
     }
    ],
-   "description": "",
+   "description": "LONG LET. A charming 2 bedroom period conversion arranged on the 1st floor, offering high ceilings, contemporary fixtures and fittings and ample storage space throughout.\r The open green spaces of the Lea Valley and Hackney Marshes lie west and east for Leytonstone, Wanstead and Epping Forest. Meanwhile, the Queen Elizabeth Olympic Park, is just moments away, while Leyton Midland overground offers excellent transport links.\r Please use the reference CHPK1746027 when contacting Foxtons.",
    "firstSeen": "2026-12-03T09:04:48Z",
    "priceHistory": [
     [
@@ -4238,156 +4252,6 @@
     ]
    ],
    "reducedFrom": 1950
-  },
-  {
-   "source": "onthemarket",
-   "url": "https://www.onthemarket.com/details/20961734/",
-   "title": "2 bedroom flat to rent",
-   "address": "Leytonstone high road, Leytonstone E11",
-   "priceText": "£1,750",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Flat",
-   "lat": 51.56858,
-   "lon": 0.011524,
-   "image": "https://media.onthemarket.com/properties/20961734/1666062135/image-0-480x320.jpg",
-   "images": [
-    "https://media.onthemarket.com/properties/20961734/1666062135/image-0-480x320.jpg",
-    "https://media.onthemarket.com/properties/20961734/1666062135/image-1-480x320.jpg",
-    "https://media.onthemarket.com/properties/20961734/1666062135/image-2-480x320.jpg",
-    "https://media.onthemarket.com/properties/20961734/1666062135/image-3-480x320.jpg",
-    "https://media.onthemarket.com/properties/20961734/1666062135/image-4-480x320.jpg"
-   ],
-   "agent": "Inner City Estates - Bow",
-   "addedText": "Added > 14 days",
-   "summary": "",
-   "availableText": "now",
-   "features": [
-    "Spacious two bedroom flat",
-    "Fully Fitted Separate Kitchen",
-    "Study"
-   ],
-   "furnished": "Furnished",
-   "station": {
-    "name": "Leytonstone",
-    "lines": [
-     "Central"
-    ],
-    "mode": "tube",
-    "walkMins": 4,
-    "distanceM": 225
-   },
-   "tube": {
-    "name": "Leytonstone",
-    "lines": [
-     "Central"
-    ],
-    "walkMins": 4
-   },
-   "area": "Leytonstone",
-   "tier": 2,
-   "cycleMins": 46,
-   "availability": {
-    "kind": "now",
-    "date": null,
-    "flag": "early",
-    "text": "Available now"
-   },
-   "tags": [
-    "Furnished"
-   ],
-   "id": "rm:95758047",
-   "price": 1750,
-   "links": [
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20961734/"
-    }
-   ],
-   "description": "    Wow...great value is this very spacious two bedroom flat ideally located two minutes walk from Leytonstone station  SUITABLE FOR 2 PEOPLE ONLY  This lovely property benefits from a bright fully fitted modern separate kitchen and a large living room.  All  bedrooms are very spacious and tenants will also benefit from a large and modern bathroom  Boasting period features and neutral decor throughout .  Location is great with plenty of shops, supermarkets, trendy cafes and pubs and Leytonstone station few minutes walk away offering an easy access to City and Central London.  Call now to arrange a viewing ",
-   "firstSeen": "2026-11-23T19:18:56Z",
-   "priceHistory": [
-    [
-     "2026-11-23T19:18:56Z",
-     1750
-    ]
-   ]
-  },
-  {
-   "source": "onthemarket",
-   "url": "https://www.onthemarket.com/details/20889345/",
-   "title": "2 bedroom flat to rent",
-   "address": "Leytonstone high road, Leytonstone E11",
-   "priceText": "£1,750",
-   "beds": 2,
-   "baths": 1,
-   "propertyType": "Flat",
-   "lat": 51.56858,
-   "lon": 0.011524,
-   "image": "https://media.onthemarket.com/properties/20889345/1663229743/image-0-480x320.jpg",
-   "images": [
-    "https://media.onthemarket.com/properties/20889345/1663229743/image-0-480x320.jpg",
-    "https://media.onthemarket.com/properties/20889345/1663229743/image-1-480x320.jpg",
-    "https://media.onthemarket.com/properties/20889345/1663229743/image-2-480x320.jpg",
-    "https://media.onthemarket.com/properties/20889345/1663229743/image-3-480x320.jpg",
-    "https://media.onthemarket.com/properties/20889345/1663229743/image-4-480x320.jpg"
-   ],
-   "agent": "Inner City Estates - Bow",
-   "addedText": "Added > 14 days",
-   "summary": "",
-   "availableText": "now",
-   "features": [
-    "Spacious two bedroom flat",
-    "Fully Fitted Separate Kitchen",
-    "Study"
-   ],
-   "furnished": "Furnished",
-   "station": {
-    "name": "Leytonstone",
-    "lines": [
-     "Central"
-    ],
-    "mode": "tube",
-    "walkMins": 4,
-    "distanceM": 225
-   },
-   "tube": {
-    "name": "Leytonstone",
-    "lines": [
-     "Central"
-    ],
-    "walkMins": 4
-   },
-   "area": "Leytonstone",
-   "tier": 2,
-   "cycleMins": 46,
-   "availability": {
-    "kind": "now",
-    "date": null,
-    "flag": "early",
-    "text": "Available now"
-   },
-   "tags": [
-    "Furnished"
-   ],
-   "id": "rm:95758047",
-   "price": 1750,
-   "links": [
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20889345/"
-    }
-   ],
-   "description": "    Wow...great value is this very spacious two bedroom flat ideally located two minutes walk from Leytonstone station  SUITABLE FOR 2 PEOPLE ONLY  This lovely property benefits from a bright fully fitted modern separate kitchen and a large living room.  All  bedrooms are very spacious and tenants will also benefit from a large and modern bathroom  Boasting period features and neutral decor throughout .  Location is great with plenty of shops, supermarkets, trendy cafes and pubs and Leytonstone station few minutes walk away offering an easy access to City and Central London.  Call now to arrange a viewing ",
-   "firstSeen": "2026-11-23T19:18:56Z",
-   "priceHistory": [
-    [
-     "2026-11-23T19:18:56Z",
-     1750
-    ]
-   ]
   },
   {
    "source": "rightmove",
@@ -5396,7 +5260,6 @@
    "tags": [
     "Unfurnished"
    ],
-   "furnished": "Unfurnished",
    "id": "rm:93473631",
    "price": 1900,
    "links": [
@@ -5404,14 +5267,9 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/93473631"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20394794/"
     }
    ],
-   "description": "*VIDEO AVAILABLE ON REQUEST*  Hammonds are delighted to present this modern and airy three-bed apartment. This third-floor property, with no lift, boasts three spacious bedrooms, is well-naturally lit throughout, and comes unfurnished.  Reside here and benefit from the close proximity to Leyton Underground, plentiful local amenities, chain and independent eateries and outlets in the immediate and broader vicinity, a stunning and spacious three bed property at a highly reasonable price and good links into the city.   -Three Bedrooms  -    -Light And Airy Space  -    -Fitted Kitchen  - -Unfurnished Property With White Goods   -Five Mins To Underground Station   -Good Inner-City Transport Links  -    -Well Naturally-Lit  -   ",
+   "description": "",
    "firstSeen": "2026-11-01T22:28:38Z",
    "priceHistory": [
     [
