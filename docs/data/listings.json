@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T15:20:17Z",
+ "generatedAt": "2027-01-01T15:52:04Z",
  "criteria": {
   "maxPricePcm": 2000,
   "minBeds": 2,
@@ -57,13 +57,13 @@
  "sources": {
   "Rightmove": {
    "ok": true,
-   "found": 79,
-   "at": "2026-12-31T15:18:31Z"
+   "found": 80,
+   "at": "2027-01-01T15:50:26Z"
   },
   "OnTheMarket": {
    "ok": true,
-   "found": 312,
-   "at": "2026-12-31T15:20:11Z"
+   "found": 314,
+   "at": "2027-01-01T15:51:59Z"
   }
  },
  "excluded": {
@@ -71,11 +71,86 @@
   "excluded area": 12,
   "price": 116,
   "keyword": 1,
-  "available after January": 6,
+  "available after January": 7,
   "location": 1
  },
- "count": 67,
+ "count": 68,
  "listings": [
+  {
+   "source": "onthemarket",
+   "url": "https://www.onthemarket.com/details/21051423/",
+   "title": "2 bedroom flat to rent",
+   "address": "Caledonian Road, London, N7",
+   "priceText": "£2,000",
+   "beds": 2,
+   "baths": 1,
+   "propertyType": "Flat",
+   "lat": 51.547412,
+   "lon": -0.117835,
+   "image": "https://media.onthemarket.com/properties/21051423/1670146280/image-0-480x320.jpg",
+   "images": [
+    "https://media.onthemarket.com/properties/21051423/1670146280/image-0-480x320.jpg",
+    "https://media.onthemarket.com/properties/21051423/1670146280/image-1-480x320.jpg",
+    "https://media.onthemarket.com/properties/21051423/1670146280/image-2-480x320.jpg",
+    "https://media.onthemarket.com/properties/21051423/1670146280/image-3-480x320.jpg"
+   ],
+   "agent": "OpenRent - UK",
+   "addedText": "Added yesterday",
+   "summary": "",
+   "availableText": "now",
+   "features": [
+    "No Agent Fees",
+    "Students Can Enquire"
+   ],
+   "furnished": "Furnished",
+   "station": {
+    "name": "Caledonian Road",
+    "lines": [
+     "Piccadilly"
+    ],
+    "mode": "tube",
+    "walkMins": 2,
+    "distanceM": 102
+   },
+   "tube": {
+    "name": "Caledonian Road",
+    "lines": [
+     "Piccadilly"
+    ],
+    "walkMins": 2
+   },
+   "area": "Caledonian Road",
+   "tier": 2,
+   "cycleMins": 10,
+   "availability": {
+    "kind": "now",
+    "date": null,
+    "flag": "early",
+    "text": "Available now"
+   },
+   "tags": [
+    "Furnished",
+    "Garden",
+    "Pets OK"
+   ],
+   "id": "otm:21051423",
+   "price": 2000,
+   "links": [
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/21051423/"
+    }
+   ],
+   "description": "Property Reference: 3159445.   Stylish Furnished Two-Bedroom Flat in the Heart of Islington  This property is located on the Ground floor 450 Caledonian Road, a beautifully presented two-bedroom flat located in the vibrant neighbourhood of Islington. This property is perfect for individuals or couples looking for a cosy and contemporary home with excellent connectivity to the rest of London.  This property boasts a bright and airy living space, featuring large windows that allow natural light to illuminate the interior. The open-plan design creates a seamless flow between the living area and the modern kitchen, which is fully equipped with high-quality appliances and ample storage, ideal for both everyday living and entertaining.  The flat comes fully furnished with stylish and comfortable furniture, making it ready for you to move in and start enjoying immediately. The spacious bedrooms offers a tranquil retreat with a comfortable bed and generous built-in wardrobe space, providing ample storage for your belongings. The flat includes a sleek and modern bathroom fitted with elegant fixtures and a spacious shower.  Key features of the property include:   Open-Plan Living Area: A stylish and functional space perfect for relaxing and entertaining.  Contemporary Kitchen: Equipped with top-of-the-line appliances and plenty of storage.  Fully Furnished: Tastefully decorated with modern furnishings for your comfort and convenience.  Desirable Location: Situated in a bustling area of",
+   "firstSeen": "2027-01-01T15:52:04Z",
+   "priceHistory": [
+    [
+     "2027-01-01T15:52:04Z",
+     2000
+    ]
+   ]
+  },
   {
    "source": "rightmove",
    "url": "https://www.rightmove.co.uk/properties/96855609",
@@ -99,7 +174,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6eac82422/96855609/6eac824222ff5d824f807b8368dce7af_max_476x317.jpeg"
    ],
    "agent": "OpenRent",
-   "addedText": "Added yesterday",
+   "addedText": "Added on 30/12/2026",
    "firstVisible": "2026-12-30T16:09:01Z",
    "summary": "We are proud to offer this delightful 2 bedroom, 1 bathroom terraced house in a great location. Available to move in from 20 January 2027. Property is offered unfurnished. Viewing highly recomme... ** Property Reference: 3158365 **",
    "availableText": "2027-01-20T00:00:00Z",
@@ -182,7 +257,7 @@
     "https://media.onthemarket.com/properties/21049612/1670040650/image-4-480x320.jpg"
    ],
    "agent": "Palmer Estates - Edmonton",
-   "addedText": "Added yesterday",
+   "addedText": "Added < 7 days",
    "summary": "",
    "availableText": null,
    "features": [
@@ -260,7 +335,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/672f4e623/96849819/672f4e6238192c45074786a7a015d334_max_476x317.jpeg"
    ],
    "agent": "Knights Residential",
-   "addedText": "Added yesterday",
+   "addedText": "Added on 30/12/2026",
    "firstVisible": "2026-12-30T12:06:44Z",
    "summary": "NEW! Knights are delighted to offer to let this two double bedroom flat located within close proximity to Tottenham Hale tube station. The first floor conversion flat boasts laminated flooring, fitted kitchen, bathroom suite, separate lounge/diner, gas central heating, double glazing and is avail...",
    "availableText": "2027-01-04T00:00:00Z",
@@ -344,7 +419,7 @@
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/30e122596/96850080/30e1225965d2a9331cb9da43b4ae0178_max_476x317.jpeg"
    ],
    "agent": "Knights Residential",
-   "addedText": "Added yesterday",
+   "addedText": "Added on 30/12/2026",
    "firstVisible": "2026-12-30T12:16:19Z",
    "summary": "NEW! Knights are delighted to let this two bedroom flat located within a purpose built development and close to transport links. The second floor flat boasts a fitted kitchen, separate lounge/dining area, private balcony, double bedrooms, gas central heating, part laminated flooring, unfurnished ...",
    "availableText": "2027-01-04T00:00:00Z",
@@ -434,7 +509,7 @@
     "https://media.onthemarket.com/properties/21048694/1670022068/image-4-480x320.jpg"
    ],
    "agent": "OpenRent - UK",
-   "addedText": "Added yesterday",
+   "addedText": "Added < 7 days",
    "summary": "",
    "availableText": "immediately",
    "features": [
@@ -599,7 +674,7 @@
     "https://media.onthemarket.com/properties/21028748/1669439410/image-4-480x320.jpg"
    ],
    "agent": "OpenRent - UK",
-   "addedText": "Added < 7 days",
+   "addedText": "Added < 14 days",
    "summary": "",
    "availableText": "now",
    "features": [
@@ -2340,11 +2415,11 @@
    "propertyType": "Flat",
    "lat": 51.57329,
    "lon": -0.00631,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/edd36c796/95533221/edd36c796fb2f83e93a79bae32e9e970_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f80732d1d/95533221/f80732d1d3fbe0e4037b0751f580c666_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/edd36c796/95533221/edd36c796fb2f83e93a79bae32e9e970_max_476x317.jpeg",
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b45da0a40/95533221/b45da0a40211ee40e76120093b1c9c79_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f80732d1d/95533221/f80732d1d3fbe0e4037b0751f580c666_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ce16f883f/95533221/ce16f883fc14d356bfa8c89190e82537_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/edd36c796/95533221/edd36c796fb2f83e93a79bae32e9e970_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e8273e33b/95533221/e8273e33bcf085de07f79e1c34414599_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/af5b8cedc/95533221/af5b8cedcf4a782230374dbe7da2901f_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/93046e526/95533221/93046e52695aa4363439ae941e21acbc_max_476x317.jpeg"
@@ -2809,7 +2884,11 @@
     "flag": "ok",
     "text": "Available 22 Dec 2026"
    },
-   "tags": [],
+   "tags": [
+    "Furnished",
+    "Separate lounge"
+   ],
+   "furnished": "Furnished",
    "id": "rm:96198189",
    "price": 1700,
    "links": [
@@ -2817,9 +2896,14 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/96198189"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20877504/"
     }
    ],
-   "description": "",
+   "description": "Welcome to this modern and spacious two-bedroom flat, ideally situated on Station Parade in the vibrant area of Leyton. With a generous 624 square feet of living space, this property offers a comfortable and inviting atmosphere, perfect for both individuals and small families.  Upon entering, you will find a well-proportioned reception room that serves as the heart of the home, providing ample space for relaxation and entertaining guests. The flat features two bright and airy bedrooms, each designed to maximise natural light and comfort. The modern bathroom is equipped with contemporary fixtures, ensuring a pleasant experience for daily routines.  The flat's modern design and layout make it an appealing choice for those seeking a stylish living space in a bustling neighbourhood. Leyton is known for its excellent transport links, local amenities, and a diverse community, making it a desirable location for city living.  This property is an excellent opportunity for anyone looking to rent a contemporary flat in a lively area. Don't miss the chance to make this lovely flat your new home.  ",
    "firstSeen": "2026-12-08T19:36:31Z",
    "priceHistory": [
     [
@@ -3358,12 +3442,7 @@
    "firstVisible": "2026-12-02T10:32:11Z",
    "summary": "A beautifully newly refurbished two-bedroom property, situated in Leyton. The property offers a spacious bay-fronted reception room with high ceilings, a modern open-plan kitchen, two well-proportioned bedrooms and a stylish shower room. Located just a 5-minute walk from Leyton Midland Road Over...",
    "availableText": "2026-12-02T00:00:00Z",
-   "features": [
-    "A well presented 2 bedroom period conversion",
-    "Arranged over the first floor with ground floor entrance",
-    "Bay fronted reception room with high ceilings",
-    "Open plan kitchen with contemporary fixtures"
-   ],
+   "features": [],
    "station": {
     "name": "Leyton Midland Road",
     "lines": [
@@ -3390,10 +3469,8 @@
     "text": "Available 2 Dec 2026"
    },
    "tags": [
-    "Separate lounge",
-    "Unfurnished"
+    "Separate lounge"
    ],
-   "furnished": "Unfurnished",
    "id": "rm:96060036",
    "price": 2000,
    "links": [
@@ -3401,14 +3478,9 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/96060036"
-    },
-    {
-     "source": "onthemarket",
-     "label": "OnTheMarket",
-     "url": "https://www.onthemarket.com/details/20766384/"
     }
    ],
-   "description": "LONG LET. A charming 2 bedroom period conversion arranged on the 1st floor, offering high ceilings, contemporary fixtures and fittings and ample storage space throughout.\r The open green spaces of the Lea Valley and Hackney Marshes lie west and east for Leytonstone, Wanstead and Epping Forest. Meanwhile, the Queen Elizabeth Olympic Park, is just moments away, while Leyton Midland overground offers excellent transport links.\r Please use the reference CHPK1746027 when contacting Foxtons.",
+   "description": "",
    "firstSeen": "2026-12-03T09:04:48Z",
    "priceHistory": [
     [
@@ -4060,11 +4132,11 @@
    "propertyType": "Flat",
    "lat": 51.52061,
    "lon": -0.01798,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4e28a46ec/95142261/4e28a46ec13de5bd5540a1d9661f06b0_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/570de14b7/95142261/570de14b7bf2bcde3d8ba5bc9d01d5e8_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4e28a46ec/95142261/4e28a46ec13de5bd5540a1d9661f06b0_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/570de14b7/95142261/570de14b7bf2bcde3d8ba5bc9d01d5e8_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e152ba6bf/95142261/e152ba6bf7189c9eefee069db56dacf6_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4e28a46ec/95142261/4e28a46ec13de5bd5540a1d9661f06b0_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/51e4aa094/95142261/51e4aa09447ab4253343cef7251e2d97_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0cdc11116/95142261/0cdc111167da749689d57673f28541ff_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/de9554339/95142261/de9554339c639c22216a1e33666ac05e_max_476x317.jpeg",
@@ -4760,11 +4832,11 @@
    "propertyType": "Flat",
    "lat": 51.53199,
    "lon": -0.10774,
-   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f1026115c/94049262/f1026115c714ccd583e56d931970edd5_max_476x317.jpeg",
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79f32f451/94049262/79f32f45185941806e40debd1af95426_max_476x317.jpeg",
    "images": [
-    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f1026115c/94049262/f1026115c714ccd583e56d931970edd5_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79f32f451/94049262/79f32f45185941806e40debd1af95426_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6747e40b/94049262/a6747e40b9615327b286be5d0e6a9f44_max_476x317.jpeg",
+    "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f1026115c/94049262/f1026115c714ccd583e56d931970edd5_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5278b1334/94049262/5278b133493c6e0ad2af4f62624e3a98_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d37fb83be/94049262/d37fb83bee84c58181424809a140eb3e_max_476x317.jpeg",
     "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/75cd5414f/94049262/75cd5414fad74430965595d36947a0fc_max_476x317.jpeg",
@@ -5260,6 +5332,7 @@
    "tags": [
     "Unfurnished"
    ],
+   "furnished": "Unfurnished",
    "id": "rm:93473631",
    "price": 1900,
    "links": [
@@ -5267,9 +5340,14 @@
      "source": "rightmove",
      "label": "Rightmove",
      "url": "https://www.rightmove.co.uk/properties/93473631"
+    },
+    {
+     "source": "onthemarket",
+     "label": "OnTheMarket",
+     "url": "https://www.onthemarket.com/details/20394794/"
     }
    ],
-   "description": "",
+   "description": "*VIDEO AVAILABLE ON REQUEST*  Hammonds are delighted to present this modern and airy three-bed apartment. This third-floor property, with no lift, boasts three spacious bedrooms, is well-naturally lit throughout, and comes unfurnished.  Reside here and benefit from the close proximity to Leyton Underground, plentiful local amenities, chain and independent eateries and outlets in the immediate and broader vicinity, a stunning and spacious three bed property at a highly reasonable price and good links into the city.   -Three Bedrooms  -    -Light And Airy Space  -    -Fitted Kitchen  - -Unfurnished Property With White Goods   -Five Mins To Underground Station   -Good Inner-City Transport Links  -    -Well Naturally-Lit  -   ",
    "firstSeen": "2026-11-01T22:28:38Z",
    "priceHistory": [
     [
